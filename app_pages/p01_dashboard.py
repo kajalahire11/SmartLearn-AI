@@ -98,7 +98,7 @@ def render_dashboard(df):
             margin=dict(t=40, b=20, l=20, r=20),
             legend=dict(orientation="h", yanchor="bottom", y=-0.1, xanchor="center", x=0.5)
         )
-        st.plotly_chart(fig_pie, use_container_width=True)
+        st.plotly_chart(fig_pie, width="stretch")
 
     with col_right:
         st.subheader("Attendance vs Final Exam Score")
@@ -118,7 +118,7 @@ def render_dashboard(df):
             margin=dict(t=40, b=20, l=20, r=20),
             legend=dict(orientation="h", yanchor="bottom", y=-0.2, xanchor="center", x=0.5)
         )
-        st.plotly_chart(fig_att, use_container_width=True)
+        st.plotly_chart(fig_att, width="stretch")
 
     # Charts Row 2
     col_study, col_box = st.columns([1, 1])
@@ -138,7 +138,7 @@ def render_dashboard(df):
             margin=dict(t=40, b=20, l=20, r=20),
             legend=dict(orientation="h", yanchor="bottom", y=-0.2, xanchor="center", x=0.5)
         )
-        st.plotly_chart(fig_study, use_container_width=True)
+        st.plotly_chart(fig_study, width="stretch")
 
     with col_box:
         st.subheader("Internal Assessment Distribution")
@@ -156,7 +156,7 @@ def render_dashboard(df):
             margin=dict(t=40, b=20, l=20, r=20),
             showlegend=False
         )
-        st.plotly_chart(fig_box, use_container_width=True)
+        st.plotly_chart(fig_box, width="stretch")
 
     # At-Risk Students Section
     st.subheader("🚨 Students Requiring Academic Support (Intervention Priority)")
@@ -168,7 +168,7 @@ def render_dashboard(df):
 
     st.dataframe(
         at_risk_df.style.background_gradient(subset=["final_exam_score", "attendance_percentage"], cmap="Reds_r"),
-        use_container_width=True,
+        width="stretch",
         height=280
     )
 

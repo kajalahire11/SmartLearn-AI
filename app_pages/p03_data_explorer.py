@@ -86,7 +86,7 @@ def render_data_explorer(df):
             filtered_df = filtered_df[filtered_df["student_id"].str.contains(search_id.strip(), case=False, na=False)]
 
         st.caption(f"Showing {len(filtered_df):,} of {len(df):,} total records")
-        st.dataframe(filtered_df, use_container_width=True, height=360)
+        st.dataframe(filtered_df, width="stretch", height=360)
 
         # Download Filtered Data Button
         csv_data = filtered_df.to_csv(index=False).encode("utf-8")
@@ -99,7 +99,7 @@ def render_data_explorer(df):
 
         st.markdown("---")
         st.subheader("Statistical Summary (Numerical Attributes)")
-        st.dataframe(df.describe().T.style.format("{:.2f}"), use_container_width=True)
+        st.dataframe(df.describe().T.style.format("{:.2f}"), width="stretch")
 
         st.markdown("---")
         st.subheader("Feature Missing Value & Type Audit")
@@ -116,7 +116,7 @@ def render_data_explorer(df):
         st.subheader("Official Data Dictionary & Schema Specification")
         st.caption("Detailed pedagogical description of all student attributes, data types, value domains, and machine learning roles.")
         dict_df = pd.DataFrame(DATA_DICTIONARY)
-        st.dataframe(dict_df, use_container_width=True, height=500)
+        st.dataframe(dict_df, width="stretch", height=500)
 
         st.markdown("""
             > **Pedagogical Note for Syllabus Assignment 1 & 3:**
@@ -136,7 +136,7 @@ def render_data_explorer(df):
                 if is_valid:
                     st.success("✅ Dataset Validation Successful! All required student features are verified.")
                     st.session_state["active_dataset"] = custom_df
-                    st.dataframe(custom_df.head(10), use_container_width=True)
+                    st.dataframe(custom_df.head(10), width="stretch")
                     st.info("The uploaded dataset is now set as the active dataset across the application.")
                 else:
                     st.error(f"❌ Validation Error: {msg}")

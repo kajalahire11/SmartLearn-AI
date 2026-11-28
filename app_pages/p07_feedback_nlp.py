@@ -106,7 +106,7 @@ def render_feedback_nlp():
                     )
                     fig_p.update_traces(texttemplate="%{text:.1f}%", textposition="outside")
                     fig_p.update_layout(height=200, margin=dict(t=10, b=10, l=10, r=10), showlegend=False)
-                    st.plotly_chart(fig_p, use_container_width=True)
+                    st.plotly_chart(fig_p, width="stretch")
 
                 st.markdown("##### Cleaned Preprocessed Tokens:")
                 st.code(pred_res["cleaned_text"])
@@ -147,7 +147,7 @@ def render_feedback_nlp():
             labels=dict(x="Predicted Sentiment", y="True Sentiment")
         )
         fig_cm.update_layout(height=360, margin=dict(t=40, b=20, l=20, r=20))
-        st.plotly_chart(fig_cm, use_container_width=True)
+        st.plotly_chart(fig_cm, width="stretch")
 
     with tab_data:
         st.subheader("Student Feedback Corpus")
@@ -162,7 +162,7 @@ def render_feedback_nlp():
                 color_discrete_map={"Positive": "#10B981", "Neutral": "#F59E0B", "Negative": "#EF4444"},
                 title="Sentiment Class Proportion"
             )
-            st.plotly_chart(fig_pie, use_container_width=True)
+            st.plotly_chart(fig_pie, width="stretch")
         with c_asp:
             fig_asp = px.bar(
                 df_feedback["aspect"].value_counts().reset_index(),
@@ -172,9 +172,9 @@ def render_feedback_nlp():
                 title="Feedback Categorized by Department Aspect"
             )
             fig_asp.update_layout(showlegend=False)
-            st.plotly_chart(fig_asp, use_container_width=True)
+            st.plotly_chart(fig_asp, width="stretch")
 
-        st.dataframe(df_feedback, use_container_width=True, height=350)
+        st.dataframe(df_feedback, width="stretch", height=350)
 
 if __name__ == "__main__":
     import os, sys

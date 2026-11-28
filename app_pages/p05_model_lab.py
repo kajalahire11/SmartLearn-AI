@@ -65,7 +65,7 @@ def render_model_lab(df):
                              "F1-Score (Macro)": "{:.4f}",
                              "Training Time (ms)": "{:.2f}"
                          }),
-            use_container_width=True
+            width="stretch"
         )
 
         st.markdown("#### Comparative Metrics Visualization")
@@ -87,7 +87,7 @@ def render_model_lab(df):
         )
         fig_comp.update_traces(texttemplate="%{text:.3f}", textposition="outside")
         fig_comp.update_layout(yaxis_range=[0.0, 1.1], height=400, margin=dict(t=40, b=20, l=20, r=20))
-        st.plotly_chart(fig_comp, use_container_width=True)
+        st.plotly_chart(fig_comp, width="stretch")
 
         st.markdown("#### Training Latency (Efficiency Comparison)")
         fig_time = px.bar(
@@ -100,7 +100,7 @@ def render_model_lab(df):
         )
         fig_time.update_traces(texttemplate="%{text:.1f} ms", textposition="outside")
         fig_time.update_layout(height=320, margin=dict(t=40, b=20, l=20, r=20), showlegend=False)
-        st.plotly_chart(fig_time, use_container_width=True)
+        st.plotly_chart(fig_time, width="stretch")
 
         if st.button("🔄 Retrain All Models on Current Dataset"):
             with st.spinner("Retraining all models with cross-validation..."):
@@ -147,7 +147,7 @@ def render_model_lab(df):
             margin=dict(t=40, b=20, l=20, r=20),
             legend=dict(orientation="h", yanchor="bottom", y=-0.25, xanchor="center", x=0.5)
         )
-        st.plotly_chart(fig_k, use_container_width=True)
+        st.plotly_chart(fig_k, width="stretch")
 
         st.markdown("""
             ##### 💡 Mathematical & Pedagogical Interpretation of K:
@@ -168,7 +168,7 @@ def render_model_lab(df):
             color_continuous_scale="Blues",
             labels=dict(x="Predicted Class", y="True Class")
         )
-        st.plotly_chart(fig_cm_knn, use_container_width=True)
+        st.plotly_chart(fig_cm_knn, width="stretch")
 
     with tab_trees:
         st.subheader("Syllabus Assignment 6: Decision Tree & Random Forest Comparison")
@@ -208,18 +208,18 @@ def render_model_lab(df):
             title="Gini Feature Importance Comparison (Single Tree vs Forest Ensemble)"
         )
         fig_feat_comp.update_layout(height=420, margin=dict(t=40, b=20, l=20, r=20))
-        st.plotly_chart(fig_feat_comp, use_container_width=True)
+        st.plotly_chart(fig_feat_comp, width="stretch")
 
         # Confusion Matrices
         c_cm1, c_cm2 = st.columns(2)
         with c_cm1:
             st.markdown("##### Decision Tree Confusion Matrix")
             fig_cm_dt = px.imshow(np.array(dt_res["confusion_matrix"]), text_auto=True, x=results["class_names"], y=results["class_names"], color_continuous_scale="Greens")
-            st.plotly_chart(fig_cm_dt, use_container_width=True)
+            st.plotly_chart(fig_cm_dt, width="stretch")
         with c_cm2:
             st.markdown("##### Random Forest Confusion Matrix")
             fig_cm_rf = px.imshow(np.array(rf_res["confusion_matrix"]), text_auto=True, x=results["class_names"], y=results["class_names"], color_continuous_scale="Teal")
-            st.plotly_chart(fig_cm_rf, use_container_width=True)
+            st.plotly_chart(fig_cm_rf, width="stretch")
 
     with tab_nb:
         st.subheader("Syllabus Assignment 8: Gaussian Naive Bayes Classification")
@@ -247,7 +247,7 @@ def render_model_lab(df):
             color_continuous_scale="Purples",
             labels=dict(x="Predicted", y="True")
         )
-        st.plotly_chart(fig_cm_gnb, use_container_width=True)
+        st.plotly_chart(fig_cm_gnb, width="stretch")
 
         st.markdown("#### Detailed Classification Report (Per-Class Precision, Recall, F1)")
         gnb_dict = gnb_res["classification_report_dict"]

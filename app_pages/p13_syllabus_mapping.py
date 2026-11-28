@@ -119,7 +119,7 @@ def render_syllabus_mapping():
     """, unsafe_allow_html=True)
 
     mapping_df = pd.DataFrame(SYLLABUS_MAPPING)
-    st.dataframe(mapping_df, use_container_width=True, height=480)
+    st.dataframe(mapping_df, width="stretch", height=480)
 
     st.markdown("---")
     st.subheader("Interactive Assignment Explorer")

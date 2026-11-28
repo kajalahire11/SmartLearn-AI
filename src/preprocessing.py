@@ -48,6 +48,14 @@ CATEGORICAL_COLS = [
     "extracurricular_participation"
 ]
 
+STUDENT_CLUSTERING_FEATURES = [
+    "study_hours_per_day",
+    "attendance_percentage",
+    "previous_exam_score",
+    "assignment_score",
+    "internal_marks"
+]
+
 TARGET_COL = "performance_category"
 
 def load_student_dataset(file_path=None):
@@ -88,7 +96,7 @@ def get_dataset_summary(df):
     }
     return summary
 
-def preprocess_features(df, is_training=True, scaler_type="standard", artifact_dir=MODELS_DIR):
+def preprocess_features(df, is_training=True, scaler_type="standard", feature_cols=None, artifact_dir=MODELS_DIR):
     """
     Applies rigorous data preprocessing:
     1. Numerical Imputation (Median)
@@ -98,55 +106,130 @@ def preprocess_features(df, is_training=True, scaler_type="standard", artifact_d
     
     PREVENTS DATA LEAKAGE: Scalers and encoders are fitted on training data only
     and saved to disk for consistent inference.
+
+    Supports both full 11-feature student datasets and custom feature subsets
+    (such as STUDENT_CLUSTERING_FEATURES) without KeyError or shape mismatches.
     """
     os.makedirs(artifact_dir, exist_ok=True)
     df_clean = df.copy()
 
-    # Numerical Imputer
-    num_imputer_path = os.path.join(artifact_dir, "num_imputer.joblib")
-    if is_training:
-        num_imputer = SimpleImputer(strategy="median")
-        df_clean[NUMERICAL_COLS] = num_imputer.fit_transform(df_clean[NUMERICAL_COLS])
-        joblib.dump(num_imputer, num_imputer_path)
+    # Determine which features should be preprocessed
+    if feature_cols is not None:
+        active_cols = [c for c in feature_cols if c in df.columns]
     else:
-        if os.path.exists(num_imputer_path):
-            num_imputer = joblib.load(num_imputer_path)
-            df_clean[NUMERICAL_COLS] = num_imputer.transform(df_clean[NUMERICAL_COLS])
+        # Check if all standard required columns are present
+        if all(col in df.columns for col in NUMERICAL_COLS) and all(col in df.columns for col in CATEGORICAL_COLS):
+            active_cols = NUMERICAL_COLS + CATEGORICAL_COLS
+        else:
+            # Subset of student columns or custom subset
+            known_cols = [c for c in (NUMERICAL_COLS + CATEGORICAL_COLS) if c in df.columns]
+            if known_cols:
+                # Maintain original column ordering from df.columns where possible
+                active_cols = [c for c in df.columns if c in known_cols]
+            else:
+                active_cols = [c for c in df.columns if pd.api.types.is_numeric_dtype(df[c])]
 
-    # Categorical Encoding
+    # Split active columns into numerical and categorical subsets
+    active_num_cols = [c for c in active_cols if c in NUMERICAL_COLS or (c not in CATEGORICAL_COLS and c in df.columns and pd.api.types.is_numeric_dtype(df[c]))]
+    active_cat_cols = [c for c in active_cols if c in CATEGORICAL_COLS or (c not in NUMERICAL_COLS and c in df.columns and not pd.api.types.is_numeric_dtype(df[c]))]
+
+    # 1. Numerical Imputation
+    num_imputer_path = os.path.join(artifact_dir, "num_imputer.joblib")
+    if active_num_cols:
+        if active_num_cols == NUMERICAL_COLS:
+            # Standard full feature set
+            if is_training:
+                num_imputer = SimpleImputer(strategy="median")
+                df_clean[NUMERICAL_COLS] = num_imputer.fit_transform(df_clean[NUMERICAL_COLS])
+                joblib.dump(num_imputer, num_imputer_path)
+            else:
+                if os.path.exists(num_imputer_path):
+                    num_imputer = joblib.load(num_imputer_path)
+                    df_clean[NUMERICAL_COLS] = num_imputer.transform(df_clean[NUMERICAL_COLS])
+        else:
+            # Subset of numerical features (e.g. STUDENT_CLUSTERING_FEATURES)
+            if is_training:
+                imputer = SimpleImputer(strategy="median")
+                df_clean[active_num_cols] = imputer.fit_transform(df_clean[active_num_cols])
+            else:
+                # Use learned medians from num_imputer if available for these specific columns
+                if os.path.exists(num_imputer_path):
+                    num_imputer = joblib.load(num_imputer_path)
+                    if hasattr(num_imputer, "feature_names_in_"):
+                        stat_map = dict(zip(num_imputer.feature_names_in_, num_imputer.statistics_))
+                        for col in active_num_cols:
+                            med_val = stat_map.get(col, df_clean[col].median())
+                            df_clean[col] = df_clean[col].fillna(med_val)
+                    else:
+                        imputer = SimpleImputer(strategy="median")
+                        df_clean[active_num_cols] = imputer.fit_transform(df_clean[active_num_cols])
+                else:
+                    imputer = SimpleImputer(strategy="median")
+                    df_clean[active_num_cols] = imputer.fit_transform(df_clean[active_num_cols])
+
+    # 2. Categorical Encoding
     encoders_path = os.path.join(artifact_dir, "categorical_encoders.joblib")
     cat_encoders = {}
-    
-    if is_training:
-        for col in CATEGORICAL_COLS:
-            le = LabelEncoder()
-            # Handle potential missing in categoricals
-            df_clean[col] = df_clean[col].fillna("Unknown").astype(str)
-            df_clean[col] = le.fit_transform(df_clean[col])
-            cat_encoders[col] = le
-        joblib.dump(cat_encoders, encoders_path)
-    else:
-        if os.path.exists(encoders_path):
-            cat_encoders = joblib.load(encoders_path)
-            for col in CATEGORICAL_COLS:
-                le = cat_encoders[col]
-                # Map unseen categories safely to 0
-                val_series = df_clean[col].fillna("Unknown").astype(str)
-                df_clean[col] = val_series.map(lambda s: le.transform([s])[0] if s in le.classes_ else 0)
+    if active_cat_cols:
+        if is_training:
+            if set(active_cat_cols) == set(CATEGORICAL_COLS):
+                for col in CATEGORICAL_COLS:
+                    le = LabelEncoder()
+                    df_clean[col] = df_clean[col].fillna("Unknown").astype(str)
+                    df_clean[col] = le.fit_transform(df_clean[col])
+                    cat_encoders[col] = le
+                joblib.dump(cat_encoders, encoders_path)
+            else:
+                for col in active_cat_cols:
+                    le = LabelEncoder()
+                    df_clean[col] = df_clean[col].fillna("Unknown").astype(str)
+                    df_clean[col] = le.fit_transform(df_clean[col])
+        else:
+            if os.path.exists(encoders_path):
+                cat_encoders = joblib.load(encoders_path)
+                for col in active_cat_cols:
+                    val_series = df_clean[col].fillna("Unknown").astype(str)
+                    if col in cat_encoders:
+                        le = cat_encoders[col]
+                        df_clean[col] = val_series.map(lambda s: le.transform([s])[0] if s in le.classes_ else 0)
+                    else:
+                        le = LabelEncoder()
+                        df_clean[col] = le.fit_transform(val_series)
 
-    # Feature List
-    feature_cols = NUMERICAL_COLS + CATEGORICAL_COLS
+    # 3. Feature Scaling
+    # Order active columns consistently
+    feature_cols = active_num_cols + active_cat_cols
 
-    # Feature Scaling
-    scaler_path = os.path.join(artifact_dir, f"{scaler_type}_scaler.joblib")
     if is_training:
         scaler = StandardScaler() if scaler_type == "standard" else MinMaxScaler()
         X_scaled = scaler.fit_transform(df_clean[feature_cols])
-        joblib.dump(scaler, scaler_path)
-        joblib.dump(feature_cols, os.path.join(artifact_dir, "feature_cols.joblib"))
+        if set(feature_cols) == set(NUMERICAL_COLS + CATEGORICAL_COLS):
+            scaler_path = os.path.join(artifact_dir, f"{scaler_type}_scaler.joblib")
+            joblib.dump(scaler, scaler_path)
+            joblib.dump(feature_cols, os.path.join(artifact_dir, "feature_cols.joblib"))
+        elif set(feature_cols) == set(STUDENT_CLUSTERING_FEATURES):
+            joblib.dump(scaler, os.path.join(artifact_dir, "kmeans_student_scaler.joblib"))
     else:
-        scaler = joblib.load(scaler_path)
-        X_scaled = scaler.transform(df_clean[feature_cols])
+        clustering_scaler_path = os.path.join(artifact_dir, "kmeans_student_scaler.joblib")
+        standard_scaler_path = os.path.join(artifact_dir, f"{scaler_type}_scaler.joblib")
+
+        if set(feature_cols) == set(STUDENT_CLUSTERING_FEATURES) and os.path.exists(clustering_scaler_path):
+            scaler = joblib.load(clustering_scaler_path)
+            order = list(scaler.feature_names_in_) if hasattr(scaler, "feature_names_in_") else feature_cols
+            X_scaled = scaler.transform(df_clean[order])
+            feature_cols = order
+        elif os.path.exists(standard_scaler_path):
+            scaler = joblib.load(standard_scaler_path)
+            if hasattr(scaler, "feature_names_in_") and list(scaler.feature_names_in_) == list(feature_cols):
+                X_scaled = scaler.transform(df_clean[feature_cols])
+            elif not hasattr(scaler, "feature_names_in_") and set(feature_cols) == set(NUMERICAL_COLS + CATEGORICAL_COLS):
+                X_scaled = scaler.transform(df_clean[feature_cols])
+            else:
+                fresh_scaler = StandardScaler() if scaler_type == "standard" else MinMaxScaler()
+                X_scaled = fresh_scaler.fit_transform(df_clean[feature_cols])
+        else:
+            fresh_scaler = StandardScaler() if scaler_type == "standard" else MinMaxScaler()
+            X_scaled = fresh_scaler.fit_transform(df_clean[feature_cols])
 
     return X_scaled, feature_cols, df_clean
 

@@ -62,7 +62,7 @@ def render_clustering(df):
             )
             fig_elbow.add_vline(x=selected_k, line_dash="dash", line_color="#EF4444", annotation_text=f"Current K={selected_k}")
             fig_elbow.update_layout(height=360, margin=dict(t=40, b=20, l=20, r=20))
-            st.plotly_chart(fig_elbow, use_container_width=True)
+            st.plotly_chart(fig_elbow, width="stretch")
 
         with col_s:
             fig_sil = px.bar(
@@ -74,7 +74,7 @@ def render_clustering(df):
                 title="Silhouette Score Analysis Across K"
             )
             fig_sil.update_layout(height=360, margin=dict(t=40, b=20, l=20, r=20), showlegend=False)
-            st.plotly_chart(fig_sil, use_container_width=True)
+            st.plotly_chart(fig_sil, width="stretch")
 
         st.markdown("---")
         st.subheader("Interactive 2D & 3D PCA Cluster Projections")
@@ -92,7 +92,7 @@ def render_clustering(df):
                 title="2D Principal Component Space"
             )
             fig_pca2d.update_layout(height=420, margin=dict(t=40, b=20, l=20, r=20))
-            st.plotly_chart(fig_pca2d, use_container_width=True)
+            st.plotly_chart(fig_pca2d, width="stretch")
 
         with col_3d:
             fig_pca3d = px.scatter_3d(
@@ -105,7 +105,7 @@ def render_clustering(df):
                 title="3D Principal Component Topology"
             )
             fig_pca3d.update_layout(height=420, margin=dict(t=40, b=20, l=20, r=20))
-            st.plotly_chart(fig_pca3d, use_container_width=True)
+            st.plotly_chart(fig_pca3d, width="stretch")
 
     with tab_profiles:
         st.subheader("Data-Driven Cohort Archetypes & Centroid Analysis")
@@ -150,7 +150,7 @@ def render_clustering(df):
             title="Cluster Centroid Coordinates Across Feature Axes"
         )
         fig_par.update_layout(height=360, margin=dict(t=40, b=20, l=20, r=20))
-        st.plotly_chart(fig_par, use_container_width=True)
+        st.plotly_chart(fig_par, width="stretch")
 
     with tab_dendro:
         st.subheader("Hierarchical Agglomerative Clustering & Dendrogram")
@@ -162,9 +162,8 @@ def render_clustering(df):
         with col_dist:
             dist_choice = st.selectbox("Distance Metric:", ["euclidean"])
 
-        from sklearn.preprocessing import StandardScaler
-        scaler = StandardScaler()
-        X_scaled = scaler.fit_transform(df[STUDENT_CLUSTERING_FEATURES])
+        from src.preprocessing import preprocess_features
+        X_scaled, _, _ = preprocess_features(df[STUDENT_CLUSTERING_FEATURES], is_training=False, scaler_type="standard")
 
         with st.spinner("Computing hierarchical linkage matrix..."):
             hier_res = compute_hierarchical_clustering(X_scaled, method=linkage_choice, metric=dist_choice, n_clusters=selected_k)

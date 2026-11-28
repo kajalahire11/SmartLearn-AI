@@ -71,7 +71,7 @@ def render_predictions(df):
         with c_btn:
             st.write("")
             st.write("")
-            predict_btn = st.button("🚀 Predict Student Performance", type="primary", use_container_width=True)
+            predict_btn = st.button("🚀 Predict Student Performance", type="primary", width="stretch")
 
         if predict_btn or "last_prediction" in st.session_state:
             student_payload = {
@@ -171,7 +171,7 @@ def render_predictions(df):
                 )
                 fig_prob.update_layout(height=240, margin=dict(t=20, b=20, l=20, r=20), showlegend=False)
                 fig_prob.update_traces(texttemplate="%{text:.1f}%", textposition="outside")
-                st.plotly_chart(fig_prob, use_container_width=True)
+                st.plotly_chart(fig_prob, width="stretch")
 
             # Feature Attribution Breakdown
             st.markdown("#### Feature Influence Analysis (Deviation from Cohort Norm)")
@@ -189,7 +189,7 @@ def render_predictions(df):
                     title="Student Features vs Cohort Standard Normal Score"
                 )
                 fig_feat.update_layout(height=320, margin=dict(t=30, b=20, l=20, r=20))
-                st.plotly_chart(fig_feat, use_container_width=True)
+                st.plotly_chart(fig_feat, width="stretch")
 
             # Support & Recommendations
             st.markdown("#### 💡 Diagnostic Insights & Tailored Action Plan")
@@ -209,7 +209,7 @@ def render_predictions(df):
                 data=pdf_bytes,
                 file_name=f"SmartLearn_Diagnostic_Report.pdf",
                 mime="application/pdf",
-                use_container_width=True
+                width="stretch"
             )
 
     with tab_batch:
@@ -221,7 +221,7 @@ def render_predictions(df):
             try:
                 batch_df = pd.read_csv(uploaded_file)
                 st.write(f"Loaded {len(batch_df)} rows and {len(batch_df.columns)} columns.")
-                st.dataframe(batch_df.head(5), use_container_width=True)
+                st.dataframe(batch_df.head(5), width="stretch")
 
                 batch_model = st.selectbox(
                     "Model to use for Batch Prediction:",
@@ -234,7 +234,7 @@ def render_predictions(df):
                         pred_df = predict_batch_students(batch_df, model_name=batch_model)
                         st.success(f"Batch prediction complete! Evaluated {len(pred_df)} students.")
                         
-                        st.dataframe(pred_df.head(10), use_container_width=True)
+                        st.dataframe(pred_df.head(10), width="stretch")
                         
                         csv_data = pred_df.to_csv(index=False).encode("utf-8")
                         st.download_button(
@@ -242,7 +242,7 @@ def render_predictions(df):
                             data=csv_data,
                             file_name="SmartLearn_Batch_Predictions.csv",
                             mime="text/csv",
-                            use_container_width=True
+                            width="stretch"
                         )
             except Exception as e:
                 st.error(f"Error processing uploaded CSV: {str(e)}")

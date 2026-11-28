@@ -110,7 +110,7 @@ def render_transformer_lab():
             title=f"Multi-Head Self-Attention Head Map (Scaled Dot-Product Weights)"
         )
         fig_attn.update_layout(height=480, margin=dict(t=40, b=20, l=20, r=20))
-        st.plotly_chart(fig_attn, use_container_width=True)
+        st.plotly_chart(fig_attn, width="stretch")
 
         st.caption("Darker/yellow cells reflect high attention coefficients where the query token strongly routes information from the target key token.")
 

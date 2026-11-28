@@ -48,7 +48,7 @@ def render_sales_clustering():
     with tab_overview:
         st.subheader("sales_data_sample.csv Preview")
         st.caption(f"Loaded {len(df_sales_raw)} retail transactions with {len(df_sales_raw.columns)} attributes.")
-        st.dataframe(df_sales_raw.head(10), use_container_width=True)
+        st.dataframe(df_sales_raw.head(10), width="stretch")
 
         col_c1, col_c2, col_c3 = st.columns(3)
         col_c1.metric("Total Transactions", f"{len(df_sales_raw):,}")
@@ -88,7 +88,7 @@ def render_sales_clustering():
                 title="Elbow Curve for Sales Data (Inertia vs K)"
             )
             fig_elbow.add_vline(x=k_sales, line_dash="dash", line_color="#EF4444", annotation_text=f"Selected K={k_sales}")
-            st.plotly_chart(fig_elbow, use_container_width=True)
+            st.plotly_chart(fig_elbow, width="stretch")
 
         with col_s:
             fig_sil = px.bar(
@@ -99,7 +99,7 @@ def render_sales_clustering():
                 labels={"x": "Number of Clusters (K)", "y": "Silhouette Score"},
                 title="Silhouette Separation Across K"
             )
-            st.plotly_chart(fig_sil, use_container_width=True)
+            st.plotly_chart(fig_sil, width="stretch")
 
         st.markdown("#### 2D PCA Projections of Sales Clusters")
         fig_pca = px.scatter(
@@ -110,7 +110,7 @@ def render_sales_clustering():
             hover_data=["ORDERNUMBER", "PRODUCTLINE", "QUANTITYORDERED", "SALES", "DEALSIZE"],
             title=f"Sales Transactions Partitioned into K={k_sales} Clusters"
         )
-        st.plotly_chart(fig_pca, use_container_width=True)
+        st.plotly_chart(fig_pca, width="stretch")
 
         st.markdown("#### Cluster Centroids (Mean Metrics per Segment)")
         centroids_df = pd.DataFrame(sales_res["cluster_means"])

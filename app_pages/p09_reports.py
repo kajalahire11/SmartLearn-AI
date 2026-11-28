@@ -42,7 +42,7 @@ def render_reports(df):
             export_df = export_df[export_df["support_needed"] == "Yes"]
 
         st.write(f"Prepared **{len(export_df)}** student records for download.")
-        st.dataframe(export_df.head(10), use_container_width=True)
+        st.dataframe(export_df.head(10), width="stretch")
 
         csv_bytes = export_df.to_csv(index=False).encode("utf-8")
         st.download_button(
@@ -60,7 +60,7 @@ def render_reports(df):
         comp_path = os.path.join(MODELS_DIR, "models_comparison.joblib")
         if os.path.exists(comp_path):
             comp_df = joblib.load(comp_path)
-            st.dataframe(comp_df, use_container_width=True)
+            st.dataframe(comp_df, width="stretch")
 
             csv_bench = comp_df.to_csv(index=False).encode("utf-8")
             col_b1, col_b2 = st.columns(2)
@@ -99,7 +99,7 @@ def render_reports(df):
                 file_name="SmartLearn_Student_Diagnostic_Report.pdf",
                 mime="application/pdf",
                 type="primary",
-                use_container_width=True
+                width="stretch"
             )
         else:
             st.info("Tip: Run a student prediction on the 'Student Performance Prediction' page to generate an active diagnostic report. Alternatively, click below to generate a sample benchmark report.")

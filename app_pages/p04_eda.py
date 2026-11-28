@@ -52,7 +52,7 @@ def render_eda(df):
                 title=f"Distribution & Density of {num_feat.replace('_', ' ').title()}"
             )
             fig_hist.update_layout(margin=dict(t=40, b=20, l=20, r=20))
-            st.plotly_chart(fig_hist, use_container_width=True)
+            st.plotly_chart(fig_hist, width="stretch")
 
         with col_b:
             fig_cdf = px.ecdf(
@@ -63,7 +63,7 @@ def render_eda(df):
                 title=f"Empirical Cumulative Distribution Function (ECDF) for {num_feat.replace('_', ' ').title()}"
             )
             fig_cdf.update_layout(margin=dict(t=40, b=20, l=20, r=20))
-            st.plotly_chart(fig_cdf, use_container_width=True)
+            st.plotly_chart(fig_cdf, width="stretch")
 
         st.markdown("#### Categorical Attributes Distribution")
         cat_feat = st.selectbox("Select Categorical Feature:", CATEGORICAL_COLS + ["performance_category", "support_needed"])
@@ -79,7 +79,7 @@ def render_eda(df):
             title=f"Frequency Breakdown: {cat_feat.replace('_', ' ').title()}"
         )
         fig_bar.update_layout(height=320, margin=dict(t=40, b=20, l=20, r=20), showlegend=False)
-        st.plotly_chart(fig_bar, use_container_width=True)
+        st.plotly_chart(fig_bar, width="stretch")
 
     with tab_bi:
         st.subheader("Bivariate Association & Feature Comparisons")
@@ -102,7 +102,7 @@ def render_eda(df):
             title=f"Bivariate Scatter: {x_var.replace('_', ' ').title()} vs {y_var.replace('_', ' ').title()}"
         )
         fig_scatter.update_layout(height=450, margin=dict(t=40, b=20, l=20, r=20))
-        st.plotly_chart(fig_scatter, use_container_width=True)
+        st.plotly_chart(fig_scatter, width="stretch")
 
         st.markdown("#### Categorical vs Numerical Impact (Box & Violin Analysis)")
         v_cat = st.selectbox("Categorical Grouping:", CATEGORICAL_COLS, index=1)
@@ -118,7 +118,7 @@ def render_eda(df):
             title=f"{v_num.replace('_', ' ').title()} across {v_cat.replace('_', ' ').title()}"
         )
         fig_violin.update_layout(height=400, margin=dict(t=40, b=20, l=20, r=20), showlegend=False)
-        st.plotly_chart(fig_violin, use_container_width=True)
+        st.plotly_chart(fig_violin, width="stretch")
 
     with tab_multi:
         st.subheader("Multivariate Correlation & Interaction Analysis")
@@ -136,7 +136,7 @@ def render_eda(df):
             title="Pearson Correlation Matrix (All Numerical Features)"
         )
         fig_corr.update_layout(height=520, margin=dict(t=40, b=20, l=20, r=20))
-        st.plotly_chart(fig_corr, use_container_width=True)
+        st.plotly_chart(fig_corr, width="stretch")
 
         st.markdown("#### 3D Multivariate Feature Space")
         fig_3d = px.scatter_3d(
@@ -150,7 +150,7 @@ def render_eda(df):
             title="3D Student Feature Topology (Attendance × Study Hours × Final Score)"
         )
         fig_3d.update_layout(height=550, margin=dict(t=40, b=20, l=20, r=20))
-        st.plotly_chart(fig_3d, use_container_width=True)
+        st.plotly_chart(fig_3d, width="stretch")
 
     with tab_sns:
         st.subheader("Matplotlib & Seaborn Syllabus Laboratory (Assignment 4)")

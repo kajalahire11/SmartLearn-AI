@@ -114,7 +114,7 @@ def render_fake_news():
                     )
                     fig_p.update_traces(texttemplate="%{text:.1f}%", textposition="outside")
                     fig_p.update_layout(height=220, margin=dict(t=20, b=20, l=20, r=20), showlegend=False)
-                    st.plotly_chart(fig_p, use_container_width=True)
+                    st.plotly_chart(fig_p, width="stretch")
 
     with tab_eval:
         st.subheader("Assignment 9 Performance Benchmark")
@@ -149,12 +149,12 @@ def render_fake_news():
             color_continuous_scale="Reds",
             labels=dict(x="Predicted Class", y="True Ground Truth")
         )
-        st.plotly_chart(fig_cm, use_container_width=True)
+        st.plotly_chart(fig_cm, width="stretch")
 
     with tab_data:
         st.subheader("Labeled Fake News Dataset Explorer")
         st.caption(f"Curated dataset of {len(df_news)} news stories with balanced Real/Fake annotations.")
-        st.dataframe(df_news, use_container_width=True, height=400)
+        st.dataframe(df_news, width="stretch", height=400)
 
 if __name__ == "__main__":
     import os, sys
