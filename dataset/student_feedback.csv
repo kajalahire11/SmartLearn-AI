@@ -1,0 +1,245 @@
+feedback_id,course_code,aspect,feedback_text,sentiment
+FB0025,CS403-Deep Learning,Instruction,Excellent support from faculty during project guidance and code debugging. Gained solid skills.,Positive
+FB0007,CS403-Deep Learning,Curriculum,Comprehensive tutorials and very engaging classroom discussions.,Positive
+FB0154,CS401-Machine Learning,Support,The syllabus is standard and covers textbook theory adequately. Average experience.,Neutral
+FB0212,CS402-Data Mining,Support,Difficult to reach the professor outside of lecture hours for project mentorship.,Negative
+FB0199,CS405-Artificial Intelligence,Lab & Facilities,Too many dry theoretical proofs without demonstrating Python code in Jupyter notebooks.,Negative
+FB0177,CS405-Artificial Intelligence,Support,The classroom projector was faulty for two weeks and disrupted lecture comprehension.,Negative
+FB0193,CS401-Machine Learning,Assessment,Feedback on homework assignments was delayed by over four weeks.,Negative
+FB0125,CS402-Data Mining,Instruction,The syllabus is standard and covers textbook theory adequately. Needs moderate refinement.,Neutral
+FB0010,CS401-Machine Learning,Curriculum,Comprehensive tutorials and very engaging classroom discussions. Great learning experience overall.,Positive
+FB0102,CS401-Machine Learning,Lab & Facilities,The syllabus is standard and covers textbook theory adequately.,Neutral
+FB0046,CS401-Machine Learning,Lab & Facilities,The course curriculum is well structured and very industry relevant.,Positive
+FB0234,CS405-Artificial Intelligence,Curriculum,Lack of real-world datasets in class exercises; theoretical examples were overly simplistic.,Negative
+FB0118,CS405-Artificial Intelligence,Lab & Facilities,"Attendance was strictly monitored, but practical time in computer lab was sufficient.",Neutral
+FB0178,CS403-Deep Learning,Assessment,Outdated lab computers and frequent network disconnections hampered our project progress. Frustrating experience.,Negative
+FB0083,CS402-Data Mining,Lab & Facilities,Great energy in lectures! Complex concepts like bias-variance tradeoff became crystal clear.,Positive
+FB0147,CS401-Machine Learning,Instruction,"Attendance was strictly monitored, but practical time in computer lab was sufficient. Average experience.",Neutral
+FB0201,CS402-Data Mining,Curriculum,The lecture slides were copied verbatim from the textbook with little practical insight. Frustrating experience.,Negative
+FB0016,CS405-Artificial Intelligence,Lab & Facilities,The course curriculum is well structured and very industry relevant.,Positive
+FB0067,CS402-Data Mining,Instruction,The practical demonstrations of K-Means clustering helped me solve real business datasets.,Positive
+FB0143,CS405-Artificial Intelligence,Curriculum,"Lab infrastructure is decent, though Python library versions needed manual updates.",Neutral
+FB0034,CS402-Data Mining,Support,The course curriculum is well structured and very industry relevant. Great learning experience overall.,Positive
+FB0020,CS405-Artificial Intelligence,Support,The grading was transparent and feedback on assignments was constructive and timely. Highly recommended!,Positive
+FB0110,CS402-Data Mining,Support,Lectures were held on schedule and doubts were addressed during designated office hours.,Neutral
+FB0031,CS403-Deep Learning,Curriculum,The professor explains machine learning concepts with great clarity and real-world intuition. Gained solid skills.,Positive
+FB0187,CS403-Deep Learning,Curriculum,The lecture slides were copied verbatim from the textbook with little practical insight.,Negative
+FB0121,CS403-Deep Learning,Assessment,"Course lectures are satisfactory, though the pace was slightly fast during math derivations.",Neutral
+FB0011,CS401-Machine Learning,Lab & Facilities,Interactive quizzes and coding assignments made understanding complex algorithms enjoyable. Highly recommended!,Positive
+FB0074,CS403-Deep Learning,Lab & Facilities,Excellent support from faculty during project guidance and code debugging. Gained solid skills.,Positive
+FB0160,CS403-Deep Learning,Instruction,"Lab infrastructure is decent, though Python library versions needed manual updates. Acceptable for standard syllabus.",Neutral
+FB0157,CS402-Data Mining,Assessment,Grading was fair and completed within the expected university timeline. Needs moderate refinement.,Neutral
+FB0113,CS403-Deep Learning,Lab & Facilities,"Lab infrastructure is decent, though Python library versions needed manual updates. Needs moderate refinement.",Neutral
+FB0219,CS401-Machine Learning,Assessment,The classroom projector was faulty for two weeks and disrupted lecture comprehension. Frustrating experience.,Negative
+FB0026,CS403-Deep Learning,Lab & Facilities,The instructor was always approachable and motivated students to participate in hackathons.,Positive
+FB0061,CS401-Machine Learning,Lab & Facilities,Great energy in lectures! Complex concepts like bias-variance tradeoff became crystal clear. Great learning experience overall.,Positive
+FB0019,CS405-Artificial Intelligence,Assessment,The practical demonstrations of K-Means clustering helped me solve real business datasets. Gained solid skills.,Positive
+FB0120,CS402-Data Mining,Lab & Facilities,Grading was fair and completed within the expected university timeline.,Neutral
+FB0098,CS403-Deep Learning,Instruction,"Course lectures are satisfactory, though the pace was slightly fast during math derivations. Acceptable for standard syllabus.",Neutral
+FB0198,CS403-Deep Learning,Lab & Facilities,Assignments were uploaded without clear rubric or submission deadline guidelines.,Negative
+FB0140,CS402-Data Mining,Support,"The slides provided a high level overview, but students need self-study for deeper concepts. Acceptable for standard syllabus.",Neutral
+FB0242,CS401-Machine Learning,Curriculum,The teaching pace was excessively rushed during advanced clustering and NLP topics. Quite disappointing.,Negative
+FB0076,CS405-Artificial Intelligence,Curriculum,Interactive quizzes and coding assignments made understanding complex algorithms enjoyable.,Positive
+FB0128,CS401-Machine Learning,Instruction,The assignments are moderately challenging and match standard university exam questions.,Neutral
+FB0114,CS403-Deep Learning,Assessment,The syllabus is standard and covers textbook theory adequately. Needs moderate refinement.,Neutral
+FB0017,CS405-Artificial Intelligence,Support,The practical demonstrations of K-Means clustering helped me solve real business datasets. Really appreciated the effort.,Positive
+FB0197,CS401-Machine Learning,Instruction,Too much emphasis on rote memorization of formulas rather than hands-on coding practice.,Negative
+FB0068,CS405-Artificial Intelligence,Lab & Facilities,Excellent support from faculty during project guidance and code debugging. Really appreciated the effort.,Positive
+FB0169,CS401-Machine Learning,Assessment,Assignments were uploaded without clear rubric or submission deadline guidelines.,Negative
+FB0039,CS405-Artificial Intelligence,Lab & Facilities,The course curriculum is well structured and very industry relevant. Gained solid skills.,Positive
+FB0196,CS402-Data Mining,Curriculum,Feedback on homework assignments was delayed by over four weeks.,Negative
+FB0229,CS402-Data Mining,Assessment,Outdated lab computers and frequent network disconnections hampered our project progress. Requires urgent improvement.,Negative
+FB0209,CS401-Machine Learning,Support,Too many dry theoretical proofs without demonstrating Python code in Jupyter notebooks.,Negative
+FB0097,CS403-Deep Learning,Assessment,"Lab infrastructure is decent, though Python library versions needed manual updates.",Neutral
+FB0168,CS402-Data Mining,Instruction,The classroom projector was faulty for two weeks and disrupted lecture comprehension. Requires urgent improvement.,Negative
+FB0085,CS402-Data Mining,Instruction,Thorough and insightful feedback on my machine learning project submission. Really appreciated the effort.,Positive
+FB0056,CS405-Artificial Intelligence,Assessment,Campus lab resources and GPU access made training deep learning models smooth. Gained solid skills.,Positive
+FB0087,CS402-Data Mining,Instruction,Campus lab resources and GPU access made training deep learning models smooth. Gained solid skills.,Positive
+FB0173,CS405-Artificial Intelligence,Instruction,Too much emphasis on rote memorization of formulas rather than hands-on coding practice. Requires urgent improvement.,Negative
+FB0243,CS402-Data Mining,Support,Lack of real-world datasets in class exercises; theoretical examples were overly simplistic.,Negative
+FB0153,CS403-Deep Learning,Instruction,"Lab infrastructure is decent, though Python library versions needed manual updates.",Neutral
+FB0232,CS401-Machine Learning,Curriculum,Assignments were uploaded without clear rubric or submission deadline guidelines.,Negative
+FB0156,CS405-Artificial Intelligence,Assessment,Content covered the syllabus systematically without exceeding standard requirements.,Neutral
+FB0116,CS401-Machine Learning,Assessment,The syllabus is standard and covers textbook theory adequately. Average experience.,Neutral
+FB0182,CS401-Machine Learning,Support,The lecture slides were copied verbatim from the textbook with little practical insight. Requires urgent improvement.,Negative
+FB0226,CS403-Deep Learning,Support,Evaluation was inconsistent across batches with arbitrary grade penalties. Requires urgent improvement.,Negative
+FB0069,CS401-Machine Learning,Instruction,Loved the hands-on lab sessions on decision trees and random forests. Very practical! Great learning experience overall.,Positive
+FB0105,CS405-Artificial Intelligence,Lab & Facilities,Course materials are average and mostly rely on standard Scikit-learn documentation. Average experience.,Neutral
+FB0070,CS402-Data Mining,Support,The course curriculum is well structured and very industry relevant. Highly recommended!,Positive
+FB0112,CS401-Machine Learning,Support,"The classroom size was quite large, making individual interaction somewhat limited. Needs moderate refinement.",Neutral
+FB0207,CS402-Data Mining,Assessment,Lack of real-world datasets in class exercises; theoretical examples were overly simplistic. Requires urgent improvement.,Negative
+FB0166,CS403-Deep Learning,Instruction,Feedback on homework assignments was delayed by over four weeks. Needs serious attention from department.,Negative
+FB0155,CS403-Deep Learning,Instruction,Course materials are average and mostly rely on standard Scikit-learn documentation. Needs moderate refinement.,Neutral
+FB0217,CS402-Data Mining,Instruction,Too many dry theoretical proofs without demonstrating Python code in Jupyter notebooks. Frustrating experience.,Negative
+FB0080,CS402-Data Mining,Support,Outstanding teaching pedagogy! The explanation of Naive Bayes theorem was memorable.,Positive
+FB0030,CS403-Deep Learning,Curriculum,The professor explains machine learning concepts with great clarity and real-world intuition.,Positive
+FB0235,CS403-Deep Learning,Instruction,Feedback on homework assignments was delayed by over four weeks. Frustrating experience.,Negative
+FB0228,CS405-Artificial Intelligence,Lab & Facilities,Too much emphasis on rote memorization of formulas rather than hands-on coding practice. Needs serious attention from department.,Negative
+FB0181,CS403-Deep Learning,Assessment,Difficult to reach the professor outside of lecture hours for project mentorship. Needs serious attention from department.,Negative
+FB0006,CS402-Data Mining,Support,Interactive quizzes and coding assignments made understanding complex algorithms enjoyable. Really appreciated the effort.,Positive
+FB0057,CS403-Deep Learning,Lab & Facilities,The grading was transparent and feedback on assignments was constructive and timely. Great learning experience overall.,Positive
+FB0126,CS402-Data Mining,Support,Lectures were held on schedule and doubts were addressed during designated office hours. Average experience.,Neutral
+FB0149,CS401-Machine Learning,Support,The syllabus is standard and covers textbook theory adequately.,Neutral
+FB0115,CS405-Artificial Intelligence,Instruction,Grading was fair and completed within the expected university timeline. Average experience.,Neutral
+FB0066,CS402-Data Mining,Assessment,The instructor was always approachable and motivated students to participate in hackathons. Great learning experience overall.,Positive
+FB0133,CS401-Machine Learning,Assessment,The mid-semester exam was balanced with both numerical problems and theory.,Neutral
+FB0208,CS405-Artificial Intelligence,Instruction,Feedback on homework assignments was delayed by over four weeks. Needs serious attention from department.,Negative
+FB0163,CS401-Machine Learning,Instruction,Feedback on homework assignments was delayed by over four weeks. Needs serious attention from department.,Negative
+FB0032,CS402-Data Mining,Assessment,The grading was transparent and feedback on assignments was constructive and timely. Really appreciated the effort.,Positive
+FB0013,CS402-Data Mining,Assessment,The grading was transparent and feedback on assignments was constructive and timely.,Positive
+FB0036,CS403-Deep Learning,Curriculum,The course curriculum is well structured and very industry relevant. Gained solid skills.,Positive
+FB0029,CS403-Deep Learning,Curriculum,Excellent support from faculty during project guidance and code debugging. Really appreciated the effort.,Positive
+FB0043,CS401-Machine Learning,Curriculum,The grading was transparent and feedback on assignments was constructive and timely.,Positive
+FB0240,CS402-Data Mining,Instruction,The lecture slides were copied verbatim from the textbook with little practical insight. Requires urgent improvement.,Negative
+FB0127,CS401-Machine Learning,Instruction,"Attendance was strictly monitored, but practical time in computer lab was sufficient.",Neutral
+FB0094,CS403-Deep Learning,Assessment,"The classroom size was quite large, making individual interaction somewhat limited. Acceptable for standard syllabus.",Neutral
+FB0165,CS403-Deep Learning,Instruction,The classroom projector was faulty for two weeks and disrupted lecture comprehension.,Negative
+FB0052,CS401-Machine Learning,Support,The Python programming examples helped bridge theoretical math with practical data science. Gained solid skills.,Positive
+FB0096,CS402-Data Mining,Support,"Attendance was strictly monitored, but practical time in computer lab was sufficient. Needs moderate refinement.",Neutral
+FB0141,CS405-Artificial Intelligence,Support,The mid-semester exam was balanced with both numerical problems and theory.,Neutral
+FB0195,CS401-Machine Learning,Instruction,The classroom projector was faulty for two weeks and disrupted lecture comprehension.,Negative
+FB0077,CS401-Machine Learning,Instruction,The course curriculum is well structured and very industry relevant.,Positive
+FB0042,CS403-Deep Learning,Curriculum,The course curriculum is well structured and very industry relevant.,Positive
+FB0109,CS401-Machine Learning,Support,The mid-semester exam was balanced with both numerical problems and theory.,Neutral
+FB0224,CS405-Artificial Intelligence,Lab & Facilities,Too much emphasis on rote memorization of formulas rather than hands-on coding practice.,Negative
+FB0079,CS401-Machine Learning,Support,"Great lecture notes, responsive doubts clearing, and high quality reference materials.",Positive
+FB0145,CS403-Deep Learning,Support,The assignments are moderately challenging and match standard university exam questions.,Neutral
+FB0027,CS405-Artificial Intelligence,Assessment,The grading was transparent and feedback on assignments was constructive and timely. Highly recommended!,Positive
+FB0236,CS403-Deep Learning,Lab & Facilities,Difficult to reach the professor outside of lecture hours for project mentorship.,Negative
+FB0214,CS402-Data Mining,Instruction,The classroom projector was faulty for two weeks and disrupted lecture comprehension.,Negative
+FB0184,CS405-Artificial Intelligence,Support,Too much emphasis on rote memorization of formulas rather than hands-on coding practice.,Negative
+FB0194,CS402-Data Mining,Lab & Facilities,Lack of real-world datasets in class exercises; theoretical examples were overly simplistic. Requires urgent improvement.,Negative
+FB0001,CS403-Deep Learning,Support,The Python programming examples helped bridge theoretical math with practical data science. Gained solid skills.,Positive
+FB0003,CS405-Artificial Intelligence,Curriculum,The instructor was always approachable and motivated students to participate in hackathons. Great learning experience overall.,Positive
+FB0078,CS402-Data Mining,Support,Comprehensive tutorials and very engaging classroom discussions. Highly recommended!,Positive
+FB0047,CS403-Deep Learning,Lab & Facilities,The course curriculum is well structured and very industry relevant.,Positive
+FB0101,CS405-Artificial Intelligence,Support,Lectures were held on schedule and doubts were addressed during designated office hours.,Neutral
+FB0138,CS401-Machine Learning,Support,"The slides provided a high level overview, but students need self-study for deeper concepts. Needs moderate refinement.",Neutral
+FB0148,CS401-Machine Learning,Assessment,The assignments are moderately challenging and match standard university exam questions. Acceptable for standard syllabus.,Neutral
+FB0176,CS405-Artificial Intelligence,Support,The lab assistants were unhelpful and unable to resolve environment setup errors. Quite disappointing.,Negative
+FB0091,CS403-Deep Learning,Curriculum,"Course lectures are satisfactory, though the pace was slightly fast during math derivations.",Neutral
+FB0086,CS402-Data Mining,Support,Outstanding teaching pedagogy! The explanation of Naive Bayes theorem was memorable. Gained solid skills.,Positive
+FB0171,CS401-Machine Learning,Lab & Facilities,Outdated lab computers and frequent network disconnections hampered our project progress. Requires urgent improvement.,Negative
+FB0162,CS401-Machine Learning,Curriculum,Too many dry theoretical proofs without demonstrating Python code in Jupyter notebooks.,Negative
+FB0099,CS405-Artificial Intelligence,Lab & Facilities,Grading was fair and completed within the expected university timeline.,Neutral
+FB0037,CS401-Machine Learning,Instruction,"Great lecture notes, responsive doubts clearing, and high quality reference materials. Really appreciated the effort.",Positive
+FB0144,CS402-Data Mining,Lab & Facilities,"Attendance was strictly monitored, but practical time in computer lab was sufficient. Average experience.",Neutral
+FB0062,CS405-Artificial Intelligence,Support,The professor explains machine learning concepts with great clarity and real-world intuition.,Positive
+FB0023,CS401-Machine Learning,Instruction,Thorough and insightful feedback on my machine learning project submission.,Positive
+FB0119,CS401-Machine Learning,Lab & Facilities,The assignments are moderately challenging and match standard university exam questions. Average experience.,Neutral
+FB0159,CS401-Machine Learning,Instruction,"Course lectures are satisfactory, though the pace was slightly fast during math derivations.",Neutral
+FB0137,CS402-Data Mining,Assessment,Lectures were held on schedule and doubts were addressed during designated office hours. Average experience.,Neutral
+FB0012,CS402-Data Mining,Lab & Facilities,The course curriculum is well structured and very industry relevant. Really appreciated the effort.,Positive
+FB0239,CS401-Machine Learning,Assessment,The teaching pace was excessively rushed during advanced clustering and NLP topics. Requires urgent improvement.,Negative
+FB0028,CS403-Deep Learning,Support,Loved the hands-on lab sessions on decision trees and random forests. Very practical!,Positive
+FB0151,CS401-Machine Learning,Curriculum,The mid-semester exam was balanced with both numerical problems and theory.,Neutral
+FB0005,CS405-Artificial Intelligence,Assessment,The practical demonstrations of K-Means clustering helped me solve real business datasets.,Positive
+FB0123,CS401-Machine Learning,Instruction,Grading was fair and completed within the expected university timeline. Could be improved slightly.,Neutral
+FB0033,CS405-Artificial Intelligence,Instruction,One of the best engineering electives I have taken in my entire degree.,Positive
+FB0142,CS403-Deep Learning,Instruction,The syllabus is standard and covers textbook theory adequately. Could be improved slightly.,Neutral
+FB0174,CS405-Artificial Intelligence,Lab & Facilities,Too much emphasis on rote memorization of formulas rather than hands-on coding practice. Quite disappointing.,Negative
+FB0139,CS401-Machine Learning,Lab & Facilities,Course materials are average and mostly rely on standard Scikit-learn documentation.,Neutral
+FB0063,CS401-Machine Learning,Instruction,Interactive quizzes and coding assignments made understanding complex algorithms enjoyable. Gained solid skills.,Positive
+FB0136,CS401-Machine Learning,Curriculum,Lectures were held on schedule and doubts were addressed during designated office hours. Acceptable for standard syllabus.,Neutral
+FB0129,CS401-Machine Learning,Curriculum,"Lab infrastructure is decent, though Python library versions needed manual updates. Acceptable for standard syllabus.",Neutral
+FB0221,CS405-Artificial Intelligence,Instruction,Assignments were uploaded without clear rubric or submission deadline guidelines.,Negative
+FB0185,CS401-Machine Learning,Curriculum,The lab assistants were unhelpful and unable to resolve environment setup errors. Quite disappointing.,Negative
+FB0071,CS405-Artificial Intelligence,Curriculum,Great energy in lectures! Complex concepts like bias-variance tradeoff became crystal clear. Great learning experience overall.,Positive
+FB0206,CS401-Machine Learning,Assessment,Difficult to reach the professor outside of lecture hours for project mentorship. Needs serious attention from department.,Negative
+FB0065,CS401-Machine Learning,Assessment,Outstanding teaching pedagogy! The explanation of Naive Bayes theorem was memorable.,Positive
+FB0045,CS405-Artificial Intelligence,Instruction,"Great lecture notes, responsive doubts clearing, and high quality reference materials.",Positive
+FB0220,CS402-Data Mining,Assessment,Outdated lab computers and frequent network disconnections hampered our project progress.,Negative
+FB0041,CS402-Data Mining,Instruction,The professor explains machine learning concepts with great clarity and real-world intuition.,Positive
+FB0124,CS401-Machine Learning,Curriculum,"Lab infrastructure is decent, though Python library versions needed manual updates.",Neutral
+FB0024,CS405-Artificial Intelligence,Curriculum,Outstanding teaching pedagogy! The explanation of Naive Bayes theorem was memorable.,Positive
+FB0183,CS401-Machine Learning,Lab & Facilities,The teaching pace was excessively rushed during advanced clustering and NLP topics.,Negative
+FB0179,CS402-Data Mining,Lab & Facilities,The lab assistants were unhelpful and unable to resolve environment setup errors.,Negative
+FB0082,CS401-Machine Learning,Curriculum,Interactive quizzes and coding assignments made understanding complex algorithms enjoyable.,Positive
+FB0040,CS402-Data Mining,Instruction,The Python programming examples helped bridge theoretical math with practical data science. Gained solid skills.,Positive
+FB0205,CS402-Data Mining,Assessment,The lecture slides were copied verbatim from the textbook with little practical insight.,Negative
+FB0048,CS401-Machine Learning,Instruction,Excellent support from faculty during project guidance and code debugging.,Positive
+FB0095,CS405-Artificial Intelligence,Assessment,The mid-semester exam was balanced with both numerical problems and theory. Could be improved slightly.,Neutral
+FB0186,CS403-Deep Learning,Instruction,The classroom projector was faulty for two weeks and disrupted lecture comprehension.,Negative
+FB0044,CS403-Deep Learning,Curriculum,Campus lab resources and GPU access made training deep learning models smooth.,Positive
+FB0146,CS402-Data Mining,Assessment,"Course lectures are satisfactory, though the pace was slightly fast during math derivations.",Neutral
+FB0191,CS401-Machine Learning,Lab & Facilities,Assignments were uploaded without clear rubric or submission deadline guidelines.,Negative
+FB0004,CS405-Artificial Intelligence,Assessment,"Great lecture notes, responsive doubts clearing, and high quality reference materials.",Positive
+FB0106,CS401-Machine Learning,Assessment,The assignments are moderately challenging and match standard university exam questions. Could be improved slightly.,Neutral
+FB0054,CS402-Data Mining,Support,The grading was transparent and feedback on assignments was constructive and timely.,Positive
+FB0134,CS401-Machine Learning,Instruction,Content covered the syllabus systematically without exceeding standard requirements.,Neutral
+FB0222,CS402-Data Mining,Support,Too many dry theoretical proofs without demonstrating Python code in Jupyter notebooks.,Negative
+FB0238,CS403-Deep Learning,Lab & Facilities,Feedback on homework assignments was delayed by over four weeks. Frustrating experience.,Negative
+FB0227,CS403-Deep Learning,Curriculum,Difficult to reach the professor outside of lecture hours for project mentorship. Frustrating experience.,Negative
+FB0050,CS402-Data Mining,Lab & Facilities,Great energy in lectures! Complex concepts like bias-variance tradeoff became crystal clear. Gained solid skills.,Positive
+FB0164,CS402-Data Mining,Lab & Facilities,The lab assistants were unhelpful and unable to resolve environment setup errors.,Negative
+FB0081,CS405-Artificial Intelligence,Support,Thorough and insightful feedback on my machine learning project submission. Highly recommended!,Positive
+FB0035,CS403-Deep Learning,Support,The Python programming examples helped bridge theoretical math with practical data science. Gained solid skills.,Positive
+FB0202,CS402-Data Mining,Curriculum,Too many dry theoretical proofs without demonstrating Python code in Jupyter notebooks.,Negative
+FB0008,CS405-Artificial Intelligence,Assessment,Thorough and insightful feedback on my machine learning project submission.,Positive
+FB0172,CS401-Machine Learning,Instruction,Lack of real-world datasets in class exercises; theoretical examples were overly simplistic.,Negative
+FB0111,CS403-Deep Learning,Lab & Facilities,"Lab infrastructure is decent, though Python library versions needed manual updates.",Neutral
+FB0092,CS402-Data Mining,Support,"The slides provided a high level overview, but students need self-study for deeper concepts.",Neutral
+FB0084,CS402-Data Mining,Lab & Facilities,Excellent support from faculty during project guidance and code debugging. Great learning experience overall.,Positive
+FB0218,CS401-Machine Learning,Lab & Facilities,Evaluation was inconsistent across batches with arbitrary grade penalties. Quite disappointing.,Negative
+FB0223,CS403-Deep Learning,Curriculum,The classroom projector was faulty for two weeks and disrupted lecture comprehension. Requires urgent improvement.,Negative
+FB0090,CS405-Artificial Intelligence,Lab & Facilities,The assignments are moderately challenging and match standard university exam questions.,Neutral
+FB0009,CS402-Data Mining,Curriculum,Great energy in lectures! Complex concepts like bias-variance tradeoff became crystal clear.,Positive
+FB0014,CS403-Deep Learning,Assessment,Comprehensive tutorials and very engaging classroom discussions.,Positive
+FB0060,CS405-Artificial Intelligence,Lab & Facilities,Excellent support from faculty during project guidance and code debugging.,Positive
+FB0210,CS402-Data Mining,Curriculum,Feedback on homework assignments was delayed by over four weeks. Needs serious attention from department.,Negative
+FB0132,CS405-Artificial Intelligence,Support,"Lab infrastructure is decent, though Python library versions needed manual updates. Average experience.",Neutral
+FB0018,CS402-Data Mining,Lab & Facilities,Thorough and insightful feedback on my machine learning project submission. Great learning experience overall.,Positive
+FB0167,CS401-Machine Learning,Curriculum,The classroom projector was faulty for two weeks and disrupted lecture comprehension. Frustrating experience.,Negative
+FB0073,CS403-Deep Learning,Support,The instructor was always approachable and motivated students to participate in hackathons.,Positive
+FB0233,CS405-Artificial Intelligence,Instruction,The classroom projector was faulty for two weeks and disrupted lecture comprehension. Quite disappointing.,Negative
+FB0135,CS402-Data Mining,Lab & Facilities,Lectures were held on schedule and doubts were addressed during designated office hours.,Neutral
+FB0200,CS405-Artificial Intelligence,Curriculum,Lack of real-world datasets in class exercises; theoretical examples were overly simplistic.,Negative
+FB0225,CS405-Artificial Intelligence,Lab & Facilities,Outdated lab computers and frequent network disconnections hampered our project progress.,Negative
+FB0064,CS403-Deep Learning,Assessment,Excellent support from faculty during project guidance and code debugging. Great learning experience overall.,Positive
+FB0055,CS405-Artificial Intelligence,Curriculum,Excellent support from faculty during project guidance and code debugging. Gained solid skills.,Positive
+FB0108,CS402-Data Mining,Lab & Facilities,The mid-semester exam was balanced with both numerical problems and theory.,Neutral
+FB0051,CS405-Artificial Intelligence,Assessment,Interactive quizzes and coding assignments made understanding complex algorithms enjoyable.,Positive
+FB0231,CS402-Data Mining,Assessment,Evaluation was inconsistent across batches with arbitrary grade penalties. Requires urgent improvement.,Negative
+FB0175,CS403-Deep Learning,Curriculum,Lack of real-world datasets in class exercises; theoretical examples were overly simplistic. Quite disappointing.,Negative
+FB0213,CS405-Artificial Intelligence,Assessment,Feedback on homework assignments was delayed by over four weeks.,Negative
+FB0190,CS401-Machine Learning,Lab & Facilities,The classroom projector was faulty for two weeks and disrupted lecture comprehension. Quite disappointing.,Negative
+FB0241,CS403-Deep Learning,Instruction,Too much emphasis on rote memorization of formulas rather than hands-on coding practice. Frustrating experience.,Negative
+FB0216,CS402-Data Mining,Assessment,The teaching pace was excessively rushed during advanced clustering and NLP topics. Quite disappointing.,Negative
+FB0170,CS402-Data Mining,Curriculum,Too much emphasis on rote memorization of formulas rather than hands-on coding practice. Requires urgent improvement.,Negative
+FB0059,CS403-Deep Learning,Lab & Facilities,The grading was transparent and feedback on assignments was constructive and timely.,Positive
+FB0049,CS405-Artificial Intelligence,Support,The instructor was always approachable and motivated students to participate in hackathons. Really appreciated the effort.,Positive
+FB0089,CS405-Artificial Intelligence,Assessment,"Lab infrastructure is decent, though Python library versions needed manual updates. Could be improved slightly.",Neutral
+FB0022,CS401-Machine Learning,Support,Comprehensive tutorials and very engaging classroom discussions. Highly recommended!,Positive
+FB0058,CS405-Artificial Intelligence,Instruction,Outstanding teaching pedagogy! The explanation of Naive Bayes theorem was memorable.,Positive
+FB0204,CS401-Machine Learning,Instruction,Too many dry theoretical proofs without demonstrating Python code in Jupyter notebooks.,Negative
+FB0161,CS405-Artificial Intelligence,Support,"The slides provided a high level overview, but students need self-study for deeper concepts.",Neutral
+FB0237,CS403-Deep Learning,Curriculum,Outdated lab computers and frequent network disconnections hampered our project progress. Frustrating experience.,Negative
+FB0188,CS405-Artificial Intelligence,Assessment,Feedback on homework assignments was delayed by over four weeks. Needs serious attention from department.,Negative
+FB0192,CS402-Data Mining,Support,Too many dry theoretical proofs without demonstrating Python code in Jupyter notebooks.,Negative
+FB0130,CS405-Artificial Intelligence,Support,The assignments are moderately challenging and match standard university exam questions.,Neutral
+FB0038,CS405-Artificial Intelligence,Assessment,Interactive quizzes and coding assignments made understanding complex algorithms enjoyable. Great learning experience overall.,Positive
+FB0158,CS402-Data Mining,Assessment,"Lab infrastructure is decent, though Python library versions needed manual updates.",Neutral
+FB0230,CS405-Artificial Intelligence,Assessment,Assignments were uploaded without clear rubric or submission deadline guidelines.,Negative
+FB0002,CS403-Deep Learning,Curriculum,Interactive quizzes and coding assignments made understanding complex algorithms enjoyable.,Positive
+FB0053,CS403-Deep Learning,Instruction,The course curriculum is well structured and very industry relevant. Really appreciated the effort.,Positive
+FB0150,CS405-Artificial Intelligence,Support,Course materials are average and mostly rely on standard Scikit-learn documentation. Could be improved slightly.,Neutral
+FB0131,CS403-Deep Learning,Assessment,"The slides provided a high level overview, but students need self-study for deeper concepts. Could be improved slightly.",Neutral
+FB0152,CS403-Deep Learning,Curriculum,"Attendance was strictly monitored, but practical time in computer lab was sufficient.",Neutral
+FB0104,CS405-Artificial Intelligence,Support,The syllabus is standard and covers textbook theory adequately. Average experience.,Neutral
+FB0100,CS402-Data Mining,Support,Lectures were held on schedule and doubts were addressed during designated office hours.,Neutral
+FB0117,CS402-Data Mining,Curriculum,The assignments are moderately challenging and match standard university exam questions. Needs moderate refinement.,Neutral
+FB0088,CS403-Deep Learning,Instruction,Outstanding teaching pedagogy! The explanation of Naive Bayes theorem was memorable. Really appreciated the effort.,Positive
+FB0203,CS401-Machine Learning,Support,Assignments were uploaded without clear rubric or submission deadline guidelines.,Negative
+FB0075,CS403-Deep Learning,Instruction,Interactive quizzes and coding assignments made understanding complex algorithms enjoyable. Great learning experience overall.,Positive
+FB0215,CS403-Deep Learning,Support,The lecture slides were copied verbatim from the textbook with little practical insight.,Negative
+FB0211,CS402-Data Mining,Support,Evaluation was inconsistent across batches with arbitrary grade penalties.,Negative
+FB0122,CS403-Deep Learning,Support,"The classroom size was quite large, making individual interaction somewhat limited. Could be improved slightly.",Neutral
+FB0244,CS405-Artificial Intelligence,Support,The teaching pace was excessively rushed during advanced clustering and NLP topics.,Negative
+FB0021,CS402-Data Mining,Instruction,Loved the hands-on lab sessions on decision trees and random forests. Very practical! Great learning experience overall.,Positive
+FB0189,CS405-Artificial Intelligence,Curriculum,Evaluation was inconsistent across batches with arbitrary grade penalties.,Negative
+FB0072,CS405-Artificial Intelligence,Assessment,The professor explains machine learning concepts with great clarity and real-world intuition.,Positive
+FB0107,CS402-Data Mining,Assessment,The mid-semester exam was balanced with both numerical problems and theory.,Neutral
+FB0015,CS402-Data Mining,Instruction,One of the best engineering electives I have taken in my entire degree. Gained solid skills.,Positive
+FB0093,CS401-Machine Learning,Assessment,Course materials are average and mostly rely on standard Scikit-learn documentation. Acceptable for standard syllabus.,Neutral
+FB0180,CS402-Data Mining,Assessment,The classroom projector was faulty for two weeks and disrupted lecture comprehension.,Negative
+FB0103,CS401-Machine Learning,Support,Course materials are average and mostly rely on standard Scikit-learn documentation. Needs moderate refinement.,Neutral

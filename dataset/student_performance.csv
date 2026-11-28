@@ -1,0 +1,1201 @@
+student_id,age,gender,parental_education,internet_access,extracurricular_participation,study_hours_per_day,attendance_percentage,sleep_hours,previous_exam_score,assignment_score,internal_marks,final_exam_score,performance_category,support_needed
+STD1001,19,Female,Associate Degree,Yes,No,2.6,98.2,4.2,62.1,77.8,23.8,74.1,Good,No
+STD1002,22,Male,High School,Yes,No,5.4,96.3,8.5,66.9,69.8,19.9,74.4,Good,No
+STD1003,20,Male,Associate Degree,Yes,High,5.0,51.6,8.0,53.6,43.6,15.0,54.3,Pass,Yes
+STD1004,19,Male,Associate Degree,Yes,No,6.2,94.0,7.3,69.9,68.0,20.4,69.5,Good,No
+STD1005,18,Male,Bachelor's,Yes,Moderate,3.1,54.3,8.9,56.2,52.7,16.3,61.3,Pass,Yes
+STD1006,18,Female,Bachelor's,Yes,Low,4.6,77.9,5.7,67.1,68.2,20.4,66.0,Good,No
+STD1007,18,Female,Associate Degree,Yes,No,2.0,58.3,8.9,55.1,48.5,16.0,56.1,Pass,Yes
+STD1008,21,Male,High School,Yes,High,5.8,67.7,5.7,73.3,60.0,19.2,61.7,Pass,No
+STD1009,20,Male,Doctorate,No,Low,5.4,45.0,7.1,69.2,59.2,16.3,61.5,Pass,Yes
+STD1010,20,Other,Bachelor's,No,High,5.4,83.9,5.4,68.9,73.4,18.7,74.8,Good,No
+STD1011,18,Male,Bachelor's,Yes,No,4.5,86.5,6.8,75.3,67.3,22.2,75.2,Good,No
+STD1012,22,Male,High School,Yes,High,5.2,98.1,7.2,69.5,64.2,21.1,71.5,Good,No
+STD1013,21,Male,Bachelor's,Yes,No,7.4,80.2,6.6,81.1,91.2,24.3,88.2,Distinction,No
+STD1014,18,Female,High School,Yes,Low,4.0,45.0,7.6,59.2,56.9,18.8,55.7,Pass,Yes
+STD1015,18,Female,Bachelor's,Yes,Moderate,4.7,84.2,6.9,74.3,68.4,20.9,81.0,Distinction,No
+STD1016,18,Male,Doctorate,Yes,High,2.5,69.8,6.2,56.4,63.7,20.4,66.6,Good,No
+STD1017,19,Male,Associate Degree,Yes,High,2.9,77.1,6.2,53.9,58.9,20.3,60.8,Pass,No
+STD1018,19,Female,High School,Yes,Moderate,4.7,59.7,7.7,46.5,56.7,12.7,48.8,Fail,Yes
+STD1019,19,Female,High School,Yes,High,6.5,94.3,6.1,73.9,73.8,23.3,74.9,Good,No
+STD1020,19,Male,Associate Degree,Yes,No,4.0,77.7,7.8,74.5,68.7,21.3,69.9,Good,No
+STD1021,20,Female,High School,Yes,Low,4.1,63.3,8.1,54.9,55.3,12.6,51.7,Pass,Yes
+STD1022,18,Male,High School,Yes,Low,3.8,91.7,5.0,72.9,63.0,19.7,68.2,Good,No
+STD1023,19,Male,Bachelor's,Yes,Low,3.5,63.6,8.0,62.8,70.8,20.8,65.3,Good,Yes
+STD1024,19,Female,Bachelor's,Yes,Low,5.0,86.7,9.1,65.6,61.6,23.4,80.6,Distinction,No
+STD1025,19,Male,Associate Degree,Yes,Low,1.8,73.7,7.1,65.8,55.3,20.4,59.8,Pass,No
+STD1026,20,Female,Master's,Yes,No,6.8,73.1,7.5,44.3,53.4,16.1,59.9,Pass,No
+STD1027,18,Male,High School,Yes,Moderate,3.3,67.9,7.9,47.2,48.5,15.3,53.5,Pass,No
+STD1028,19,Male,Doctorate,Yes,No,5.8,90.1,6.5,63.7,67.2,23.3,79.2,Good,No
+STD1029,19,Other,Associate Degree,Yes,Low,2.2,96.4,7.0,57.7,71.1,23.8,70.8,Good,No
+STD1030,18,Male,Master's,Yes,Low,5.7,72.6,5.4,67.4,69.7,19.8,71.2,Good,No
+STD1031,20,Female,Bachelor's,Yes,Moderate,5.7,91.0,7.0,73.4,76.5,20.2,79.0,Good,No
+STD1032,18,Male,Master's,Yes,Moderate,5.2,55.6,7.3,60.6,54.1,14.1,59.8,Pass,Yes
+STD1033,18,Male,Doctorate,Yes,Moderate,2.7,74.1,7.4,62.5,62.5,21.3,68.1,Good,No
+STD1034,22,Male,Associate Degree,Yes,No,4.9,59.4,8.0,50.4,55.4,16.0,50.0,Pass,Yes
+STD1035,22,Female,Doctorate,Yes,Low,2.4,85.0,5.9,51.0,50.4,17.2,59.3,Pass,No
+STD1036,21,Male,Associate Degree,Yes,No,4.0,67.5,6.2,61.8,63.4,16.3,57.4,Pass,No
+STD1037,19,Female,Associate Degree,No,Low,6.4,82.0,8.9,64.7,56.7,18.3,59.7,Pass,No
+STD1038,18,Male,Associate Degree,Yes,Low,5.9,87.9,6.6,58.0,76.8,20.3,71.2,Good,No
+STD1039,20,Female,Bachelor's,Yes,No,4.5,95.0,7.0,77.3,72.0,23.9,81.6,Distinction,No
+STD1040,19,Male,High School,Yes,Low,2.7,92.6,6.7,75.3,71.8,22.5,80.4,Distinction,No
+STD1041,18,Female,Bachelor's,Yes,High,5.7,45.0,5.9,67.5,50.9,15.9,57.6,Pass,Yes
+STD1042,19,Female,Bachelor's,No,High,4.5,82.8,8.6,66.7,62.7,19.2,67.5,Good,No
+STD1043,18,Female,Bachelor's,Yes,Low,1.0,81.1,6.2,60.9,77.3,22.7,71.7,Good,No
+STD1044,21,Female,Master's,Yes,No,5.9,79.6,5.6,78.6,76.0,23.7,85.7,Distinction,No
+STD1045,19,Female,Associate Degree,Yes,No,4.5,87.2,6.3,61.6,56.5,20.2,68.4,Good,No
+STD1046,20,Female,Associate Degree,Yes,Low,6.7,65.3,4.6,73.5,73.0,20.2,68.6,Good,No
+STD1047,19,Male,Associate Degree,Yes,High,2.5,87.4,6.1,64.0,74.0,16.9,60.6,Pass,No
+STD1048,19,Male,High School,Yes,No,1.0,68.8,5.7,58.9,57.5,17.2,57.9,Pass,No
+STD1049,19,Female,High School,Yes,Moderate,5.0,52.4,7.5,57.3,55.5,15.5,53.3,Pass,Yes
+STD1050,18,Female,Associate Degree,No,No,5.0,88.7,6.1,78.9,73.1,24.1,71.2,Good,No
+STD1051,22,Female,Associate Degree,Yes,High,1.5,89.9,7.8,62.0,78.6,26.6,70.3,Good,No
+STD1052,20,Male,Doctorate,Yes,Low,2.7,90.7,8.3,51.6,58.1,19.1,66.0,Good,No
+STD1053,22,Male,Bachelor's,Yes,Moderate,9.5,74.3,7.7,86.4,72.7,28.0,92.8,Distinction,No
+STD1054,21,Male,Associate Degree,Yes,Low,3.9,92.3,6.6,59.5,63.9,20.8,66.8,Good,No
+STD1055,19,Female,Bachelor's,Yes,Moderate,5.8,90.7,7.0,81.3,66.1,22.4,81.4,Distinction,No
+STD1056,22,Male,High School,Yes,No,3.3,86.9,5.1,62.9,79.4,22.2,71.2,Good,No
+STD1057,18,Male,Associate Degree,Yes,No,1.0,89.4,6.7,68.2,62.0,23.6,65.5,Good,No
+STD1058,18,Female,Bachelor's,Yes,High,4.2,74.1,5.9,70.5,66.8,23.7,76.1,Good,No
+STD1059,18,Male,Bachelor's,Yes,High,4.0,67.5,7.6,62.1,49.6,16.8,56.5,Pass,No
+STD1060,19,Female,Associate Degree,No,High,3.8,82.5,9.5,67.4,64.3,21.0,64.9,Pass,No
+STD1061,19,Male,Doctorate,Yes,Moderate,4.3,93.7,7.3,71.9,74.4,20.8,77.1,Good,No
+STD1062,19,Female,Master's,Yes,Moderate,5.0,83.8,4.6,50.7,55.5,18.6,67.1,Good,No
+STD1063,21,Male,Bachelor's,Yes,No,4.2,76.6,6.4,63.3,66.8,22.3,66.9,Good,No
+STD1064,19,Male,Bachelor's,Yes,Low,2.2,87.7,6.9,52.3,60.6,18.3,64.1,Pass,No
+STD1065,19,Male,Bachelor's,Yes,Low,5.4,66.3,6.9,63.1,67.1,18.5,63.9,Pass,No
+STD1066,19,Male,High School,Yes,Moderate,1.0,91.2,6.0,50.3,70.7,19.7,60.8,Pass,No
+STD1067,18,Male,Associate Degree,Yes,Low,1.0,69.7,7.1,42.4,49.3,15.4,36.9,Fail,Yes
+STD1068,21,Male,High School,Yes,No,5.8,91.0,5.4,84.2,76.4,24.9,89.4,Distinction,No
+STD1069,18,Female,Bachelor's,Yes,Moderate,5.4,90.7,5.8,78.8,74.8,24.1,83.5,Distinction,No
+STD1070,23,Male,Bachelor's,Yes,Moderate,4.4,86.4,7.5,66.2,71.1,21.1,70.4,Good,No
+STD1071,20,Female,High School,Yes,Low,2.0,86.3,5.7,61.7,65.7,21.6,62.6,Pass,No
+STD1072,18,Female,Doctorate,Yes,No,3.2,58.9,7.4,51.6,54.5,17.2,57.0,Pass,Yes
+STD1073,18,Female,Master's,Yes,No,4.0,93.2,5.3,72.2,70.4,21.1,78.9,Good,No
+STD1074,21,Male,Bachelor's,Yes,Low,1.6,47.7,8.7,40.3,46.1,11.5,37.1,Fail,Yes
+STD1075,20,Male,Bachelor's,Yes,Low,3.2,80.0,5.9,68.9,74.3,21.4,72.4,Good,No
+STD1076,20,Male,Master's,Yes,Moderate,5.7,87.9,6.6,68.0,72.4,22.9,83.9,Distinction,No
+STD1077,20,Male,High School,Yes,Moderate,7.1,70.6,7.2,64.1,66.0,20.0,63.7,Pass,No
+STD1078,18,Other,Bachelor's,Yes,Moderate,3.7,72.2,6.2,59.7,64.9,18.1,64.8,Pass,No
+STD1079,19,Male,High School,Yes,Low,5.9,82.0,7.0,63.7,64.2,20.5,76.0,Good,No
+STD1080,18,Female,Bachelor's,Yes,Moderate,1.1,90.5,7.4,62.1,68.9,20.2,70.8,Good,No
+STD1081,21,Female,Associate Degree,Yes,Low,5.7,91.2,7.9,66.9,62.6,22.2,73.0,Good,No
+STD1082,20,Female,Master's,Yes,Low,3.1,84.7,7.7,66.1,74.5,22.1,76.1,Good,No
+STD1083,19,Female,Master's,Yes,Moderate,5.1,84.6,6.6,77.1,54.5,20.8,72.3,Good,No
+STD1084,18,Male,High School,Yes,No,4.1,89.0,6.6,60.6,65.4,20.4,71.7,Good,No
+STD1085,19,Male,Bachelor's,Yes,No,6.9,83.7,9.4,70.5,75.2,24.3,78.1,Good,No
+STD1086,19,Female,Doctorate,Yes,High,2.9,61.3,7.8,57.4,48.2,15.6,51.0,Pass,Yes
+STD1087,20,Male,Bachelor's,No,Low,5.6,65.0,5.8,58.3,60.2,18.6,58.1,Pass,No
+STD1088,20,Male,Master's,Yes,Moderate,4.0,74.9,6.9,64.9,59.3,19.3,64.2,Pass,No
+STD1089,21,Male,Bachelor's,Yes,No,4.2,64.5,6.4,62.5,57.1,19.0,62.7,Pass,Yes
+STD1090,19,Male,Associate Degree,Yes,Moderate,4.2,45.0,6.7,59.9,58.1,16.1,55.4,Pass,Yes
+STD1091,18,Male,Associate Degree,Yes,Low,3.0,87.5,5.4,58.3,65.8,19.9,70.3,Good,No
+STD1092,20,Male,High School,Yes,No,4.5,95.4,6.3,62.1,56.3,21.4,70.2,Good,No
+STD1093,20,Female,Bachelor's,Yes,Moderate,4.4,73.8,8.8,59.4,55.0,16.7,62.8,Pass,No
+STD1094,19,Female,Associate Degree,Yes,Low,4.9,71.6,7.4,54.6,64.2,16.2,60.7,Pass,No
+STD1095,20,Female,Bachelor's,Yes,Low,4.7,70.1,4.1,65.8,65.0,17.9,63.0,Pass,No
+STD1096,19,Male,Bachelor's,Yes,No,5.9,77.6,8.1,57.6,71.8,17.9,60.2,Pass,No
+STD1097,19,Male,Bachelor's,No,No,6.2,63.2,8.0,81.3,76.6,23.9,75.0,Good,Yes
+STD1098,19,Male,Master's,Yes,Low,2.6,72.8,6.4,67.3,61.7,17.8,68.9,Good,No
+STD1099,18,Female,Doctorate,No,No,6.1,84.9,7.6,70.1,83.5,22.7,76.6,Good,No
+STD1100,18,Female,Associate Degree,Yes,High,2.4,65.1,5.9,60.7,59.0,19.2,59.0,Pass,No
+STD1101,18,Male,Master's,Yes,No,5.6,70.8,6.3,50.7,50.7,16.8,61.6,Pass,No
+STD1102,20,Female,Bachelor's,Yes,Low,5.6,56.3,8.4,78.9,59.6,20.0,69.6,Good,Yes
+STD1103,19,Male,Bachelor's,Yes,No,1.1,53.9,6.5,41.9,40.0,13.3,50.8,Pass,Yes
+STD1104,19,Female,Doctorate,Yes,Low,4.7,54.8,4.7,55.0,63.1,17.5,66.8,Good,Yes
+STD1105,21,Female,High School,No,High,3.7,82.7,6.7,48.3,68.7,17.9,59.7,Pass,No
+STD1106,18,Female,High School,Yes,No,3.1,69.7,6.7,61.0,54.2,17.7,61.6,Pass,No
+STD1107,19,Female,Master's,Yes,High,6.9,45.0,8.1,49.1,46.8,17.6,51.9,Pass,Yes
+STD1108,20,Female,Associate Degree,Yes,Low,3.3,76.4,6.8,60.8,62.8,20.4,67.5,Good,No
+STD1109,18,Male,Master's,Yes,Moderate,3.0,55.3,6.3,47.5,44.8,18.1,55.7,Pass,Yes
+STD1110,18,Female,Master's,No,Low,4.6,92.5,7.9,60.3,56.3,18.6,65.7,Good,No
+STD1111,19,Male,High School,Yes,High,5.7,84.7,6.9,62.5,64.1,19.9,69.4,Good,No
+STD1112,18,Female,Master's,Yes,Moderate,4.2,91.5,6.0,69.3,68.2,19.8,75.5,Good,No
+STD1113,22,Female,Associate Degree,Yes,Low,6.6,84.2,8.1,60.7,62.2,18.3,76.5,Good,No
+STD1114,21,Female,Bachelor's,Yes,No,5.5,78.0,7.0,60.1,63.8,22.1,69.8,Good,No
+STD1115,20,Male,Bachelor's,No,No,1.0,86.6,6.8,63.1,74.8,20.5,68.5,Good,No
+STD1116,21,Female,Master's,Yes,High,3.5,71.0,7.0,79.4,66.2,25.0,75.5,Good,No
+STD1117,21,Female,High School,Yes,Low,3.5,78.5,5.6,65.0,65.6,18.4,67.6,Good,No
+STD1118,18,Female,Bachelor's,Yes,Low,5.4,54.6,6.2,50.3,55.9,14.3,58.6,Pass,Yes
+STD1119,21,Male,Bachelor's,Yes,Moderate,1.0,95.9,6.8,58.1,70.3,20.0,69.5,Good,No
+STD1120,19,Male,Bachelor's,Yes,Low,9.1,59.4,6.6,68.8,56.7,18.9,74.4,Good,Yes
+STD1121,21,Male,Bachelor's,Yes,High,5.5,84.8,8.2,65.6,67.3,22.2,70.5,Good,No
+STD1122,21,Male,High School,Yes,Moderate,4.8,62.5,7.0,66.1,63.5,20.1,63.1,Pass,Yes
+STD1123,19,Female,Associate Degree,No,Moderate,6.6,97.9,7.7,77.5,68.6,22.8,75.6,Good,No
+STD1124,18,Male,Associate Degree,Yes,High,8.7,77.9,6.8,81.3,78.5,23.7,85.1,Distinction,No
+STD1125,18,Female,Master's,Yes,No,6.1,59.9,8.0,58.7,65.0,17.8,65.7,Good,Yes
+STD1126,19,Male,Associate Degree,No,Low,6.2,82.2,7.2,79.9,67.3,21.5,76.0,Good,No
+STD1127,21,Male,High School,Yes,Low,4.7,91.8,6.8,67.5,70.7,20.5,69.1,Good,No
+STD1128,21,Female,Doctorate,Yes,Low,4.2,76.7,6.8,54.6,63.7,19.9,63.4,Pass,No
+STD1129,18,Female,High School,Yes,Moderate,3.6,63.7,5.8,73.7,60.3,17.5,64.5,Pass,Yes
+STD1130,19,Female,Doctorate,Yes,High,3.0,73.7,7.4,43.7,57.5,18.4,59.8,Pass,No
+STD1131,19,Female,Bachelor's,Yes,Low,3.3,92.3,6.8,59.6,67.5,19.8,71.1,Good,No
+STD1132,18,Female,Master's,No,Low,2.1,88.8,6.2,56.3,55.4,17.3,58.4,Pass,No
+STD1133,18,Male,Associate Degree,Yes,High,4.4,66.8,8.0,79.4,69.6,23.3,72.9,Good,No
+STD1134,19,Other,High School,Yes,Low,1.5,72.3,5.4,68.5,57.5,21.9,64.2,Pass,No
+STD1135,22,Female,Bachelor's,Yes,Low,4.8,81.5,6.3,77.5,76.1,25.0,80.5,Distinction,No
+STD1136,19,Female,Master's,Yes,Low,4.4,87.6,7.9,64.0,62.9,21.0,70.6,Good,No
+STD1137,19,Male,Bachelor's,Yes,High,4.8,83.3,7.1,85.6,73.3,26.0,82.6,Distinction,No
+STD1138,20,Female,High School,Yes,Moderate,3.6,83.5,6.7,66.2,74.8,19.0,67.1,Good,No
+STD1139,19,Male,Bachelor's,Yes,Moderate,10.0,64.8,7.1,80.5,69.6,21.5,81.6,Distinction,Yes
+STD1140,23,Male,Bachelor's,Yes,Moderate,6.9,89.4,7.0,75.0,65.3,20.9,77.4,Good,No
+STD1141,22,Male,Bachelor's,No,Low,2.3,98.7,5.1,64.9,64.5,23.0,76.4,Good,No
+STD1142,19,Male,Bachelor's,Yes,Low,4.9,82.4,6.4,64.1,61.8,19.3,69.3,Good,No
+STD1143,19,Female,Master's,Yes,Moderate,3.4,74.0,8.6,57.7,62.6,19.9,64.1,Pass,No
+STD1144,19,Female,Bachelor's,Yes,Low,2.7,48.7,6.1,53.7,53.2,16.6,64.0,Pass,Yes
+STD1145,19,Female,High School,Yes,Moderate,2.1,78.0,6.4,60.5,57.5,17.4,61.1,Pass,No
+STD1146,18,Male,Bachelor's,Yes,High,5.3,45.9,6.2,54.1,43.4,13.9,55.5,Pass,Yes
+STD1147,20,Male,High School,Yes,Moderate,3.3,77.6,6.7,72.5,69.0,23.6,73.9,Good,No
+STD1148,19,Male,Associate Degree,Yes,Moderate,6.2,49.9,6.2,35.0,42.9,10.9,45.6,Fail,Yes
+STD1149,18,Other,Associate Degree,Yes,Moderate,6.3,90.5,7.3,76.5,85.7,24.8,85.0,Distinction,No
+STD1150,19,Male,High School,Yes,Moderate,7.0,52.5,7.0,66.6,57.6,17.2,57.6,Pass,Yes
+STD1151,21,Female,Associate Degree,Yes,Low,3.0,77.6,7.7,68.8,76.7,21.4,72.7,Good,No
+STD1152,18,Female,High School,No,No,5.4,81.7,5.6,66.6,59.1,19.9,58.0,Pass,No
+STD1153,18,Male,Master's,Yes,Low,5.6,47.3,6.4,57.2,42.6,14.0,53.7,Pass,Yes
+STD1154,19,Female,Master's,Yes,Moderate,3.6,71.1,6.6,66.8,56.3,17.8,62.8,Pass,No
+STD1155,23,Male,High School,Yes,Low,3.1,97.6,7.3,78.8,82.9,25.4,82.4,Distinction,No
+STD1156,18,Female,Doctorate,Yes,Moderate,7.4,50.3,5.9,58.7,64.1,16.5,65.6,Good,Yes
+STD1157,20,Female,Bachelor's,Yes,Low,4.9,62.4,7.8,61.2,53.5,16.4,62.3,Pass,Yes
+STD1158,20,Male,Associate Degree,Yes,Moderate,5.6,75.5,8.1,78.9,66.4,20.8,74.4,Good,No
+STD1159,18,Male,High School,Yes,No,3.0,69.4,5.7,39.8,44.7,13.8,45.0,Fail,Yes
+STD1160,20,Female,Bachelor's,Yes,Moderate,2.3,94.4,6.3,58.3,55.8,20.5,65.4,Good,No
+STD1161,19,Female,Bachelor's,Yes,Low,3.5,86.4,6.2,75.7,75.5,25.5,83.1,Distinction,No
+STD1162,20,Male,Bachelor's,Yes,Low,4.3,79.5,9.5,72.3,69.1,20.6,76.7,Good,No
+STD1163,20,Female,High School,Yes,Low,2.6,45.0,6.3,51.4,49.1,18.1,47.1,Fail,Yes
+STD1164,19,Female,High School,Yes,Moderate,4.5,75.6,8.6,59.1,52.9,16.4,53.6,Pass,No
+STD1165,18,Female,Associate Degree,Yes,Low,1.5,85.2,5.4,51.5,71.0,20.7,61.8,Pass,No
+STD1166,21,Male,Associate Degree,Yes,Low,2.5,75.6,5.7,53.0,55.9,16.2,60.7,Pass,No
+STD1167,19,Female,High School,Yes,High,5.7,62.2,6.0,73.4,66.2,19.4,71.9,Good,Yes
+STD1168,18,Female,Associate Degree,Yes,Moderate,5.6,75.2,5.9,60.3,53.0,17.0,58.4,Pass,No
+STD1169,18,Male,Master's,Yes,High,3.8,75.4,6.5,61.7,61.2,19.1,67.8,Good,No
+STD1170,19,Male,Master's,Yes,Low,2.7,58.5,6.0,46.2,52.8,16.0,60.7,Pass,Yes
+STD1171,20,Female,Associate Degree,Yes,Low,2.7,87.2,5.9,69.0,70.7,22.8,73.9,Good,No
+STD1172,18,Male,Master's,No,High,3.8,62.7,8.1,52.1,55.6,15.1,57.9,Pass,Yes
+STD1173,19,Female,Associate Degree,Yes,Low,5.7,76.6,8.1,65.3,67.1,18.9,71.6,Good,No
+STD1174,18,Female,Bachelor's,Yes,Moderate,6.2,60.7,7.8,48.3,45.7,13.5,50.2,Pass,Yes
+STD1175,20,Male,High School,Yes,Low,3.6,92.1,7.4,53.3,65.1,18.9,63.1,Pass,No
+STD1176,18,Female,Bachelor's,No,Low,2.4,60.4,6.9,52.2,54.7,16.0,51.1,Pass,Yes
+STD1177,20,Male,Doctorate,Yes,No,5.0,55.0,6.3,46.1,51.3,13.4,54.4,Pass,Yes
+STD1178,19,Female,Bachelor's,Yes,Low,3.0,67.1,5.8,72.8,64.7,21.1,72.8,Good,No
+STD1179,22,Male,Associate Degree,Yes,No,3.6,61.1,7.2,38.9,41.3,16.4,49.9,Fail,Yes
+STD1180,18,Female,Bachelor's,Yes,No,6.9,91.7,5.5,67.9,61.8,20.2,63.3,Pass,No
+STD1181,19,Male,High School,Yes,High,6.0,62.4,5.7,62.0,45.2,16.3,52.7,Pass,Yes
+STD1182,18,Male,Master's,Yes,Low,4.8,96.1,8.1,67.7,75.8,23.4,71.6,Good,No
+STD1183,22,Female,Bachelor's,Yes,Moderate,2.2,71.4,8.9,46.7,60.1,15.7,56.9,Pass,No
+STD1184,21,Male,Associate Degree,Yes,Moderate,4.9,85.2,7.2,59.4,69.4,21.1,70.2,Good,No
+STD1185,19,Female,Bachelor's,Yes,Moderate,6.4,65.2,8.0,55.9,58.8,16.4,62.8,Pass,No
+STD1186,20,Male,Bachelor's,Yes,No,3.8,91.0,6.5,64.1,55.1,22.4,66.9,Good,No
+STD1187,21,Female,High School,Yes,Moderate,6.9,82.0,5.3,86.6,68.1,24.4,82.5,Distinction,No
+STD1188,19,Male,Bachelor's,Yes,Moderate,6.8,64.1,7.5,65.1,61.3,18.2,69.2,Good,Yes
+STD1189,19,Female,High School,Yes,Moderate,7.5,95.0,7.4,86.5,78.9,24.7,80.7,Distinction,No
+STD1190,18,Male,Bachelor's,No,Moderate,5.0,67.3,6.9,65.1,59.9,18.3,55.9,Pass,No
+STD1191,18,Male,Master's,Yes,High,5.6,69.7,6.5,72.3,67.0,23.1,75.1,Good,No
+STD1192,21,Male,Master's,Yes,Moderate,7.0,82.2,7.9,48.9,59.3,15.5,69.3,Good,No
+STD1193,21,Male,Bachelor's,Yes,Low,5.3,67.5,5.7,59.4,59.7,17.3,69.2,Good,No
+STD1194,20,Female,Bachelor's,Yes,Moderate,3.6,46.6,5.9,60.8,49.5,15.6,57.5,Pass,Yes
+STD1195,19,Male,High School,Yes,No,3.7,96.1,5.7,63.3,75.0,21.8,69.5,Good,No
+STD1196,19,Female,Bachelor's,Yes,High,4.9,60.3,6.9,72.5,59.5,19.4,70.6,Good,Yes
+STD1197,20,Male,Associate Degree,Yes,No,2.2,53.6,5.6,61.1,47.5,14.4,51.0,Pass,Yes
+STD1198,21,Male,Bachelor's,Yes,Low,4.2,84.7,6.0,61.4,60.3,18.9,64.3,Pass,No
+STD1199,21,Female,Associate Degree,Yes,Moderate,6.5,77.0,6.0,64.2,61.7,19.5,60.3,Pass,No
+STD1200,20,Female,High School,Yes,Moderate,1.0,74.7,6.5,45.5,61.6,15.8,53.7,Pass,No
+STD1201,20,Male,Bachelor's,Yes,Low,7.3,80.4,5.2,66.4,65.4,21.6,71.5,Good,No
+STD1202,18,Male,High School,No,Low,6.5,90.7,6.9,63.1,66.3,22.0,67.5,Good,No
+STD1203,18,Male,Bachelor's,Yes,High,3.7,83.3,8.2,66.8,59.2,20.0,60.6,Pass,No
+STD1204,21,Female,Associate Degree,No,Low,5.5,45.8,6.9,43.1,50.7,14.2,45.3,Fail,Yes
+STD1205,20,Female,High School,Yes,High,4.5,45.0,8.5,56.8,47.3,12.3,40.5,Fail,Yes
+STD1206,18,Male,Bachelor's,No,No,6.7,89.0,8.3,77.9,72.3,22.7,79.7,Good,No
+STD1207,18,Female,High School,Yes,Moderate,6.3,99.4,7.7,62.3,78.6,23.7,78.5,Good,No
+STD1208,20,Female,Associate Degree,Yes,Moderate,2.0,84.8,6.9,72.1,72.3,21.6,70.9,Good,No
+STD1209,18,Female,Bachelor's,Yes,No,5.6,70.7,6.8,67.9,53.6,18.0,67.7,Good,No
+STD1210,18,Female,High School,Yes,Low,4.1,78.2,7.6,68.6,55.3,23.1,64.6,Pass,No
+STD1211,19,Male,Master's,Yes,No,4.6,74.0,6.4,56.3,59.3,20.8,66.8,Good,No
+STD1212,20,Male,High School,Yes,Moderate,3.2,80.1,4.7,66.0,58.2,20.4,68.0,Good,No
+STD1213,20,Male,High School,Yes,Low,7.6,82.5,7.3,81.9,76.4,25.8,71.5,Good,No
+STD1214,18,Male,Bachelor's,Yes,Moderate,6.4,75.4,5.6,66.6,64.5,16.9,66.6,Good,No
+STD1215,20,Female,Associate Degree,Yes,No,3.2,72.5,5.7,74.4,67.5,20.4,69.5,Good,No
+STD1216,18,Female,High School,Yes,Low,2.1,88.3,6.8,61.5,61.8,19.1,63.2,Pass,No
+STD1217,19,Male,Associate Degree,Yes,No,3.8,68.6,6.7,67.6,73.1,20.5,73.9,Good,No
+STD1218,20,Male,Associate Degree,Yes,Low,5.3,70.0,5.2,65.1,79.1,20.4,66.7,Good,No
+STD1219,20,Male,Master's,Yes,Moderate,4.9,85.8,7.0,72.0,67.9,18.1,70.7,Good,No
+STD1220,21,Female,Associate Degree,Yes,High,6.8,89.9,7.9,60.1,68.1,20.9,64.6,Pass,No
+STD1221,20,Male,Bachelor's,Yes,Moderate,5.9,88.3,5.6,73.6,71.5,23.4,84.1,Distinction,No
+STD1222,19,Female,Master's,Yes,Low,6.2,82.6,8.2,63.5,63.6,22.4,72.7,Good,No
+STD1223,18,Male,Associate Degree,Yes,High,5.1,84.5,5.1,60.6,59.6,18.1,63.6,Pass,No
+STD1224,19,Male,Master's,Yes,Moderate,2.0,67.1,9.1,67.4,55.6,17.7,63.2,Pass,No
+STD1225,19,Other,Associate Degree,Yes,High,4.1,54.9,6.3,52.8,45.8,11.2,51.0,Pass,Yes
+STD1226,18,Female,Doctorate,Yes,Low,6.4,45.0,7.0,48.7,50.4,14.2,56.1,Pass,Yes
+STD1227,23,Male,High School,Yes,Low,4.4,86.6,4.7,63.4,63.2,21.5,77.6,Good,No
+STD1228,19,Female,Bachelor's,Yes,No,5.4,78.6,6.7,55.6,45.4,15.9,61.1,Pass,No
+STD1229,21,Female,Bachelor's,Yes,Moderate,3.9,67.3,7.1,69.8,65.8,23.6,70.2,Good,No
+STD1230,20,Female,Associate Degree,Yes,No,2.6,83.0,6.7,55.0,61.7,18.2,59.8,Pass,No
+STD1231,20,Male,Bachelor's,Yes,Low,4.3,60.3,6.2,61.1,65.6,19.0,63.2,Pass,Yes
+STD1232,19,Female,Bachelor's,Yes,Low,5.1,90.4,5.8,80.2,76.4,22.1,75.2,Good,No
+STD1233,19,Male,High School,Yes,Moderate,3.3,45.0,8.0,45.0,40.0,13.4,44.0,Fail,Yes
+STD1234,19,Female,High School,Yes,Moderate,4.1,67.1,6.8,63.0,47.0,14.5,58.4,Pass,No
+STD1235,18,Male,Bachelor's,Yes,No,2.8,97.1,8.5,57.7,62.9,20.8,66.6,Good,No
+STD1236,20,Male,Bachelor's,Yes,Low,6.5,58.1,6.2,81.2,61.2,22.3,71.0,Good,Yes
+STD1237,19,Male,Doctorate,No,Moderate,4.0,97.1,6.3,76.5,80.4,26.4,86.7,Distinction,No
+STD1238,18,Female,Bachelor's,Yes,High,7.1,52.0,7.7,59.4,54.3,15.4,54.6,Pass,Yes
+STD1239,20,Male,Doctorate,No,Moderate,7.3,63.3,5.0,59.2,64.5,18.7,56.6,Pass,Yes
+STD1240,18,Female,Bachelor's,Yes,High,4.4,67.7,5.5,58.8,50.9,18.1,57.1,Pass,No
+STD1241,22,Female,Associate Degree,Yes,Moderate,2.7,88.5,8.0,60.0,71.3,21.2,63.4,Pass,No
+STD1242,22,Male,High School,Yes,Moderate,1.0,70.7,5.5,67.9,67.7,19.2,65.0,Good,No
+STD1243,21,Female,Bachelor's,Yes,No,1.9,48.8,4.8,37.0,40.0,8.4,38.0,Fail,Yes
+STD1244,19,Male,Bachelor's,Yes,Moderate,2.0,93.5,8.9,63.8,76.5,22.4,73.0,Good,No
+STD1245,18,Female,High School,Yes,Moderate,7.0,82.8,5.3,71.3,68.9,21.5,77.5,Good,No
+STD1246,22,Male,Associate Degree,Yes,Moderate,4.7,81.4,7.0,64.3,67.5,19.6,66.0,Good,No
+STD1247,19,Female,Doctorate,No,Low,5.2,79.4,6.9,64.9,59.6,20.8,69.7,Good,No
+STD1248,22,Female,Bachelor's,Yes,Low,1.0,90.9,4.0,58.4,73.3,20.6,74.0,Good,No
+STD1249,22,Female,Associate Degree,Yes,Low,2.3,45.0,6.5,53.5,42.8,12.6,45.0,Fail,Yes
+STD1250,21,Female,Bachelor's,Yes,Low,6.1,79.9,7.3,73.1,73.2,19.4,77.1,Good,No
+STD1251,19,Female,High School,Yes,No,5.0,91.9,7.2,73.0,76.7,21.5,74.6,Good,No
+STD1252,19,Female,Associate Degree,Yes,Moderate,4.2,71.0,7.8,36.1,44.9,17.0,54.1,Pass,Yes
+STD1253,21,Female,Associate Degree,Yes,No,5.5,64.7,6.4,63.8,71.8,21.1,63.1,Pass,Yes
+STD1254,19,Female,High School,No,No,7.4,76.3,7.6,57.0,62.1,18.9,54.6,Pass,No
+STD1255,18,Male,Bachelor's,Yes,Low,4.1,48.3,6.0,57.3,56.3,16.4,55.9,Pass,Yes
+STD1256,19,Female,Associate Degree,Yes,Moderate,4.6,62.8,5.2,70.3,52.8,18.6,60.2,Pass,Yes
+STD1257,22,Female,Master's,Yes,Low,4.8,95.4,5.4,63.0,81.5,24.1,77.8,Good,No
+STD1258,20,Female,Master's,Yes,Low,8.8,79.6,5.2,72.8,60.7,20.2,74.7,Good,No
+STD1259,19,Male,High School,Yes,Moderate,1.0,53.6,7.9,41.5,53.8,15.2,49.3,Fail,Yes
+STD1260,18,Female,Bachelor's,Yes,Low,5.7,58.1,5.1,69.5,54.3,18.2,63.3,Pass,Yes
+STD1261,20,Male,Bachelor's,Yes,High,4.3,85.2,7.1,66.3,63.4,23.5,70.3,Good,No
+STD1262,23,Female,Master's,Yes,High,5.5,91.3,6.5,84.5,80.9,26.4,86.5,Distinction,No
+STD1263,18,Male,High School,Yes,Low,3.3,71.4,6.7,61.6,67.2,21.4,62.8,Pass,No
+STD1264,19,Female,Bachelor's,Yes,Low,4.4,80.0,8.3,65.9,57.7,18.8,63.9,Pass,No
+STD1265,21,Other,Bachelor's,Yes,Moderate,5.8,84.8,6.3,69.7,74.9,23.8,72.4,Good,No
+STD1266,20,Male,Associate Degree,Yes,No,10.0,93.0,7.5,89.1,84.8,26.0,91.2,Distinction,No
+STD1267,20,Female,High School,Yes,Low,6.0,76.9,6.8,53.0,53.6,17.3,57.5,Pass,No
+STD1268,20,Male,Bachelor's,Yes,Low,3.0,97.3,6.6,67.2,80.7,25.5,83.0,Distinction,No
+STD1269,19,Female,Bachelor's,Yes,High,3.7,88.3,9.3,64.6,58.6,18.4,62.2,Pass,No
+STD1270,19,Female,Associate Degree,Yes,No,3.7,51.3,5.2,58.0,49.8,16.5,52.9,Pass,Yes
+STD1271,21,Female,Bachelor's,Yes,Moderate,1.3,82.4,8.2,55.6,64.8,19.6,70.5,Good,No
+STD1272,21,Female,Associate Degree,Yes,Moderate,3.9,89.0,7.5,57.6,59.6,19.8,62.1,Pass,No
+STD1273,21,Female,Bachelor's,Yes,Low,5.8,80.4,6.3,67.7,67.8,20.3,71.5,Good,No
+STD1274,21,Male,High School,Yes,No,2.2,72.0,8.6,47.0,56.8,19.5,52.2,Pass,No
+STD1275,19,Male,Master's,Yes,High,6.4,45.0,4.8,41.3,43.9,10.9,42.8,Fail,Yes
+STD1276,19,Female,Associate Degree,Yes,Low,5.4,71.0,6.2,69.2,69.0,23.0,77.5,Good,No
+STD1277,20,Female,Associate Degree,Yes,Moderate,3.2,70.9,5.5,62.4,59.9,20.7,64.9,Pass,No
+STD1278,20,Female,High School,Yes,Low,4.2,80.0,7.3,67.2,67.3,23.7,71.5,Good,No
+STD1279,20,Female,High School,Yes,Low,7.4,72.1,5.6,79.2,75.2,20.6,69.3,Good,No
+STD1280,20,Male,Bachelor's,Yes,Low,5.8,85.5,7.3,64.1,71.0,19.7,73.5,Good,No
+STD1281,21,Female,Associate Degree,Yes,No,4.5,45.0,6.6,40.6,49.5,15.5,52.4,Pass,Yes
+STD1282,19,Male,Master's,Yes,No,4.1,97.2,6.3,68.7,64.7,18.8,76.9,Good,No
+STD1283,19,Female,High School,No,Moderate,4.6,86.7,7.2,64.1,69.8,18.5,65.5,Good,No
+STD1284,18,Male,Associate Degree,Yes,Low,3.6,94.9,6.5,60.5,62.4,19.3,63.1,Pass,No
+STD1285,19,Male,Associate Degree,Yes,No,1.0,70.2,5.6,51.4,48.9,16.4,54.3,Pass,No
+STD1286,18,Male,High School,No,Low,8.2,86.1,9.5,70.7,68.7,24.2,74.8,Good,No
+STD1287,19,Male,High School,No,Moderate,4.8,81.5,6.3,50.8,54.3,16.8,47.5,Fail,Yes
+STD1288,19,Female,Associate Degree,Yes,No,5.2,71.4,4.4,59.5,65.0,18.1,60.2,Pass,No
+STD1289,19,Male,Bachelor's,Yes,Moderate,4.4,65.0,5.9,49.7,59.3,17.1,62.1,Pass,No
+STD1290,19,Male,Associate Degree,Yes,No,3.2,68.5,5.4,58.8,47.7,17.7,60.8,Pass,No
+STD1291,18,Male,Bachelor's,Yes,No,4.2,75.9,7.7,56.8,55.5,18.5,57.5,Pass,No
+STD1292,18,Male,Bachelor's,Yes,No,1.6,66.0,7.2,61.0,50.4,17.2,61.2,Pass,No
+STD1293,21,Male,High School,Yes,Moderate,8.6,98.1,7.2,93.7,79.1,23.9,88.4,Distinction,No
+STD1294,19,Male,Bachelor's,Yes,No,2.3,84.2,6.4,65.7,69.3,19.6,72.0,Good,No
+STD1295,18,Female,Doctorate,Yes,No,2.6,45.0,6.5,35.0,41.0,13.7,43.0,Fail,Yes
+STD1296,19,Female,Bachelor's,Yes,Low,3.7,68.9,6.4,70.4,60.3,20.3,70.4,Good,No
+STD1297,20,Female,Bachelor's,Yes,Moderate,6.8,76.6,6.7,81.4,78.3,23.4,84.5,Distinction,No
+STD1298,18,Male,Associate Degree,Yes,Low,4.5,71.7,7.7,61.5,47.3,19.2,60.0,Pass,No
+STD1299,20,Male,Bachelor's,Yes,Low,2.3,73.7,7.2,67.1,71.4,19.2,68.3,Good,No
+STD1300,18,Female,Bachelor's,Yes,No,6.8,52.1,7.4,55.8,49.7,15.6,55.2,Pass,Yes
+STD1301,18,Female,Bachelor's,Yes,Low,5.8,82.2,7.3,53.3,60.5,18.4,70.9,Good,No
+STD1302,19,Male,Doctorate,Yes,Moderate,5.5,81.6,7.8,61.2,60.8,18.7,69.0,Good,No
+STD1303,19,Male,High School,No,Moderate,5.8,62.9,7.1,75.3,73.2,21.9,64.3,Pass,Yes
+STD1304,20,Male,High School,Yes,Low,8.8,84.7,7.2,64.7,58.9,19.5,66.9,Good,No
+STD1305,20,Male,Bachelor's,Yes,Low,8.4,73.2,8.1,71.6,65.7,18.9,73.3,Good,No
+STD1306,23,Male,Master's,Yes,No,3.3,88.2,6.1,64.4,70.4,21.4,75.6,Good,No
+STD1307,19,Female,High School,Yes,Low,7.4,48.8,5.9,56.5,42.6,13.2,46.9,Fail,Yes
+STD1308,19,Female,Associate Degree,Yes,No,5.2,96.3,5.5,68.2,65.7,21.9,80.2,Distinction,No
+STD1309,20,Female,High School,Yes,Moderate,5.4,56.5,7.0,58.9,54.6,19.2,60.6,Pass,Yes
+STD1310,19,Female,Associate Degree,Yes,High,1.5,67.0,4.8,47.7,48.9,15.0,52.5,Pass,No
+STD1311,19,Female,Bachelor's,Yes,High,4.2,62.1,7.3,45.9,47.1,12.9,50.7,Pass,Yes
+STD1312,18,Female,Bachelor's,Yes,High,3.0,62.6,6.7,56.1,54.1,16.8,58.1,Pass,Yes
+STD1313,18,Female,Associate Degree,Yes,Moderate,6.0,78.2,8.0,76.0,72.8,21.3,74.6,Good,No
+STD1314,22,Male,Associate Degree,No,Moderate,6.4,45.0,6.1,63.7,51.9,17.9,58.4,Pass,Yes
+STD1315,21,Male,High School,No,Low,1.0,89.2,6.6,52.2,69.1,19.0,57.3,Pass,No
+STD1316,20,Male,Associate Degree,Yes,Moderate,4.5,83.0,8.0,55.3,56.0,20.6,66.8,Good,No
+STD1317,19,Female,Bachelor's,Yes,Low,6.5,58.0,8.3,59.3,48.6,18.4,59.7,Pass,Yes
+STD1318,18,Female,Doctorate,Yes,Low,4.2,57.0,6.1,68.0,70.9,19.9,70.7,Good,Yes
+STD1319,18,Male,Master's,Yes,Moderate,5.8,78.7,7.0,72.2,63.5,22.2,72.3,Good,No
+STD1320,19,Female,High School,Yes,Low,5.1,86.2,7.1,73.6,62.4,21.0,75.6,Good,No
+STD1321,19,Male,Master's,No,Low,5.1,69.7,7.2,69.3,53.2,19.3,60.2,Pass,No
+STD1322,20,Female,Bachelor's,Yes,High,4.0,65.5,6.5,61.3,65.6,18.5,63.6,Pass,No
+STD1323,20,Male,Bachelor's,Yes,No,2.3,45.0,8.2,47.5,45.5,15.1,47.8,Fail,Yes
+STD1324,19,Male,Bachelor's,Yes,Low,2.5,90.4,4.7,68.2,67.9,23.7,73.0,Good,No
+STD1325,22,Male,Associate Degree,No,High,5.8,77.4,6.3,62.2,62.1,20.6,65.8,Good,No
+STD1326,20,Male,Associate Degree,Yes,Moderate,4.5,81.9,7.3,53.6,67.1,20.2,64.5,Pass,No
+STD1327,19,Male,High School,Yes,Low,4.3,59.7,7.3,62.4,56.8,19.4,65.7,Good,Yes
+STD1328,20,Male,High School,Yes,Low,3.7,65.9,8.3,67.2,75.7,21.8,66.0,Good,No
+STD1329,19,Female,High School,Yes,Low,4.0,92.9,8.1,58.6,67.1,18.4,66.4,Good,No
+STD1330,18,Female,Bachelor's,Yes,High,6.4,89.8,6.5,79.0,79.9,26.9,83.1,Distinction,No
+STD1331,19,Male,Bachelor's,No,Moderate,3.9,58.9,8.2,68.8,65.0,22.5,66.1,Good,Yes
+STD1332,20,Female,Bachelor's,Yes,Low,2.1,74.1,6.0,56.2,59.5,17.7,60.9,Pass,No
+STD1333,18,Female,High School,Yes,No,5.8,68.7,7.8,57.0,54.9,16.9,58.7,Pass,No
+STD1334,18,Male,Doctorate,Yes,No,4.1,79.2,8.8,64.0,66.4,21.1,76.2,Good,No
+STD1335,18,Male,Master's,Yes,High,4.6,66.4,8.1,55.3,60.1,18.5,61.1,Pass,No
+STD1336,18,Male,Bachelor's,Yes,Low,7.4,52.4,6.9,56.9,50.0,15.9,60.7,Pass,Yes
+STD1337,21,Male,Doctorate,Yes,Moderate,4.5,95.0,6.4,73.0,73.7,21.2,76.4,Good,No
+STD1338,20,Female,Bachelor's,Yes,No,5.0,73.2,5.1,50.3,64.5,18.1,63.2,Pass,No
+STD1339,19,Male,Doctorate,Yes,Moderate,2.4,91.6,7.1,51.5,75.5,20.7,66.3,Good,No
+STD1340,18,Female,High School,Yes,High,4.1,58.9,5.6,56.0,60.2,18.5,56.3,Pass,Yes
+STD1341,19,Female,Associate Degree,Yes,Moderate,5.6,91.3,5.9,70.8,81.9,23.9,79.1,Good,No
+STD1342,19,Male,High School,Yes,No,1.7,79.9,5.5,60.0,59.2,18.5,67.1,Good,No
+STD1343,18,Female,High School,Yes,Moderate,4.9,72.8,6.3,77.7,72.1,24.0,75.4,Good,No
+STD1344,19,Male,High School,Yes,Moderate,4.7,83.5,6.8,66.8,74.8,21.8,77.7,Good,No
+STD1345,19,Female,Bachelor's,Yes,Low,4.6,67.2,7.1,64.8,55.7,18.0,64.7,Pass,No
+STD1346,20,Male,Bachelor's,Yes,High,6.4,92.7,6.1,65.6,66.1,20.8,72.7,Good,No
+STD1347,20,Female,Bachelor's,Yes,Moderate,5.1,83.8,8.0,73.2,79.8,20.5,82.1,Distinction,No
+STD1348,18,Female,High School,Yes,High,7.2,68.0,6.6,62.6,54.6,18.0,64.3,Pass,No
+STD1349,19,Male,Master's,Yes,Moderate,2.7,76.3,5.9,59.0,53.4,19.0,61.1,Pass,No
+STD1350,20,Female,Bachelor's,Yes,No,4.7,78.3,7.0,63.3,73.0,21.2,73.4,Good,No
+STD1351,19,Female,Associate Degree,Yes,Low,4.7,74.5,9.0,71.1,73.0,24.0,73.3,Good,No
+STD1352,21,Female,Bachelor's,Yes,Low,2.6,95.5,7.2,54.4,68.0,19.3,60.3,Pass,No
+STD1353,20,Female,Associate Degree,No,High,6.2,92.3,6.4,54.5,64.2,19.9,66.6,Good,No
+STD1354,18,Female,Associate Degree,Yes,Moderate,8.7,94.7,5.1,78.2,72.1,24.9,87.1,Distinction,No
+STD1355,18,Male,Master's,Yes,Moderate,4.5,82.4,6.6,68.8,68.9,24.8,83.4,Distinction,No
+STD1356,20,Male,Associate Degree,Yes,Low,5.4,74.3,7.1,65.7,73.0,21.1,72.3,Good,No
+STD1357,18,Female,Bachelor's,No,No,4.7,52.1,6.4,64.8,58.0,16.6,55.7,Pass,Yes
+STD1358,19,Male,Master's,Yes,Moderate,3.2,64.3,5.0,59.0,70.9,20.4,69.9,Good,Yes
+STD1359,22,Female,Bachelor's,Yes,Low,1.2,78.7,5.9,51.0,53.6,19.7,62.7,Pass,No
+STD1360,19,Female,High School,Yes,Low,3.2,84.8,8.4,44.1,58.0,16.2,61.5,Pass,No
+STD1361,19,Male,High School,Yes,Moderate,2.0,70.0,8.4,52.6,54.8,18.1,55.9,Pass,No
+STD1362,20,Male,High School,Yes,No,7.6,85.6,5.8,82.2,67.0,25.2,79.7,Good,No
+STD1363,19,Female,Bachelor's,Yes,Low,4.3,73.8,7.5,58.4,59.6,19.9,62.7,Pass,No
+STD1364,19,Male,Associate Degree,Yes,Low,3.9,72.7,5.5,60.4,63.5,19.2,66.0,Good,No
+STD1365,22,Female,High School,Yes,No,6.1,59.5,8.3,64.4,61.8,17.8,57.1,Pass,Yes
+STD1366,19,Male,Doctorate,Yes,High,2.5,91.6,7.1,55.2,77.6,20.5,74.7,Good,No
+STD1367,22,Female,Bachelor's,Yes,Low,3.1,70.4,7.8,62.4,63.9,20.0,68.0,Good,No
+STD1368,21,Male,High School,Yes,No,4.6,79.3,4.9,77.4,76.7,24.6,79.2,Good,No
+STD1369,18,Female,Bachelor's,Yes,Low,6.4,58.0,7.5,59.9,56.8,18.1,63.4,Pass,Yes
+STD1370,18,Male,Bachelor's,Yes,Moderate,5.4,75.4,6.8,55.9,70.0,18.6,72.2,Good,No
+STD1371,18,Female,High School,No,Low,4.9,55.5,7.7,56.1,68.5,18.9,59.4,Pass,Yes
+STD1372,18,Male,Associate Degree,Yes,Moderate,4.6,88.9,7.8,49.8,64.8,19.7,62.5,Pass,No
+STD1373,18,Female,Master's,Yes,No,5.2,86.6,6.9,71.0,63.4,21.9,73.1,Good,No
+STD1374,20,Female,Bachelor's,Yes,No,4.9,62.7,6.1,62.8,55.6,16.9,58.9,Pass,Yes
+STD1375,18,Male,Bachelor's,Yes,Low,2.6,61.6,7.7,66.5,61.8,19.0,66.1,Good,Yes
+STD1376,19,Male,Associate Degree,No,Moderate,4.6,99.7,6.7,69.8,75.6,24.4,70.5,Good,No
+STD1377,21,Male,High School,Yes,High,2.6,70.0,5.8,59.3,63.9,16.7,63.1,Pass,No
+STD1378,18,Female,High School,Yes,No,4.6,84.0,5.8,59.0,66.6,16.6,68.1,Good,No
+STD1379,21,Female,Associate Degree,Yes,Low,3.6,88.5,5.2,62.1,66.4,22.6,67.1,Good,No
+STD1380,19,Female,High School,Yes,High,9.1,65.9,6.2,58.6,54.4,18.3,62.3,Pass,No
+STD1381,18,Male,High School,Yes,Low,4.4,93.8,8.0,67.3,72.5,22.9,73.9,Good,No
+STD1382,20,Male,Master's,Yes,Moderate,2.0,64.9,7.0,50.3,65.7,15.7,61.6,Pass,Yes
+STD1383,20,Female,Doctorate,Yes,No,4.3,74.9,6.2,64.4,69.3,21.4,78.2,Good,No
+STD1384,21,Female,Bachelor's,Yes,High,5.4,77.7,7.7,60.7,65.8,20.0,62.9,Pass,No
+STD1385,20,Other,Master's,Yes,Moderate,7.5,69.6,5.9,68.8,69.6,18.4,71.1,Good,No
+STD1386,21,Male,High School,No,High,3.4,94.4,6.9,63.9,66.7,23.1,65.5,Good,No
+STD1387,19,Female,Doctorate,Yes,Moderate,1.7,52.4,6.6,44.9,45.6,14.2,45.2,Fail,Yes
+STD1388,18,Male,High School,Yes,Low,6.0,75.0,7.7,66.9,59.8,19.2,64.6,Pass,No
+STD1389,20,Male,Doctorate,Yes,High,2.0,95.2,5.1,63.6,68.2,20.6,74.1,Good,No
+STD1390,21,Female,Doctorate,Yes,Low,3.7,65.9,5.9,63.4,57.6,15.5,62.0,Pass,No
+STD1391,23,Female,Bachelor's,Yes,Low,4.0,87.5,5.0,64.7,74.4,22.4,68.9,Good,No
+STD1392,19,Other,Doctorate,Yes,Moderate,4.4,47.1,6.5,49.7,46.2,14.8,63.6,Pass,Yes
+STD1393,19,Male,Bachelor's,Yes,Moderate,5.7,55.2,8.1,57.1,49.6,16.0,58.6,Pass,Yes
+STD1394,20,Male,Associate Degree,Yes,High,3.3,82.3,6.2,56.3,73.9,21.9,68.8,Good,No
+STD1395,19,Female,Associate Degree,Yes,Low,4.0,60.2,6.2,53.2,51.6,14.1,49.4,Fail,Yes
+STD1396,22,Female,Bachelor's,Yes,Moderate,4.5,74.9,7.8,78.7,69.9,21.6,76.2,Good,No
+STD1397,21,Male,High School,Yes,Moderate,4.8,74.0,8.0,55.6,62.1,17.0,59.9,Pass,No
+STD1398,19,Male,Bachelor's,Yes,No,4.7,95.7,6.7,68.0,64.1,21.0,67.0,Good,No
+STD1399,20,Male,Doctorate,Yes,Low,5.3,72.6,7.6,60.6,68.4,19.7,66.5,Good,No
+STD1400,20,Female,High School,Yes,Low,6.0,76.2,5.6,64.7,67.6,20.9,71.7,Good,No
+STD1401,18,Male,Bachelor's,Yes,Low,5.2,85.6,8.3,65.3,76.2,21.2,81.3,Distinction,No
+STD1402,21,Male,Master's,Yes,High,5.3,70.1,9.2,65.0,58.0,17.7,67.6,Good,No
+STD1403,19,Male,Master's,Yes,Moderate,1.7,84.0,7.4,45.0,58.8,19.4,64.9,Pass,No
+STD1404,21,Male,Doctorate,Yes,Moderate,4.6,96.0,4.5,78.4,75.4,27.7,86.2,Distinction,No
+STD1405,19,Male,Bachelor's,Yes,High,5.4,61.6,6.2,65.1,61.1,19.2,65.7,Good,Yes
+STD1406,21,Female,Doctorate,Yes,Low,5.8,79.0,7.5,57.2,52.9,16.7,68.5,Good,No
+STD1407,19,Male,Bachelor's,Yes,Moderate,3.3,63.7,6.3,37.4,49.7,16.0,57.0,Pass,Yes
+STD1408,18,Female,High School,Yes,Low,3.3,45.0,8.2,41.2,40.0,10.3,44.7,Fail,Yes
+STD1409,21,Male,Bachelor's,Yes,High,3.5,69.7,7.4,56.2,60.5,17.5,57.8,Pass,No
+STD1410,18,Female,Bachelor's,Yes,No,5.5,91.2,6.0,91.3,66.1,23.8,83.1,Distinction,No
+STD1411,19,Female,High School,Yes,High,6.4,80.4,6.8,73.5,57.4,19.0,69.7,Good,No
+STD1412,22,Female,Bachelor's,Yes,Low,3.8,49.9,5.8,37.5,49.9,12.7,45.9,Fail,Yes
+STD1413,22,Female,Bachelor's,Yes,Low,6.1,89.7,6.6,66.1,65.1,19.6,73.7,Good,No
+STD1414,19,Male,High School,Yes,Moderate,4.7,93.2,6.2,68.9,64.6,21.5,74.4,Good,No
+STD1415,20,Male,Bachelor's,Yes,Low,4.3,69.2,8.1,62.0,68.2,19.6,70.8,Good,No
+STD1416,19,Female,Bachelor's,Yes,Moderate,4.1,51.4,9.1,42.7,49.5,13.0,54.9,Pass,Yes
+STD1417,19,Other,Bachelor's,Yes,Low,5.8,67.0,5.2,61.9,65.1,18.6,65.4,Good,No
+STD1418,19,Female,High School,Yes,Moderate,5.1,87.4,4.7,62.6,65.3,19.9,63.1,Pass,No
+STD1419,20,Female,High School,Yes,Low,8.6,66.3,6.5,60.9,75.3,21.2,71.6,Good,No
+STD1420,20,Female,Associate Degree,Yes,No,3.0,84.5,5.1,64.2,62.4,19.9,73.2,Good,No
+STD1421,20,Male,Master's,Yes,Low,5.4,90.3,6.9,76.3,83.1,25.5,83.1,Distinction,No
+STD1422,20,Male,High School,Yes,Low,3.5,85.1,7.6,70.3,68.3,22.5,73.8,Good,No
+STD1423,18,Female,Bachelor's,Yes,No,2.9,80.0,8.4,64.8,55.0,20.1,68.5,Good,No
+STD1424,19,Female,High School,Yes,Low,4.5,86.3,7.0,62.5,68.8,22.7,71.0,Good,No
+STD1425,18,Male,Associate Degree,Yes,Low,4.7,51.9,6.6,60.6,56.7,15.7,57.3,Pass,Yes
+STD1426,19,Female,Master's,Yes,No,9.8,48.6,4.6,69.0,50.9,17.2,62.6,Pass,Yes
+STD1427,19,Male,Bachelor's,Yes,Moderate,4.2,71.2,6.8,61.5,55.4,21.0,57.7,Pass,No
+STD1428,21,Female,High School,Yes,High,2.5,77.4,6.9,53.4,59.4,17.4,54.3,Pass,No
+STD1429,19,Male,Associate Degree,Yes,No,5.0,79.6,7.5,61.4,65.5,15.5,62.3,Pass,No
+STD1430,18,Male,High School,Yes,Moderate,1.0,85.6,6.0,58.1,49.1,17.6,61.4,Pass,No
+STD1431,18,Female,Bachelor's,Yes,Moderate,4.3,76.1,6.3,81.9,76.9,24.0,79.5,Good,No
+STD1432,20,Male,Bachelor's,Yes,Low,4.5,51.0,5.2,56.5,49.9,12.1,50.9,Pass,Yes
+STD1433,20,Female,High School,Yes,Moderate,5.9,86.3,4.3,65.1,58.9,22.0,66.4,Good,No
+STD1434,18,Female,Associate Degree,No,Low,6.3,68.7,5.6,58.1,64.5,17.5,61.3,Pass,No
+STD1435,18,Female,Associate Degree,Yes,Low,3.6,69.9,5.1,54.5,57.6,17.9,64.1,Pass,No
+STD1436,20,Male,Master's,No,No,4.2,47.1,7.2,69.4,64.2,18.8,64.8,Pass,Yes
+STD1437,18,Male,Doctorate,No,Moderate,3.1,60.8,6.2,50.8,56.2,14.3,54.2,Pass,Yes
+STD1438,21,Male,High School,Yes,Moderate,2.5,62.9,6.2,60.5,58.1,16.4,51.9,Pass,Yes
+STD1439,20,Other,Bachelor's,Yes,No,5.1,54.3,5.7,53.7,51.9,14.6,54.2,Pass,Yes
+STD1440,18,Female,Associate Degree,Yes,Low,2.2,55.1,4.0,51.9,55.2,17.7,61.3,Pass,Yes
+STD1441,18,Female,Associate Degree,Yes,High,3.8,87.1,8.5,71.3,67.2,21.5,76.1,Good,No
+STD1442,23,Female,Bachelor's,Yes,Low,2.7,79.7,5.7,55.1,55.8,17.0,55.2,Pass,No
+STD1443,19,Female,Master's,Yes,Low,5.5,65.7,6.3,56.6,61.0,16.5,62.7,Pass,No
+STD1444,19,Female,Doctorate,Yes,High,7.7,65.6,5.2,80.5,66.0,23.7,81.2,Distinction,No
+STD1445,21,Male,Bachelor's,Yes,Moderate,2.2,85.0,7.9,68.1,67.9,23.5,70.3,Good,No
+STD1446,22,Female,Associate Degree,Yes,Moderate,1.2,62.9,7.0,56.3,62.9,19.7,51.5,Pass,Yes
+STD1447,23,Male,Bachelor's,Yes,Moderate,4.3,79.2,5.9,69.8,66.0,21.8,72.8,Good,No
+STD1448,20,Female,Associate Degree,Yes,High,4.5,89.0,6.4,71.1,70.2,22.6,71.8,Good,No
+STD1449,19,Female,Bachelor's,Yes,Low,4.9,93.4,8.6,86.1,73.9,23.2,80.1,Distinction,No
+STD1450,18,Female,Associate Degree,Yes,Low,3.7,60.8,6.7,55.9,58.2,16.9,56.5,Pass,Yes
+STD1451,20,Male,Bachelor's,No,Low,4.1,66.5,6.6,63.1,62.3,18.0,59.4,Pass,No
+STD1452,19,Male,High School,Yes,High,5.2,83.8,5.8,55.7,67.8,16.6,63.2,Pass,No
+STD1453,19,Male,High School,Yes,Moderate,6.4,86.6,4.7,64.7,63.4,22.0,67.7,Good,No
+STD1454,21,Male,Master's,Yes,No,1.0,73.9,6.6,43.8,51.9,14.4,52.2,Pass,Yes
+STD1455,18,Male,High School,Yes,High,3.8,45.0,7.2,60.4,57.4,18.8,51.1,Pass,Yes
+STD1456,19,Female,Bachelor's,Yes,Low,4.9,73.5,8.0,42.6,55.6,16.9,58.6,Pass,No
+STD1457,18,Female,High School,Yes,No,2.8,63.7,4.3,51.1,49.1,16.6,42.8,Fail,Yes
+STD1458,19,Male,High School,Yes,Low,7.6,87.5,5.6,50.7,69.4,19.8,66.2,Good,No
+STD1459,18,Male,High School,Yes,Low,3.4,94.0,6.2,59.7,56.9,18.4,66.8,Good,No
+STD1460,18,Male,High School,No,High,4.4,70.0,6.8,56.6,63.3,21.1,55.3,Pass,No
+STD1461,18,Female,Master's,Yes,Low,5.5,68.4,6.6,73.8,57.4,20.3,73.4,Good,No
+STD1462,20,Female,Associate Degree,Yes,Moderate,3.4,77.0,6.7,63.6,74.9,21.3,73.6,Good,No
+STD1463,20,Female,Doctorate,Yes,Moderate,1.2,87.0,7.2,51.8,52.6,16.4,48.7,Fail,Yes
+STD1464,19,Female,Bachelor's,Yes,No,3.7,71.7,5.8,67.9,70.6,19.4,68.8,Good,No
+STD1465,22,Other,Associate Degree,Yes,High,6.4,92.3,7.8,73.4,71.6,23.5,68.3,Good,No
+STD1466,19,Female,Bachelor's,Yes,Low,3.9,60.2,7.3,56.1,53.3,17.1,58.0,Pass,Yes
+STD1467,19,Male,Bachelor's,Yes,Low,3.0,78.5,6.4,50.4,59.8,16.3,59.5,Pass,No
+STD1468,21,Female,Bachelor's,No,Low,6.2,91.6,8.6,64.6,72.1,19.3,60.3,Pass,No
+STD1469,18,Male,Associate Degree,Yes,High,3.9,75.1,8.5,54.4,53.9,15.4,64.1,Pass,No
+STD1470,22,Female,Associate Degree,Yes,Low,3.6,73.4,7.8,60.1,56.2,20.1,64.0,Pass,No
+STD1471,18,Male,Master's,Yes,No,4.8,53.2,4.0,56.2,57.3,15.9,56.1,Pass,Yes
+STD1472,22,Female,Master's,Yes,No,5.9,88.7,8.5,83.1,64.6,22.9,85.9,Distinction,No
+STD1473,18,Female,Master's,Yes,Low,8.8,85.0,7.7,79.8,68.9,25.3,78.2,Good,No
+STD1474,21,Female,Associate Degree,Yes,Moderate,6.0,69.9,9.0,42.8,71.3,15.4,54.3,Pass,Yes
+STD1475,19,Female,Bachelor's,Yes,Low,6.6,98.5,8.2,78.1,70.0,22.5,73.1,Good,No
+STD1476,23,Male,Bachelor's,Yes,Low,3.6,83.8,8.5,51.7,67.7,17.6,70.3,Good,No
+STD1477,18,Male,Bachelor's,Yes,No,2.7,75.3,7.8,50.4,54.2,19.2,61.2,Pass,No
+STD1478,19,Male,High School,Yes,Low,4.6,77.8,8.3,57.2,64.3,21.9,68.2,Good,No
+STD1479,22,Male,Bachelor's,Yes,High,4.7,83.1,9.0,60.5,68.1,21.2,71.6,Good,No
+STD1480,19,Female,High School,Yes,Low,2.6,67.8,7.0,44.2,59.8,17.2,56.0,Pass,No
+STD1481,20,Male,Associate Degree,Yes,High,4.2,54.5,5.1,56.2,52.6,15.5,55.2,Pass,Yes
+STD1482,20,Female,Master's,Yes,Low,5.2,88.0,6.5,57.5,76.3,23.6,76.5,Good,No
+STD1483,19,Female,High School,Yes,No,5.1,75.8,7.2,67.1,61.0,20.4,67.4,Good,No
+STD1484,20,Female,High School,Yes,High,5.4,62.7,6.9,78.3,66.5,22.8,69.7,Good,Yes
+STD1485,19,Male,High School,Yes,Low,5.0,74.5,5.4,52.9,60.0,17.5,59.7,Pass,No
+STD1486,21,Female,Master's,Yes,Moderate,3.6,55.9,5.0,51.3,45.6,14.6,54.3,Pass,Yes
+STD1487,18,Female,Bachelor's,Yes,High,3.6,89.3,6.0,45.1,58.1,19.5,62.7,Pass,No
+STD1488,19,Male,Associate Degree,Yes,No,2.3,90.7,7.7,60.1,67.2,21.1,62.7,Pass,No
+STD1489,22,Female,Master's,Yes,No,7.7,84.8,8.5,79.1,69.5,25.2,78.7,Good,No
+STD1490,21,Female,Master's,Yes,Moderate,4.5,64.2,7.8,64.5,74.7,20.7,74.6,Good,Yes
+STD1491,19,Male,Associate Degree,Yes,Low,4.1,69.0,8.0,60.0,54.7,16.6,58.4,Pass,No
+STD1492,20,Female,Bachelor's,Yes,No,2.8,87.8,6.7,69.8,76.3,21.6,76.7,Good,No
+STD1493,19,Male,Bachelor's,Yes,No,9.8,86.0,4.9,98.0,85.1,27.7,91.6,Distinction,No
+STD1494,18,Male,Bachelor's,No,No,2.6,96.2,6.3,78.9,75.3,23.2,69.9,Good,No
+STD1495,19,Male,High School,Yes,Moderate,3.7,77.7,6.5,57.3,56.0,16.4,55.8,Pass,No
+STD1496,19,Male,Master's,Yes,No,5.2,74.0,6.3,52.3,53.5,18.7,62.0,Pass,No
+STD1497,19,Male,Bachelor's,Yes,Low,5.6,85.9,6.9,65.8,64.0,19.7,68.8,Good,No
+STD1498,18,Male,Associate Degree,Yes,Moderate,6.2,83.5,7.3,62.1,54.2,19.1,70.5,Good,No
+STD1499,23,Female,Associate Degree,Yes,Low,7.8,88.9,7.7,79.2,67.3,23.5,80.4,Distinction,No
+STD1500,23,Female,High School,Yes,No,5.4,64.4,6.5,51.6,46.1,14.7,59.3,Pass,Yes
+STD1501,20,Female,High School,Yes,Moderate,2.6,89.7,4.7,62.3,74.9,23.5,72.7,Good,No
+STD1502,19,Male,Bachelor's,Yes,No,4.0,45.0,6.3,57.5,55.2,14.7,46.7,Fail,Yes
+STD1503,19,Male,High School,Yes,Moderate,5.1,77.3,6.8,64.0,68.5,20.7,71.9,Good,No
+STD1504,21,Female,Associate Degree,Yes,High,8.2,85.9,8.1,68.0,71.5,22.0,70.6,Good,No
+STD1505,20,Male,Bachelor's,Yes,Low,2.0,67.1,6.2,62.9,61.3,18.8,64.0,Pass,No
+STD1506,18,Male,High School,Yes,Low,6.7,68.4,7.4,50.7,64.6,15.5,56.2,Pass,No
+STD1507,21,Female,Doctorate,No,Low,4.8,92.7,7.1,66.8,65.9,22.6,79.6,Good,No
+STD1508,21,Male,High School,Yes,Low,6.0,58.9,6.8,60.3,57.4,18.8,66.1,Good,Yes
+STD1509,22,Female,Associate Degree,Yes,High,4.3,77.9,7.8,63.1,68.1,19.2,64.4,Pass,No
+STD1510,20,Female,Associate Degree,Yes,High,3.0,60.7,6.1,55.2,47.4,17.1,54.3,Pass,Yes
+STD1511,20,Male,High School,Yes,Low,5.9,76.5,6.2,71.4,85.1,23.6,77.9,Good,No
+STD1512,19,Male,High School,Yes,Moderate,5.7,70.2,6.8,63.5,61.6,17.3,66.1,Good,No
+STD1513,22,Female,Bachelor's,Yes,High,6.2,96.1,6.1,71.2,73.2,21.5,78.4,Good,No
+STD1514,21,Male,Doctorate,Yes,High,4.5,67.4,7.4,56.6,65.4,20.1,63.7,Pass,No
+STD1515,18,Male,High School,Yes,Low,3.4,57.3,6.0,48.7,57.2,16.4,50.7,Pass,Yes
+STD1516,18,Other,Bachelor's,Yes,Low,1.7,83.2,7.0,64.7,66.1,19.6,67.6,Good,No
+STD1517,19,Male,Bachelor's,No,Low,6.0,76.1,6.7,61.5,63.2,18.1,67.0,Good,No
+STD1518,21,Female,Master's,Yes,High,5.3,70.1,7.0,69.6,54.8,18.7,69.3,Good,No
+STD1519,23,Other,Associate Degree,Yes,No,2.8,68.9,6.3,56.3,54.9,16.7,54.8,Pass,No
+STD1520,18,Male,Associate Degree,Yes,Moderate,3.5,79.8,6.4,57.5,65.0,17.8,65.4,Good,No
+STD1521,19,Male,Associate Degree,Yes,Low,3.7,64.9,6.9,61.9,61.9,16.1,58.9,Pass,Yes
+STD1522,19,Male,Bachelor's,Yes,Low,1.8,84.5,7.0,53.3,69.0,20.8,69.2,Good,No
+STD1523,22,Male,Master's,Yes,Low,3.0,82.7,6.8,66.6,65.7,22.2,81.1,Distinction,No
+STD1524,21,Male,High School,No,High,2.5,82.7,8.7,61.9,56.2,17.1,54.8,Pass,No
+STD1525,21,Female,Associate Degree,Yes,No,3.8,70.4,5.7,54.4,64.2,18.3,64.1,Pass,No
+STD1526,19,Male,Master's,Yes,Moderate,3.2,76.9,6.7,64.1,72.3,19.3,67.2,Good,No
+STD1527,19,Female,Master's,Yes,No,1.6,72.7,5.1,58.8,65.7,18.6,63.9,Pass,No
+STD1528,19,Other,Doctorate,No,No,8.1,82.0,7.2,83.2,71.9,23.3,80.1,Distinction,No
+STD1529,18,Female,Bachelor's,Yes,Low,6.8,45.0,5.6,65.5,61.0,17.5,62.7,Pass,Yes
+STD1530,21,Female,Associate Degree,Yes,Low,3.1,75.1,6.5,63.0,83.3,24.5,82.0,Distinction,No
+STD1531,21,Male,Bachelor's,Yes,Low,5.0,73.0,6.4,54.0,59.2,17.0,60.8,Pass,No
+STD1532,23,Female,Bachelor's,Yes,Low,5.3,64.7,7.1,80.5,58.7,20.0,73.2,Good,Yes
+STD1533,23,Female,High School,Yes,No,6.6,92.5,6.2,62.6,64.3,19.3,62.4,Pass,No
+STD1534,19,Male,Bachelor's,Yes,Low,3.0,66.3,6.1,63.3,64.0,20.8,67.8,Good,No
+STD1535,20,Male,Bachelor's,Yes,High,6.5,69.0,8.4,68.9,53.6,16.7,69.4,Good,No
+STD1536,22,Female,High School,Yes,High,3.5,71.8,7.1,49.5,57.4,15.6,53.2,Pass,No
+STD1537,21,Male,Bachelor's,Yes,Low,2.1,84.2,6.2,58.7,66.0,21.8,59.3,Pass,No
+STD1538,18,Male,Bachelor's,Yes,Moderate,5.8,83.0,6.5,67.9,76.3,22.3,76.2,Good,No
+STD1539,19,Male,Doctorate,Yes,High,6.8,67.6,8.6,76.1,73.6,22.4,78.8,Good,No
+STD1540,18,Male,High School,Yes,No,9.2,73.2,6.5,67.9,69.3,24.0,77.5,Good,No
+STD1541,22,Female,Associate Degree,Yes,Moderate,2.3,92.2,6.0,60.9,54.0,19.5,71.1,Good,No
+STD1542,20,Female,Bachelor's,Yes,High,5.8,81.5,6.0,49.3,64.7,16.9,62.1,Pass,No
+STD1543,18,Female,Associate Degree,Yes,No,3.8,72.2,6.2,73.6,70.3,21.3,68.2,Good,No
+STD1544,20,Male,Bachelor's,Yes,No,5.9,74.6,6.1,57.3,61.8,16.8,60.1,Pass,No
+STD1545,20,Male,Bachelor's,No,High,1.9,81.5,5.4,60.9,53.4,20.4,60.5,Pass,No
+STD1546,19,Male,High School,Yes,Low,2.2,64.0,5.6,52.1,50.4,16.9,54.8,Pass,Yes
+STD1547,18,Male,Bachelor's,Yes,No,3.1,71.8,5.9,57.1,52.4,19.1,59.4,Pass,No
+STD1548,20,Male,Bachelor's,Yes,Low,4.6,45.0,7.5,58.7,40.0,16.9,57.1,Pass,Yes
+STD1549,19,Female,Associate Degree,Yes,Low,3.3,67.0,6.4,70.1,63.1,19.6,67.6,Good,No
+STD1550,20,Male,Master's,Yes,Moderate,5.7,94.3,6.6,74.3,68.2,21.3,78.4,Good,No
+STD1551,19,Female,Master's,Yes,Moderate,6.3,56.1,8.2,65.6,73.8,19.9,67.3,Good,Yes
+STD1552,21,Male,Bachelor's,Yes,High,5.6,45.0,8.2,57.4,50.4,14.6,53.5,Pass,Yes
+STD1553,19,Male,Bachelor's,Yes,Low,7.4,51.0,6.5,69.5,65.9,19.8,60.4,Pass,Yes
+STD1554,19,Male,Bachelor's,Yes,Low,5.2,55.5,6.1,53.7,43.7,16.9,56.6,Pass,Yes
+STD1555,21,Female,Master's,Yes,Low,2.3,74.9,5.8,65.6,60.5,19.4,66.8,Good,No
+STD1556,19,Female,Bachelor's,Yes,Low,7.0,47.1,7.6,67.9,56.9,18.5,65.1,Good,Yes
+STD1557,18,Female,Bachelor's,Yes,No,3.4,55.2,6.6,61.5,50.7,16.9,60.0,Pass,Yes
+STD1558,18,Male,Master's,Yes,High,6.1,87.3,6.4,65.5,64.9,21.9,76.0,Good,No
+STD1559,20,Male,Associate Degree,No,High,7.3,85.0,5.9,71.7,67.9,20.8,69.5,Good,No
+STD1560,20,Female,Master's,Yes,Low,5.3,69.2,6.0,64.4,60.1,15.8,65.0,Good,No
+STD1561,20,Male,High School,Yes,Moderate,1.8,50.6,7.2,36.2,55.8,14.2,40.1,Fail,Yes
+STD1562,18,Female,Associate Degree,Yes,Low,2.8,80.6,5.4,73.0,70.6,23.5,71.3,Good,No
+STD1563,18,Male,Associate Degree,Yes,Low,6.9,90.4,7.9,73.8,74.5,23.7,79.5,Good,No
+STD1564,18,Male,Doctorate,Yes,Moderate,4.2,91.2,6.2,69.7,73.5,21.4,74.9,Good,No
+STD1565,19,Male,Master's,Yes,Low,4.6,74.3,6.6,57.9,64.1,17.1,68.1,Good,No
+STD1566,19,Male,Bachelor's,Yes,High,5.9,85.2,5.3,59.0,63.7,20.2,67.2,Good,No
+STD1567,19,Female,Bachelor's,Yes,Moderate,5.8,64.7,6.8,57.3,55.4,17.6,62.6,Pass,Yes
+STD1568,19,Male,Bachelor's,Yes,Low,5.0,65.5,6.4,62.2,60.5,18.5,65.1,Good,No
+STD1569,21,Male,Master's,Yes,Moderate,4.1,86.0,6.7,70.7,76.0,25.2,82.2,Distinction,No
+STD1570,19,Male,Bachelor's,Yes,No,3.9,85.7,8.4,66.0,73.9,20.2,75.5,Good,No
+STD1571,19,Male,Associate Degree,Yes,Low,6.0,70.6,7.0,67.5,61.7,22.5,72.4,Good,No
+STD1572,20,Female,High School,No,Low,5.5,53.7,5.9,54.8,57.6,16.7,44.6,Fail,Yes
+STD1573,19,Female,Bachelor's,Yes,Low,4.0,84.6,6.0,68.6,66.7,18.4,74.2,Good,No
+STD1574,20,Female,Bachelor's,Yes,Moderate,6.4,84.8,7.5,82.5,73.6,23.7,87.4,Distinction,No
+STD1575,21,Female,Associate Degree,Yes,Low,4.3,86.2,8.2,71.6,66.7,23.2,72.2,Good,No
+STD1576,22,Male,High School,No,Moderate,3.0,45.0,7.1,54.7,49.3,14.8,46.1,Fail,Yes
+STD1577,18,Female,Master's,Yes,Moderate,3.1,97.1,7.6,69.1,79.8,21.0,74.2,Good,No
+STD1578,22,Male,High School,Yes,Low,2.7,86.3,7.5,49.9,61.4,17.7,52.5,Pass,No
+STD1579,19,Male,Bachelor's,Yes,Moderate,4.0,83.0,8.4,55.7,63.0,17.5,61.7,Pass,No
+STD1580,19,Female,Doctorate,Yes,Low,6.7,88.7,4.7,76.4,63.5,23.0,78.3,Good,No
+STD1581,19,Male,Associate Degree,Yes,Low,3.1,88.3,7.5,63.6,65.1,21.6,67.9,Good,No
+STD1582,23,Female,High School,Yes,Low,4.8,90.1,7.9,72.1,69.4,20.7,69.1,Good,No
+STD1583,19,Male,Bachelor's,Yes,Low,3.3,61.9,5.3,68.3,55.9,17.9,60.6,Pass,Yes
+STD1584,19,Female,Master's,Yes,No,4.0,94.0,5.8,73.7,72.8,24.2,80.1,Distinction,No
+STD1585,20,Female,Bachelor's,Yes,Moderate,1.8,83.3,5.9,68.7,64.9,19.7,66.0,Good,No
+STD1586,18,Female,Doctorate,Yes,Low,4.1,72.1,6.0,61.2,61.6,17.3,67.8,Good,No
+STD1587,18,Female,High School,Yes,Low,4.2,72.3,6.3,54.3,59.1,15.9,60.1,Pass,No
+STD1588,18,Female,Bachelor's,Yes,High,5.5,90.5,7.1,70.0,64.4,22.0,83.3,Distinction,No
+STD1589,18,Male,Bachelor's,Yes,Moderate,4.9,69.6,7.8,55.2,55.6,17.8,65.4,Good,No
+STD1590,18,Female,Master's,Yes,High,2.3,82.7,8.0,72.2,69.2,20.9,73.9,Good,No
+STD1591,18,Male,High School,Yes,No,6.5,83.1,5.9,76.7,77.7,23.4,76.1,Good,No
+STD1592,20,Female,Master's,Yes,Moderate,4.9,71.8,5.9,66.5,64.7,22.3,73.0,Good,No
+STD1593,18,Female,Bachelor's,Yes,High,4.9,90.6,8.2,78.8,69.7,21.9,79.4,Good,No
+STD1594,19,Female,Associate Degree,Yes,Moderate,4.5,95.6,7.5,53.5,67.5,16.6,62.9,Pass,No
+STD1595,21,Male,High School,Yes,Moderate,3.6,73.1,6.9,64.3,72.9,21.3,70.7,Good,No
+STD1596,19,Male,Master's,Yes,Low,4.9,87.5,7.3,57.4,69.7,19.8,65.7,Good,No
+STD1597,20,Female,High School,Yes,No,5.4,82.2,6.8,67.2,69.8,20.1,69.1,Good,No
+STD1598,18,Male,Associate Degree,Yes,Low,1.4,80.0,7.4,54.0,65.0,19.6,63.9,Pass,No
+STD1599,18,Male,Associate Degree,Yes,Low,3.5,99.0,6.4,73.7,82.8,25.5,80.2,Distinction,No
+STD1600,18,Male,Master's,Yes,High,4.0,88.0,7.1,67.6,74.9,18.7,72.5,Good,No
+STD1601,18,Female,Bachelor's,Yes,Low,5.0,56.9,5.1,68.2,62.8,18.4,65.2,Good,Yes
+STD1602,19,Female,Bachelor's,Yes,High,6.6,91.7,6.0,68.8,76.4,26.0,78.7,Good,No
+STD1603,18,Male,Associate Degree,Yes,High,3.1,74.3,6.1,64.4,56.6,19.9,68.1,Good,No
+STD1604,18,Male,Bachelor's,No,Low,3.6,79.3,6.4,63.1,55.0,19.9,57.8,Pass,No
+STD1605,18,Male,Bachelor's,Yes,Low,3.6,71.5,5.8,45.9,55.8,17.8,59.1,Pass,No
+STD1606,19,Female,Master's,Yes,High,3.1,64.7,6.2,48.0,54.0,15.9,57.7,Pass,Yes
+STD1607,18,Female,Master's,Yes,High,3.9,73.4,5.1,59.2,57.4,19.5,61.9,Pass,No
+STD1608,19,Male,High School,Yes,Low,5.9,77.7,7.4,75.8,73.6,23.7,76.3,Good,No
+STD1609,19,Male,Bachelor's,Yes,Low,2.6,93.8,6.7,68.0,59.2,21.6,67.9,Good,No
+STD1610,20,Male,High School,Yes,Low,5.3,88.1,4.9,59.7,62.1,19.1,70.8,Good,No
+STD1611,18,Female,Bachelor's,Yes,Moderate,1.4,53.9,5.9,46.2,46.7,14.6,45.0,Fail,Yes
+STD1612,20,Female,Associate Degree,Yes,Low,3.5,73.4,7.2,75.6,57.4,19.9,65.4,Good,No
+STD1613,20,Male,Associate Degree,Yes,Moderate,3.9,80.2,6.2,63.7,73.5,20.9,65.6,Good,No
+STD1614,18,Male,Associate Degree,Yes,No,7.5,59.1,6.0,61.8,49.3,15.4,54.3,Pass,Yes
+STD1615,21,Male,Bachelor's,Yes,No,4.0,70.4,6.7,63.6,58.0,17.7,69.4,Good,No
+STD1616,22,Female,Associate Degree,Yes,Low,1.0,96.8,7.2,67.5,76.5,22.2,74.8,Good,No
+STD1617,18,Male,Bachelor's,Yes,Low,1.0,94.9,5.2,57.1,70.2,18.9,67.4,Good,No
+STD1618,19,Female,Associate Degree,Yes,Low,4.6,72.7,7.4,66.0,56.6,18.4,61.9,Pass,No
+STD1619,21,Female,High School,Yes,Low,5.6,78.0,5.9,63.7,68.0,20.0,71.1,Good,No
+STD1620,20,Male,Bachelor's,Yes,Low,5.2,75.5,6.8,70.2,67.5,21.7,70.1,Good,No
+STD1621,18,Male,Associate Degree,Yes,No,4.8,75.3,6.8,64.7,77.5,22.6,75.2,Good,No
+STD1622,18,Male,Associate Degree,Yes,Low,6.6,70.7,6.2,70.1,66.7,20.0,67.2,Good,No
+STD1623,19,Female,Bachelor's,Yes,High,3.5,74.0,5.7,53.6,57.8,19.5,60.2,Pass,No
+STD1624,19,Female,Associate Degree,Yes,Low,6.1,72.4,6.5,59.0,55.2,19.4,66.4,Good,No
+STD1625,20,Female,High School,Yes,Low,1.6,56.6,8.6,56.4,50.1,17.1,56.0,Pass,Yes
+STD1626,19,Female,Associate Degree,Yes,Moderate,2.9,84.7,5.3,61.3,60.0,19.7,67.1,Good,No
+STD1627,19,Male,Master's,Yes,High,1.2,60.5,8.7,51.5,62.0,17.4,54.5,Pass,Yes
+STD1628,20,Female,Bachelor's,Yes,Low,4.0,50.9,6.5,50.4,50.5,16.9,53.1,Pass,Yes
+STD1629,18,Female,Bachelor's,Yes,Moderate,4.4,87.0,6.8,73.6,73.9,24.6,79.5,Good,No
+STD1630,19,Male,Bachelor's,Yes,Moderate,4.7,81.7,5.6,60.5,72.8,22.4,69.4,Good,No
+STD1631,20,Female,High School,Yes,Moderate,4.6,55.2,6.0,54.7,40.0,15.0,55.5,Pass,Yes
+STD1632,21,Female,Associate Degree,Yes,No,2.8,85.3,6.2,68.1,75.5,22.9,64.8,Pass,No
+STD1633,19,Female,Bachelor's,Yes,Moderate,4.2,88.3,5.6,75.8,72.1,25.0,76.8,Good,No
+STD1634,19,Female,High School,No,No,1.8,45.0,6.6,41.1,47.6,12.2,35.9,Fail,Yes
+STD1635,18,Female,Associate Degree,Yes,Moderate,7.0,71.1,6.4,83.1,64.6,22.0,65.8,Good,No
+STD1636,19,Female,Associate Degree,Yes,Moderate,4.0,65.0,8.8,60.3,54.1,17.7,54.8,Pass,No
+STD1637,19,Male,Associate Degree,Yes,Low,3.6,79.5,5.5,53.5,63.2,19.7,65.4,Good,No
+STD1638,18,Male,Doctorate,Yes,Moderate,7.4,84.9,6.9,76.2,85.3,25.6,87.2,Distinction,No
+STD1639,19,Female,High School,Yes,No,2.3,80.0,7.1,55.7,67.3,18.7,67.4,Good,No
+STD1640,19,Male,Bachelor's,Yes,Moderate,2.5,65.8,5.6,57.8,65.5,16.2,66.0,Good,No
+STD1641,18,Male,High School,Yes,Low,2.5,88.4,7.6,61.8,65.1,20.6,67.8,Good,No
+STD1642,19,Male,Doctorate,Yes,Low,4.4,81.5,6.4,65.1,61.9,18.7,71.1,Good,No
+STD1643,18,Male,High School,Yes,No,5.3,64.6,4.1,53.6,51.1,14.1,54.2,Pass,Yes
+STD1644,19,Female,Associate Degree,Yes,High,5.8,89.8,7.5,78.9,70.6,21.5,67.9,Good,No
+STD1645,18,Female,Bachelor's,Yes,No,9.1,88.9,5.6,69.6,57.2,21.1,70.3,Good,No
+STD1646,21,Male,Bachelor's,No,No,1.0,45.0,5.6,35.0,40.0,13.5,37.5,Fail,Yes
+STD1647,19,Male,Associate Degree,Yes,Low,5.6,90.8,7.6,73.7,68.4,22.5,78.2,Good,No
+STD1648,20,Male,Associate Degree,Yes,Moderate,3.5,75.0,6.4,72.8,65.6,21.5,71.3,Good,No
+STD1649,20,Female,Associate Degree,Yes,Low,3.4,45.0,7.8,46.4,47.9,15.8,46.0,Fail,Yes
+STD1650,19,Female,Associate Degree,No,No,3.4,69.6,8.1,63.5,63.5,17.0,61.1,Pass,No
+STD1651,18,Male,High School,Yes,Low,2.9,80.5,6.1,69.0,66.7,21.8,74.1,Good,No
+STD1652,19,Female,Bachelor's,Yes,Low,7.5,85.5,7.7,80.2,69.2,23.2,84.2,Distinction,No
+STD1653,19,Female,Associate Degree,Yes,Low,6.0,90.4,6.0,69.2,58.0,21.5,75.3,Good,No
+STD1654,20,Female,Associate Degree,Yes,Low,4.5,66.8,9.3,50.9,51.9,15.4,53.2,Pass,No
+STD1655,19,Female,Bachelor's,Yes,Moderate,6.9,94.9,6.0,57.8,60.8,18.3,73.0,Good,No
+STD1656,18,Male,Doctorate,Yes,Low,1.8,93.9,7.9,60.3,70.1,21.0,72.5,Good,No
+STD1657,19,Female,Bachelor's,No,Low,2.1,82.9,7.7,68.7,72.8,24.2,71.7,Good,No
+STD1658,19,Male,High School,Yes,Low,1.0,90.5,7.1,50.2,67.9,20.1,63.4,Pass,No
+STD1659,20,Female,High School,Yes,High,3.2,46.5,6.1,54.9,55.5,15.3,51.5,Pass,Yes
+STD1660,19,Female,Doctorate,Yes,High,4.8,87.8,6.6,60.1,64.6,17.9,66.7,Good,No
+STD1661,19,Female,Associate Degree,Yes,Moderate,4.7,78.4,4.4,65.0,61.4,17.3,64.7,Pass,No
+STD1662,23,Female,High School,Yes,Low,4.8,72.3,7.0,68.0,59.4,21.7,70.7,Good,No
+STD1663,20,Male,Bachelor's,Yes,No,2.0,78.1,7.2,52.1,50.2,15.3,54.7,Pass,No
+STD1664,18,Female,Bachelor's,Yes,Low,5.9,45.0,6.9,56.9,57.2,16.0,61.1,Pass,Yes
+STD1665,18,Other,Bachelor's,Yes,Low,4.9,71.3,4.0,58.9,58.9,20.3,68.2,Good,No
+STD1666,18,Female,Associate Degree,Yes,Low,5.8,94.4,5.4,78.2,67.1,20.7,75.2,Good,No
+STD1667,18,Male,High School,Yes,Moderate,1.1,45.0,6.0,45.4,41.7,15.5,49.2,Fail,Yes
+STD1668,18,Male,Doctorate,Yes,High,5.1,88.8,7.1,69.3,64.2,20.9,74.0,Good,No
+STD1669,18,Male,Associate Degree,Yes,Moderate,2.4,90.2,7.1,75.0,72.3,21.3,78.9,Good,No
+STD1670,19,Female,Bachelor's,No,Low,3.8,65.1,6.6,62.6,66.0,18.9,62.4,Pass,No
+STD1671,18,Female,Bachelor's,Yes,Moderate,5.5,84.5,7.5,62.8,63.4,18.9,69.1,Good,No
+STD1672,21,Male,Bachelor's,No,Low,4.7,72.3,5.7,61.4,47.7,18.3,54.7,Pass,No
+STD1673,18,Female,Associate Degree,Yes,No,3.0,63.8,7.5,54.2,54.7,15.8,55.1,Pass,Yes
+STD1674,19,Female,Associate Degree,Yes,Moderate,4.5,77.7,7.3,64.1,63.0,16.9,63.7,Pass,No
+STD1675,19,Female,Bachelor's,Yes,No,1.7,65.7,7.2,72.4,62.3,20.0,62.4,Pass,No
+STD1676,23,Female,Master's,Yes,Low,6.6,74.7,6.6,70.6,61.9,18.5,70.4,Good,No
+STD1677,18,Female,Master's,Yes,Low,4.1,87.0,8.8,49.4,62.2,18.3,61.8,Pass,No
+STD1678,19,Female,High School,Yes,Moderate,6.5,74.9,7.3,63.1,63.1,17.7,67.0,Good,No
+STD1679,22,Male,High School,Yes,Moderate,3.6,73.7,5.7,44.3,54.7,15.1,57.4,Pass,No
+STD1680,21,Female,Master's,Yes,Low,3.6,68.5,7.1,55.3,60.1,18.0,58.2,Pass,No
+STD1681,21,Female,Bachelor's,Yes,Moderate,3.1,63.3,7.6,39.0,47.0,13.4,54.7,Pass,Yes
+STD1682,19,Female,Master's,Yes,Low,6.1,89.7,6.2,64.7,64.9,21.1,73.7,Good,No
+STD1683,18,Female,High School,Yes,Low,3.2,86.0,8.0,50.9,69.4,19.9,60.2,Pass,No
+STD1684,20,Female,Bachelor's,Yes,Moderate,5.7,85.9,7.2,72.4,73.1,20.7,78.6,Good,No
+STD1685,22,Male,Bachelor's,Yes,Moderate,3.8,68.7,4.2,58.5,64.0,18.5,62.3,Pass,No
+STD1686,19,Male,Bachelor's,Yes,High,1.0,76.0,7.1,56.5,67.8,14.1,59.0,Pass,No
+STD1687,19,Male,Associate Degree,Yes,Low,3.5,95.5,6.4,66.3,73.3,22.4,72.4,Good,No
+STD1688,19,Male,High School,Yes,Moderate,2.4,82.2,7.4,48.6,64.7,17.4,55.7,Pass,No
+STD1689,20,Female,Bachelor's,Yes,Moderate,4.6,80.2,7.8,68.7,57.1,18.5,70.3,Good,No
+STD1690,18,Other,Associate Degree,Yes,High,2.4,88.0,7.0,77.2,73.5,23.8,75.3,Good,No
+STD1691,19,Male,Bachelor's,Yes,No,6.2,83.5,8.6,73.0,68.2,23.7,72.6,Good,No
+STD1692,19,Male,Doctorate,Yes,Moderate,4.3,82.1,6.6,61.1,74.1,20.0,74.5,Good,No
+STD1693,19,Female,Associate Degree,Yes,Moderate,4.2,89.5,7.5,55.4,69.6,18.3,61.7,Pass,No
+STD1694,18,Male,Master's,No,Low,5.7,87.6,7.7,62.6,62.5,20.3,63.1,Pass,No
+STD1695,18,Female,High School,Yes,Low,6.2,90.7,6.7,75.9,74.8,21.4,80.8,Distinction,No
+STD1696,20,Female,Bachelor's,Yes,Low,4.5,81.6,7.7,73.4,69.8,21.1,70.1,Good,No
+STD1697,19,Female,Doctorate,Yes,Moderate,3.1,57.1,6.1,54.8,56.8,18.6,52.9,Pass,Yes
+STD1698,19,Male,High School,Yes,High,1.3,86.1,6.3,64.8,60.6,20.2,66.7,Good,No
+STD1699,18,Male,High School,Yes,Moderate,3.3,81.1,5.4,67.3,68.4,18.2,65.1,Good,No
+STD1700,19,Female,Associate Degree,Yes,Moderate,3.4,45.0,7.1,53.3,48.5,12.4,47.7,Fail,Yes
+STD1701,19,Female,High School,Yes,Low,4.7,70.2,7.2,56.1,60.2,18.2,59.4,Pass,No
+STD1702,18,Male,Bachelor's,No,No,3.9,49.2,8.1,53.4,46.8,16.4,50.3,Pass,Yes
+STD1703,19,Female,Master's,Yes,Low,5.7,75.3,7.7,58.8,57.6,15.9,61.3,Pass,No
+STD1704,18,Male,Associate Degree,Yes,Low,3.4,73.0,6.5,59.2,67.6,20.0,70.1,Good,No
+STD1705,18,Female,Associate Degree,Yes,Low,4.4,64.4,5.5,61.2,52.5,19.6,56.3,Pass,Yes
+STD1706,23,Male,Associate Degree,Yes,No,6.6,54.9,7.3,74.1,55.2,22.2,69.9,Good,Yes
+STD1707,19,Female,Bachelor's,Yes,Low,5.1,91.2,8.0,59.2,65.7,20.5,72.8,Good,No
+STD1708,21,Male,High School,Yes,Low,4.4,59.2,7.6,60.6,52.4,18.1,55.5,Pass,Yes
+STD1709,19,Male,Bachelor's,Yes,Low,3.4,70.0,8.0,69.8,58.6,16.6,60.8,Pass,No
+STD1710,20,Male,Bachelor's,Yes,Low,3.4,86.0,6.6,69.7,69.3,24.8,79.5,Good,No
+STD1711,20,Male,Bachelor's,Yes,No,3.0,89.5,6.3,70.5,61.0,20.3,67.3,Good,No
+STD1712,19,Female,High School,No,High,3.5,87.1,6.0,68.9,62.6,19.5,60.9,Pass,No
+STD1713,19,Other,Bachelor's,Yes,High,5.9,95.7,6.7,83.6,89.5,25.9,92.0,Distinction,No
+STD1714,19,Male,High School,Yes,Moderate,4.1,51.2,6.7,44.5,50.9,16.6,50.5,Pass,Yes
+STD1715,19,Male,High School,No,No,2.1,85.9,7.0,49.2,56.0,20.6,49.0,Fail,Yes
+STD1716,22,Female,Master's,Yes,Moderate,7.7,45.0,6.7,59.9,55.0,16.9,67.7,Good,Yes
+STD1717,21,Female,Bachelor's,Yes,Moderate,5.1,74.1,6.7,46.4,59.2,18.1,58.9,Pass,No
+STD1718,22,Female,High School,Yes,Moderate,2.0,89.3,5.9,71.1,76.2,22.8,71.7,Good,No
+STD1719,18,Male,High School,Yes,No,3.7,63.2,7.8,66.1,59.6,17.5,61.9,Pass,Yes
+STD1720,20,Male,High School,Yes,Moderate,4.7,86.7,6.9,63.6,72.3,23.3,74.4,Good,No
+STD1721,22,Female,Associate Degree,Yes,Moderate,7.6,95.0,6.6,74.3,61.0,21.1,82.5,Distinction,No
+STD1722,18,Male,High School,No,Moderate,2.5,56.0,6.0,50.3,45.6,17.2,40.5,Fail,Yes
+STD1723,18,Female,High School,Yes,Moderate,6.3,79.8,5.3,69.1,67.6,23.1,75.8,Good,No
+STD1724,20,Male,Bachelor's,Yes,Low,7.0,73.7,8.2,69.3,66.8,21.7,76.3,Good,No
+STD1725,19,Female,Bachelor's,Yes,Low,3.4,98.4,7.4,72.4,68.0,25.3,78.3,Good,No
+STD1726,21,Male,Bachelor's,No,No,4.0,71.2,5.0,58.5,61.3,21.8,64.8,Pass,No
+STD1727,18,Female,Bachelor's,Yes,Moderate,2.6,52.3,7.6,57.4,49.9,16.0,58.2,Pass,Yes
+STD1728,20,Male,High School,No,No,4.1,84.3,7.8,68.3,65.9,19.8,59.1,Pass,No
+STD1729,18,Female,Doctorate,Yes,Low,4.4,96.8,6.9,65.0,76.2,19.4,82.1,Distinction,No
+STD1730,18,Male,Master's,Yes,Low,5.7,95.4,8.6,83.3,82.4,28.9,85.1,Distinction,No
+STD1731,18,Female,Master's,Yes,Low,6.5,57.4,7.0,50.5,46.4,14.4,51.7,Pass,Yes
+STD1732,21,Female,Master's,Yes,No,3.2,68.0,5.2,56.1,51.5,18.7,60.1,Pass,No
+STD1733,20,Female,Master's,Yes,Moderate,1.0,48.0,7.2,52.0,47.7,13.9,56.9,Pass,Yes
+STD1734,19,Female,Bachelor's,Yes,Moderate,4.5,83.7,7.1,59.8,63.9,21.9,68.8,Good,No
+STD1735,19,Female,High School,Yes,No,5.0,87.5,6.1,70.6,65.5,20.5,70.7,Good,No
+STD1736,21,Female,Bachelor's,Yes,No,4.9,60.9,7.4,62.9,64.7,17.2,69.0,Good,Yes
+STD1737,19,Male,Bachelor's,Yes,No,3.9,91.1,5.0,59.8,68.3,20.0,68.9,Good,No
+STD1738,21,Female,Bachelor's,No,High,4.7,80.9,7.9,64.5,67.5,19.7,61.4,Pass,No
+STD1739,19,Female,Bachelor's,Yes,Low,7.2,89.0,5.8,72.9,63.3,22.6,75.8,Good,No
+STD1740,19,Male,High School,Yes,Low,5.2,61.6,5.7,55.1,62.5,17.5,64.1,Pass,Yes
+STD1741,19,Male,Associate Degree,Yes,No,3.8,59.3,6.7,73.7,45.3,19.5,62.5,Pass,Yes
+STD1742,19,Male,Master's,Yes,Moderate,3.6,81.2,7.3,56.3,66.9,18.8,73.6,Good,No
+STD1743,20,Female,Bachelor's,Yes,High,4.2,88.8,7.0,74.6,77.1,22.3,80.7,Distinction,No
+STD1744,19,Female,Bachelor's,Yes,Moderate,7.4,73.6,6.0,66.1,60.9,18.8,67.1,Good,No
+STD1745,18,Female,Associate Degree,Yes,Moderate,4.2,94.0,6.2,59.7,74.7,24.2,74.1,Good,No
+STD1746,21,Female,Associate Degree,Yes,No,4.5,87.5,5.6,67.7,68.0,21.7,69.1,Good,No
+STD1747,19,Male,Master's,Yes,No,3.6,92.4,6.6,71.5,71.7,19.5,72.4,Good,No
+STD1748,19,Male,Bachelor's,Yes,No,6.5,97.0,8.0,82.6,79.2,24.4,100.0,Distinction,No
+STD1749,21,Male,Bachelor's,Yes,Low,8.0,91.3,6.8,89.5,97.3,27.9,98.7,Distinction,No
+STD1750,20,Male,Bachelor's,Yes,No,5.3,82.6,7.7,90.7,84.1,28.9,92.9,Distinction,No
+STD1751,18,Male,Bachelor's,Yes,Low,4.6,50.2,8.4,56.1,56.7,18.1,56.9,Pass,Yes
+STD1752,22,Male,High School,Yes,Low,4.6,96.8,6.2,65.1,64.6,19.7,74.9,Good,No
+STD1753,20,Female,Bachelor's,Yes,High,1.0,61.8,6.6,52.8,55.5,20.2,62.3,Pass,Yes
+STD1754,19,Female,Associate Degree,No,Moderate,5.8,69.4,9.2,61.7,55.6,18.2,65.0,Good,No
+STD1755,18,Other,Associate Degree,Yes,Moderate,4.7,59.6,8.4,65.0,63.8,21.0,72.2,Good,Yes
+STD1756,20,Female,Bachelor's,Yes,Moderate,5.3,72.8,5.0,53.4,59.0,15.8,55.6,Pass,No
+STD1757,20,Female,Master's,Yes,No,3.2,65.3,7.2,74.8,57.8,16.7,62.0,Pass,No
+STD1758,19,Male,High School,Yes,Moderate,3.8,79.0,6.8,69.0,66.8,18.9,63.5,Pass,No
+STD1759,21,Female,Master's,Yes,Low,3.8,86.6,7.7,51.3,56.4,12.8,55.7,Pass,No
+STD1760,20,Female,Associate Degree,Yes,Moderate,6.3,78.2,6.0,62.4,64.3,22.9,71.9,Good,No
+STD1761,18,Male,Associate Degree,Yes,Low,3.8,64.1,5.9,63.5,54.5,18.5,59.1,Pass,Yes
+STD1762,19,Male,High School,Yes,High,8.2,90.6,6.1,86.6,77.0,23.8,91.2,Distinction,No
+STD1763,18,Female,Associate Degree,Yes,Low,5.3,91.1,6.2,60.0,70.8,21.3,77.9,Good,No
+STD1764,20,Male,Bachelor's,Yes,Low,2.2,52.2,7.7,54.5,52.1,16.3,54.5,Pass,Yes
+STD1765,18,Female,High School,Yes,High,4.3,80.3,5.5,48.3,56.1,17.8,65.0,Good,No
+STD1766,19,Female,Bachelor's,Yes,No,3.3,92.6,6.1,64.9,70.0,23.2,79.4,Good,No
+STD1767,20,Male,Master's,Yes,Moderate,1.0,72.2,4.8,61.7,65.5,19.0,63.3,Pass,No
+STD1768,21,Male,High School,Yes,Moderate,7.4,77.7,7.9,66.3,58.2,18.3,59.5,Pass,No
+STD1769,19,Male,Bachelor's,Yes,Moderate,5.8,79.8,8.2,55.4,62.7,19.8,66.3,Good,No
+STD1770,21,Male,Associate Degree,Yes,High,5.5,72.0,6.4,65.1,70.5,21.6,68.0,Good,No
+STD1771,18,Male,Bachelor's,Yes,High,4.8,81.3,6.5,60.6,67.1,20.0,69.9,Good,No
+STD1772,21,Female,Associate Degree,Yes,No,2.0,82.9,7.3,64.1,65.9,23.6,69.7,Good,No
+STD1773,18,Male,High School,Yes,Moderate,3.6,96.6,8.4,60.7,72.1,20.5,69.7,Good,No
+STD1774,19,Female,High School,Yes,Moderate,6.0,81.8,7.2,62.4,67.2,18.8,69.1,Good,No
+STD1775,20,Male,High School,Yes,Moderate,2.6,96.2,6.0,49.0,68.0,19.6,59.3,Pass,No
+STD1776,18,Female,High School,Yes,No,1.0,65.9,5.0,51.9,43.4,14.4,50.2,Pass,No
+STD1777,18,Male,Bachelor's,Yes,Moderate,4.1,80.2,5.6,62.0,54.5,19.5,64.1,Pass,No
+STD1778,20,Male,Master's,Yes,High,4.2,76.5,6.9,52.8,65.1,17.0,64.4,Pass,No
+STD1779,20,Female,Master's,Yes,High,4.7,85.6,6.1,68.3,59.0,19.8,74.4,Good,No
+STD1780,20,Female,Bachelor's,Yes,Low,5.8,68.7,7.0,71.8,66.7,23.7,70.1,Good,No
+STD1781,20,Male,High School,Yes,No,5.6,94.4,6.2,70.3,69.3,21.6,73.0,Good,No
+STD1782,19,Female,Associate Degree,Yes,Low,5.0,82.8,5.6,68.6,61.3,19.4,68.2,Good,No
+STD1783,19,Male,Associate Degree,Yes,Moderate,6.7,66.7,5.5,67.3,64.0,21.6,67.8,Good,No
+STD1784,19,Male,High School,Yes,Moderate,1.8,59.9,8.5,40.8,50.5,12.6,48.4,Fail,Yes
+STD1785,18,Male,Bachelor's,Yes,Low,5.4,57.5,7.8,75.1,75.0,20.6,70.1,Good,Yes
+STD1786,21,Male,Bachelor's,Yes,No,5.6,55.9,8.7,54.8,49.9,16.9,55.9,Pass,Yes
+STD1787,19,Female,Associate Degree,No,Low,2.3,62.3,7.4,57.8,65.5,19.7,54.4,Pass,Yes
+STD1788,19,Female,Associate Degree,Yes,Low,1.8,89.1,6.3,66.8,70.6,23.4,75.7,Good,No
+STD1789,19,Male,Master's,Yes,High,3.2,62.7,8.3,53.8,51.4,15.2,54.9,Pass,Yes
+STD1790,22,Female,Bachelor's,Yes,Moderate,3.3,81.3,6.8,66.6,70.8,22.0,73.8,Good,No
+STD1791,18,Female,Associate Degree,Yes,Low,5.9,59.2,7.0,62.4,61.1,17.7,69.4,Good,Yes
+STD1792,19,Male,Master's,Yes,Low,3.4,71.2,6.8,47.1,55.4,15.3,56.7,Pass,No
+STD1793,19,Female,Doctorate,Yes,No,3.0,72.5,4.0,55.2,60.4,19.7,68.9,Good,No
+STD1794,20,Male,Associate Degree,Yes,High,3.4,70.2,8.6,53.2,53.8,16.0,62.2,Pass,No
+STD1795,18,Female,Associate Degree,No,Low,6.5,73.8,7.3,63.4,57.5,19.4,65.2,Good,No
+STD1796,21,Female,Bachelor's,Yes,Low,4.5,78.6,7.2,53.3,64.5,18.6,64.5,Pass,No
+STD1797,22,Female,Master's,Yes,Low,4.2,77.2,6.7,71.5,65.4,19.5,73.8,Good,No
+STD1798,19,Male,Master's,Yes,Moderate,4.3,86.8,7.0,78.9,72.1,24.8,76.7,Good,No
+STD1799,20,Male,High School,Yes,Moderate,6.8,61.8,6.1,71.5,63.8,21.0,66.0,Good,Yes
+STD1800,22,Male,Associate Degree,Yes,Moderate,3.2,82.8,7.5,72.1,70.3,19.0,67.8,Good,No
+STD1801,20,Male,Bachelor's,Yes,Low,6.9,82.1,5.4,68.2,58.3,20.6,79.6,Good,No
+STD1802,18,Male,Bachelor's,Yes,Low,4.9,79.3,7.0,59.9,70.5,18.8,65.6,Good,No
+STD1803,19,Female,High School,Yes,No,4.2,59.9,7.4,50.2,53.8,17.6,52.0,Pass,Yes
+STD1804,20,Male,Master's,Yes,Moderate,9.0,88.5,6.6,83.6,73.8,22.2,81.1,Distinction,No
+STD1805,19,Male,Bachelor's,No,No,2.6,62.9,7.2,55.3,58.6,16.8,56.0,Pass,Yes
+STD1806,20,Female,Master's,Yes,Moderate,3.9,93.1,5.7,66.7,71.0,22.3,76.3,Good,No
+STD1807,22,Male,Master's,No,High,2.3,77.0,5.7,68.1,69.9,21.1,70.6,Good,No
+STD1808,22,Female,Bachelor's,Yes,High,6.2,77.6,7.1,70.9,69.9,22.6,77.9,Good,No
+STD1809,19,Male,Associate Degree,Yes,Low,7.5,63.7,7.5,59.3,62.1,16.0,57.5,Pass,Yes
+STD1810,18,Male,Bachelor's,Yes,Low,7.5,92.7,4.7,70.7,79.2,25.6,80.5,Distinction,No
+STD1811,23,Male,High School,Yes,No,6.7,64.9,7.4,69.9,67.7,21.3,74.5,Good,Yes
+STD1812,21,Male,Bachelor's,Yes,Moderate,4.1,90.4,6.2,75.2,71.2,25.0,78.7,Good,No
+STD1813,18,Female,High School,Yes,Moderate,3.8,61.0,6.6,60.3,50.7,18.5,62.0,Pass,Yes
+STD1814,22,Male,Bachelor's,Yes,Low,1.5,82.7,5.3,72.9,79.0,23.0,75.0,Good,No
+STD1815,21,Female,High School,Yes,Low,8.2,81.2,5.9,87.0,72.7,22.5,77.2,Good,No
+STD1816,19,Male,High School,Yes,Moderate,5.3,67.0,7.9,65.2,58.3,18.1,61.7,Pass,No
+STD1817,19,Male,High School,Yes,High,3.6,45.0,6.8,43.0,40.0,15.1,41.5,Fail,Yes
+STD1818,19,Female,High School,Yes,Low,6.9,57.3,6.4,51.8,54.9,18.2,55.9,Pass,Yes
+STD1819,18,Male,Bachelor's,Yes,Moderate,2.7,65.9,6.7,51.7,56.3,15.8,57.3,Pass,No
+STD1820,19,Female,Bachelor's,Yes,No,5.2,95.4,7.3,77.4,65.5,18.7,77.0,Good,No
+STD1821,21,Female,Bachelor's,Yes,No,4.2,82.4,7.3,79.0,74.0,23.1,72.9,Good,No
+STD1822,18,Female,High School,No,High,5.6,71.5,6.7,67.4,60.4,19.3,61.2,Pass,No
+STD1823,19,Female,High School,Yes,Moderate,4.4,90.9,8.0,77.2,89.3,24.7,79.5,Good,No
+STD1824,19,Male,High School,Yes,Moderate,1.9,82.8,7.9,56.8,59.1,19.4,58.9,Pass,No
+STD1825,19,Male,High School,Yes,No,4.6,69.5,7.3,65.8,59.6,20.6,65.6,Good,No
+STD1826,21,Male,Master's,Yes,Moderate,6.4,69.8,6.9,72.0,59.5,21.7,70.9,Good,No
+STD1827,19,Female,High School,Yes,Low,4.4,71.7,7.5,45.3,62.3,17.3,61.8,Pass,No
+STD1828,19,Other,Associate Degree,Yes,Low,5.9,82.0,7.1,65.1,63.4,17.5,71.2,Good,No
+STD1829,20,Male,High School,Yes,Low,2.6,46.1,8.0,55.2,46.6,14.7,53.2,Pass,Yes
+STD1830,19,Female,High School,Yes,No,4.5,88.4,7.8,69.4,73.5,25.6,74.5,Good,No
+STD1831,18,Male,Bachelor's,Yes,Moderate,3.4,82.1,5.7,52.7,52.4,17.8,57.3,Pass,No
+STD1832,19,Female,Bachelor's,Yes,Moderate,5.8,75.4,5.6,46.4,59.9,17.3,61.3,Pass,No
+STD1833,18,Male,High School,Yes,No,4.6,71.0,6.0,58.4,70.3,19.9,64.4,Pass,No
+STD1834,18,Female,High School,No,No,5.7,72.6,7.9,64.1,65.8,20.4,60.5,Pass,No
+STD1835,19,Female,Associate Degree,Yes,No,6.5,71.1,5.1,59.1,63.8,15.2,58.2,Pass,No
+STD1836,19,Male,High School,Yes,No,5.7,65.7,7.2,63.4,65.3,19.0,64.5,Pass,No
+STD1837,21,Male,High School,Yes,Moderate,5.0,52.6,7.2,60.0,65.0,18.1,58.9,Pass,Yes
+STD1838,19,Male,Doctorate,Yes,Moderate,2.7,91.3,8.1,69.1,77.3,24.6,82.0,Distinction,No
+STD1839,19,Male,Bachelor's,No,No,4.5,81.9,7.0,46.1,60.6,17.1,58.6,Pass,No
+STD1840,20,Male,Bachelor's,Yes,No,3.5,81.0,5.3,51.6,65.4,15.9,65.4,Good,No
+STD1841,18,Female,Associate Degree,Yes,Moderate,3.9,87.3,5.7,62.9,61.0,20.5,63.2,Pass,No
+STD1842,20,Female,Associate Degree,Yes,Moderate,3.8,70.2,5.5,63.6,66.2,18.5,66.0,Good,No
+STD1843,18,Female,Bachelor's,Yes,Low,2.7,76.0,6.2,62.3,56.7,17.0,59.8,Pass,No
+STD1844,22,Male,Bachelor's,Yes,Low,1.0,58.9,6.6,51.9,51.2,14.6,47.9,Fail,Yes
+STD1845,18,Female,Bachelor's,Yes,Moderate,3.3,61.7,5.5,51.8,40.0,15.7,51.3,Pass,Yes
+STD1846,19,Female,High School,No,Low,4.8,78.3,8.4,61.8,65.6,21.6,66.8,Good,No
+STD1847,18,Male,Bachelor's,Yes,No,2.1,85.4,5.3,54.3,58.5,19.0,61.7,Pass,No
+STD1848,23,Female,Associate Degree,Yes,Moderate,4.5,61.5,8.3,63.9,65.7,20.2,70.8,Good,Yes
+STD1849,19,Female,Master's,Yes,Moderate,7.9,99.2,8.1,72.1,75.9,24.1,86.0,Distinction,No
+STD1850,19,Male,Bachelor's,Yes,Moderate,6.3,95.3,7.8,80.9,82.7,25.3,85.0,Distinction,No
+STD1851,18,Male,Bachelor's,Yes,Moderate,7.5,68.0,6.0,69.2,56.6,20.5,74.1,Good,No
+STD1852,20,Male,High School,Yes,Moderate,5.2,85.8,7.2,67.7,74.1,18.2,71.4,Good,No
+STD1853,18,Male,Bachelor's,Yes,Low,6.6,78.3,5.4,63.7,76.6,21.3,71.0,Good,No
+STD1854,21,Female,High School,Yes,Low,3.2,63.8,7.8,44.5,56.5,13.9,57.0,Pass,Yes
+STD1855,18,Female,Associate Degree,Yes,No,3.3,65.8,6.7,51.1,59.9,18.7,59.5,Pass,No
+STD1856,18,Female,High School,Yes,No,1.0,82.9,6.3,53.9,62.4,18.2,59.4,Pass,No
+STD1857,18,Male,Bachelor's,Yes,Moderate,6.6,83.0,5.5,51.6,57.4,17.7,61.1,Pass,No
+STD1858,19,Male,High School,Yes,High,7.3,66.3,4.1,64.9,65.4,17.3,69.2,Good,No
+STD1859,19,Female,Associate Degree,Yes,High,3.5,78.0,5.7,68.4,56.7,21.4,69.1,Good,No
+STD1860,18,Female,Master's,Yes,Moderate,4.0,92.4,8.0,71.9,69.0,23.2,79.8,Good,No
+STD1861,20,Male,High School,Yes,No,3.1,74.4,6.4,54.8,48.6,17.6,54.7,Pass,No
+STD1862,19,Female,Bachelor's,Yes,No,5.2,77.8,6.6,65.6,60.4,18.6,70.7,Good,No
+STD1863,19,Female,Associate Degree,No,Moderate,6.5,71.2,7.5,61.7,64.9,18.1,64.4,Pass,No
+STD1864,19,Male,High School,Yes,Moderate,1.4,86.5,8.8,60.0,68.0,20.5,62.8,Pass,No
+STD1865,19,Male,Bachelor's,Yes,Moderate,5.2,69.3,8.3,74.6,65.9,20.2,66.8,Good,No
+STD1866,19,Female,High School,Yes,Moderate,4.0,45.0,5.7,58.5,52.9,17.0,56.3,Pass,Yes
+STD1867,18,Male,Bachelor's,Yes,Moderate,4.7,94.1,4.7,73.9,61.5,18.7,67.2,Good,No
+STD1868,18,Male,Bachelor's,Yes,Moderate,5.3,62.9,9.4,56.3,54.2,16.3,60.1,Pass,Yes
+STD1869,21,Male,Bachelor's,No,No,4.2,52.0,9.3,59.7,50.4,19.3,53.7,Pass,Yes
+STD1870,22,Male,Bachelor's,Yes,Moderate,4.3,81.2,7.0,50.7,55.7,17.9,65.8,Good,No
+STD1871,19,Female,Associate Degree,No,High,4.1,56.3,5.4,52.9,56.6,16.7,50.1,Pass,Yes
+STD1872,19,Female,High School,No,Low,6.2,92.2,7.9,77.4,68.5,26.0,79.1,Good,No
+STD1873,20,Male,Bachelor's,Yes,Moderate,5.3,71.8,6.7,69.3,60.6,16.5,64.6,Pass,No
+STD1874,19,Female,Bachelor's,Yes,Low,4.9,92.5,6.7,75.0,60.2,20.7,77.8,Good,No
+STD1875,18,Female,Master's,Yes,High,2.2,51.9,7.8,51.0,49.2,14.6,59.5,Pass,Yes
+STD1876,18,Female,Master's,Yes,No,3.8,73.2,7.2,58.6,53.9,19.1,60.1,Pass,No
+STD1877,20,Male,Master's,Yes,Moderate,6.1,87.0,5.5,75.0,71.6,24.1,81.8,Distinction,No
+STD1878,20,Male,Bachelor's,Yes,No,4.6,78.9,6.4,56.5,55.6,16.7,71.7,Good,No
+STD1879,18,Other,Associate Degree,Yes,Moderate,5.7,56.9,7.5,52.4,53.7,17.6,57.5,Pass,Yes
+STD1880,18,Female,Bachelor's,Yes,No,7.7,81.6,7.4,73.3,67.9,21.3,76.8,Good,No
+STD1881,18,Male,Bachelor's,Yes,Low,6.4,89.7,7.1,73.8,81.5,25.5,86.2,Distinction,No
+STD1882,20,Male,High School,Yes,Low,4.7,60.9,7.8,43.5,53.7,13.4,50.1,Pass,Yes
+STD1883,18,Male,Master's,Yes,High,3.6,72.0,6.4,62.8,50.7,17.9,57.1,Pass,No
+STD1884,18,Female,Master's,Yes,Low,1.0,59.7,7.0,54.6,47.2,15.2,57.6,Pass,Yes
+STD1885,20,Female,Bachelor's,Yes,No,4.2,83.8,4.0,64.2,66.2,22.0,64.6,Pass,No
+STD1886,18,Female,High School,Yes,Moderate,3.9,82.0,6.3,82.4,67.0,22.4,73.1,Good,No
+STD1887,20,Male,Associate Degree,Yes,Low,5.2,78.8,7.6,60.1,44.9,17.4,64.6,Pass,No
+STD1888,18,Female,Master's,Yes,High,4.2,81.4,6.4,61.1,72.0,21.2,70.7,Good,No
+STD1889,18,Female,Master's,Yes,No,3.9,72.2,6.3,56.9,63.7,19.3,63.2,Pass,No
+STD1890,18,Male,High School,Yes,Moderate,1.3,68.2,5.7,51.5,59.2,18.4,59.2,Pass,No
+STD1891,20,Female,High School,Yes,Low,2.8,82.3,7.9,58.2,59.3,19.1,59.0,Pass,No
+STD1892,21,Female,Master's,Yes,No,5.4,66.6,7.4,50.6,57.8,16.1,55.8,Pass,No
+STD1893,21,Male,Associate Degree,Yes,Moderate,7.6,87.7,7.7,70.3,65.2,20.9,75.0,Good,No
+STD1894,19,Female,Bachelor's,Yes,Moderate,4.3,89.6,4.9,66.3,69.6,21.4,72.8,Good,No
+STD1895,20,Male,Doctorate,Yes,Moderate,5.1,81.8,6.6,76.2,64.5,22.3,73.1,Good,No
+STD1896,18,Female,High School,Yes,Low,6.2,76.9,6.5,85.0,81.2,24.5,83.5,Distinction,No
+STD1897,19,Female,Bachelor's,Yes,Low,3.0,52.8,6.5,61.7,46.1,16.5,57.8,Pass,Yes
+STD1898,21,Female,High School,Yes,Low,5.2,53.6,6.1,50.6,58.7,13.9,51.6,Pass,Yes
+STD1899,18,Female,Associate Degree,Yes,High,3.2,77.1,6.4,54.4,60.1,19.0,60.5,Pass,No
+STD1900,18,Male,Master's,Yes,Low,6.1,70.6,7.7,63.7,58.7,19.2,69.6,Good,No
+STD1901,18,Female,Associate Degree,Yes,Low,4.8,90.4,4.7,82.9,76.3,26.1,87.0,Distinction,No
+STD1902,18,Female,Doctorate,Yes,Low,5.0,92.1,8.8,68.4,74.4,22.3,77.8,Good,No
+STD1903,18,Male,Bachelor's,Yes,Moderate,3.1,97.3,7.3,56.2,74.9,18.2,71.4,Good,No
+STD1904,19,Female,Associate Degree,Yes,Low,5.8,93.9,6.8,68.4,72.4,21.7,77.2,Good,No
+STD1905,19,Female,High School,Yes,High,8.3,49.8,7.8,69.2,52.3,17.8,65.3,Good,Yes
+STD1906,21,Male,Associate Degree,Yes,Low,2.7,65.2,5.2,60.1,58.9,19.3,61.1,Pass,No
+STD1907,21,Female,Associate Degree,Yes,High,3.9,89.4,6.1,64.4,78.5,18.9,67.7,Good,No
+STD1908,19,Female,High School,Yes,No,4.9,59.7,6.7,63.6,66.4,19.2,61.9,Pass,Yes
+STD1909,19,Male,Associate Degree,Yes,Moderate,5.9,71.3,8.3,46.5,60.4,17.4,60.4,Pass,No
+STD1910,19,Other,Bachelor's,No,High,3.5,72.9,6.7,60.1,65.7,18.2,66.8,Good,No
+STD1911,19,Male,Bachelor's,Yes,No,1.0,66.6,7.3,57.7,62.3,18.3,58.9,Pass,No
+STD1912,19,Male,Bachelor's,Yes,High,6.9,79.4,6.2,63.4,71.1,19.6,74.7,Good,No
+STD1913,20,Male,Bachelor's,Yes,Low,5.9,66.3,7.3,56.3,54.7,16.1,59.4,Pass,No
+STD1914,19,Female,High School,Yes,High,1.4,60.7,8.6,35.0,40.0,11.7,40.7,Fail,Yes
+STD1915,19,Female,High School,Yes,Moderate,3.4,47.3,7.9,62.8,54.7,16.2,60.5,Pass,Yes
+STD1916,19,Male,Bachelor's,Yes,Low,7.3,75.4,6.7,63.9,58.3,20.2,72.2,Good,No
+STD1917,19,Male,Bachelor's,Yes,No,7.1,84.4,7.5,74.2,63.7,20.6,70.9,Good,No
+STD1918,22,Female,High School,Yes,Low,6.2,45.0,7.4,61.1,48.6,14.9,52.1,Pass,Yes
+STD1919,20,Male,Master's,Yes,No,4.2,66.3,7.4,70.8,78.1,24.4,81.0,Distinction,No
+STD1920,18,Female,Bachelor's,Yes,No,4.6,84.7,8.0,64.9,67.2,22.1,73.1,Good,No
+STD1921,21,Female,Bachelor's,Yes,No,4.3,58.8,8.0,52.0,55.6,13.5,50.8,Pass,Yes
+STD1922,19,Female,High School,Yes,Low,6.5,87.4,6.7,73.2,63.2,20.5,69.4,Good,No
+STD1923,21,Female,Bachelor's,Yes,Moderate,2.9,87.8,7.5,73.3,59.6,21.7,74.6,Good,No
+STD1924,20,Male,Bachelor's,Yes,No,3.0,85.4,6.4,61.0,60.1,19.9,70.3,Good,No
+STD1925,19,Other,Bachelor's,Yes,No,6.3,86.2,5.8,63.3,74.8,19.0,72.8,Good,No
+STD1926,18,Female,Bachelor's,Yes,Moderate,4.4,76.7,6.5,50.5,60.2,19.2,71.6,Good,No
+STD1927,19,Female,Master's,Yes,No,7.0,87.6,6.7,63.4,70.2,22.1,79.0,Good,No
+STD1928,19,Male,Bachelor's,No,No,3.3,53.4,5.0,58.9,59.0,18.1,54.5,Pass,Yes
+STD1929,20,Female,High School,Yes,No,4.4,80.7,7.7,61.7,60.3,21.4,63.4,Pass,No
+STD1930,19,Male,Bachelor's,Yes,High,2.8,69.2,4.0,51.4,64.6,18.3,57.6,Pass,No
+STD1931,18,Male,Bachelor's,Yes,Moderate,4.5,58.7,9.5,51.1,49.3,16.2,56.8,Pass,Yes
+STD1932,21,Male,Bachelor's,Yes,Low,1.8,45.0,8.5,45.9,55.3,17.0,50.1,Pass,Yes
+STD1933,23,Female,High School,Yes,Moderate,3.6,54.2,6.5,51.1,54.4,17.5,59.7,Pass,Yes
+STD1934,19,Female,High School,Yes,Low,1.9,51.4,6.8,45.6,40.0,12.1,47.9,Fail,Yes
+STD1935,18,Female,Master's,Yes,Moderate,5.7,80.5,7.1,78.2,65.9,23.3,80.7,Distinction,No
+STD1936,19,Female,Bachelor's,Yes,Moderate,5.8,75.8,6.2,78.3,58.4,20.4,68.7,Good,No
+STD1937,18,Male,Master's,Yes,Moderate,1.4,92.1,7.0,47.9,68.8,19.4,62.8,Pass,No
+STD1938,21,Female,Bachelor's,Yes,Low,6.9,76.9,6.6,71.8,66.6,22.0,79.5,Good,No
+STD1939,18,Male,Bachelor's,Yes,No,9.0,87.5,6.7,71.9,56.6,18.7,71.5,Good,No
+STD1940,19,Female,Bachelor's,Yes,Low,4.6,65.7,7.0,57.5,60.0,17.7,66.2,Good,No
+STD1941,19,Female,Master's,Yes,High,3.3,87.7,5.4,66.4,64.6,21.2,73.8,Good,No
+STD1942,19,Female,Bachelor's,Yes,Moderate,9.6,77.4,6.8,74.4,59.1,20.3,75.2,Good,No
+STD1943,20,Female,Bachelor's,Yes,Moderate,2.1,67.2,7.0,55.6,67.5,18.9,60.1,Pass,No
+STD1944,21,Male,High School,Yes,High,4.5,87.9,6.9,72.4,71.0,23.6,74.5,Good,No
+STD1945,18,Male,Bachelor's,Yes,No,4.8,69.5,6.6,63.7,59.6,18.9,66.4,Good,No
+STD1946,18,Female,Bachelor's,Yes,Moderate,6.9,86.4,8.1,67.3,65.4,21.3,77.9,Good,No
+STD1947,18,Male,Associate Degree,Yes,Moderate,5.1,60.3,6.4,53.8,45.5,17.7,52.9,Pass,Yes
+STD1948,21,Male,High School,Yes,High,3.6,95.8,7.1,56.0,58.3,19.7,63.4,Pass,No
+STD1949,21,Female,Associate Degree,Yes,High,2.8,54.9,8.2,44.4,56.9,15.4,51.3,Pass,Yes
+STD1950,19,Female,High School,Yes,Moderate,3.9,63.5,6.7,72.7,60.3,18.7,66.6,Good,Yes
+STD1951,20,Male,High School,No,Low,2.7,67.2,7.0,48.9,54.9,17.2,46.6,Fail,Yes
+STD1952,20,Male,Associate Degree,Yes,Moderate,4.6,45.0,6.7,42.7,40.0,13.2,40.4,Fail,Yes
+STD1953,18,Female,Master's,Yes,No,3.5,89.9,8.2,67.8,61.2,22.7,75.9,Good,No
+STD1954,21,Female,Bachelor's,Yes,Moderate,1.8,65.3,6.5,51.5,58.8,16.9,51.9,Pass,No
+STD1955,19,Male,High School,Yes,High,6.8,45.0,8.2,56.2,53.2,13.3,57.3,Pass,Yes
+STD1956,19,Male,High School,Yes,Low,3.6,54.6,6.7,64.4,67.7,16.6,59.6,Pass,Yes
+STD1957,19,Male,Bachelor's,Yes,Moderate,2.2,68.9,5.9,59.0,67.3,20.1,59.4,Pass,No
+STD1958,18,Male,Associate Degree,Yes,Low,4.2,86.7,7.5,61.6,64.3,19.1,65.2,Good,No
+STD1959,18,Male,Master's,No,Low,4.6,86.2,6.5,63.3,69.0,21.4,69.9,Good,No
+STD1960,20,Female,Bachelor's,No,Low,1.4,65.4,7.5,47.4,51.7,15.7,46.7,Fail,Yes
+STD1961,18,Female,Bachelor's,Yes,Moderate,5.1,73.6,4.0,70.5,77.6,21.8,75.1,Good,No
+STD1962,20,Female,Associate Degree,Yes,High,2.6,88.2,6.8,59.9,72.3,20.5,70.9,Good,No
+STD1963,18,Male,Bachelor's,Yes,High,7.6,85.6,6.3,59.6,65.5,18.5,69.4,Good,No
+STD1964,19,Female,Associate Degree,Yes,No,5.4,80.9,5.6,66.4,67.0,20.7,67.1,Good,No
+STD1965,19,Male,Master's,Yes,High,3.8,81.3,6.2,50.7,68.3,17.6,63.6,Pass,No
+STD1966,19,Female,Bachelor's,Yes,Moderate,3.2,77.8,6.2,77.7,72.9,22.3,80.6,Distinction,No
+STD1967,20,Female,Associate Degree,Yes,Low,4.3,78.6,6.7,55.5,70.1,18.8,70.9,Good,No
+STD1968,19,Male,Associate Degree,Yes,No,5.6,90.8,5.3,69.5,56.9,20.3,63.3,Pass,No
+STD1969,19,Female,High School,Yes,Low,4.5,96.0,7.1,71.9,75.3,24.5,81.4,Distinction,No
+STD1970,19,Male,Bachelor's,Yes,High,4.1,83.7,8.3,62.2,61.9,19.5,68.7,Good,No
+STD1971,20,Female,High School,Yes,Moderate,4.6,67.3,7.1,57.7,68.8,20.4,67.5,Good,No
+STD1972,22,Male,Bachelor's,Yes,Moderate,3.4,79.1,7.7,64.6,73.8,23.3,71.2,Good,No
+STD1973,20,Male,Associate Degree,Yes,Low,3.9,63.1,8.0,69.0,61.7,21.0,60.2,Pass,Yes
+STD1974,18,Female,Bachelor's,Yes,Moderate,1.0,68.5,8.2,57.6,67.8,19.6,65.2,Good,No
+STD1975,18,Male,Master's,Yes,No,6.3,81.7,8.9,81.2,82.7,25.0,81.9,Distinction,No
+STD1976,19,Female,Bachelor's,Yes,Low,5.0,80.4,6.3,57.3,62.5,20.2,62.5,Pass,No
+STD1977,19,Male,Bachelor's,Yes,Moderate,3.1,93.1,6.0,67.9,84.9,23.5,74.0,Good,No
+STD1978,18,Female,High School,Yes,No,7.9,91.3,7.7,77.9,73.4,25.1,83.6,Distinction,No
+STD1979,19,Female,High School,No,Moderate,4.7,95.9,7.6,73.1,71.7,23.9,72.8,Good,No
+STD1980,19,Female,Bachelor's,Yes,Low,2.6,69.0,7.7,66.7,67.6,19.7,70.0,Good,No
+STD1981,19,Male,Associate Degree,No,Moderate,6.0,80.3,8.9,66.3,63.5,21.7,68.6,Good,No
+STD1982,20,Male,Associate Degree,Yes,Low,5.2,92.4,6.8,67.1,70.1,21.8,72.3,Good,No
+STD1983,18,Male,High School,Yes,Moderate,5.2,89.3,7.3,73.5,79.6,23.3,77.3,Good,No
+STD1984,18,Male,Associate Degree,Yes,No,3.7,84.4,5.7,49.6,60.3,17.0,58.1,Pass,No
+STD1985,20,Female,High School,Yes,No,5.3,63.4,9.1,58.5,47.2,16.9,56.0,Pass,Yes
+STD1986,19,Female,Master's,No,High,4.0,84.9,6.4,63.6,68.1,22.1,65.0,Good,No
+STD1987,20,Female,High School,Yes,Low,5.5,63.7,6.5,53.7,51.4,17.7,58.5,Pass,Yes
+STD1988,19,Female,Bachelor's,Yes,Moderate,1.1,87.5,6.4,66.8,73.2,22.2,75.9,Good,No
+STD1989,18,Female,High School,Yes,High,3.7,70.6,6.1,50.5,60.6,18.1,55.3,Pass,No
+STD1990,21,Female,Bachelor's,Yes,Low,7.6,48.7,6.0,60.0,62.4,19.6,69.4,Good,Yes
+STD1991,20,Male,Associate Degree,Yes,Low,3.1,86.4,6.2,65.3,72.5,21.1,71.0,Good,No
+STD1992,20,Female,Master's,Yes,Moderate,3.4,59.6,5.3,65.2,65.5,17.6,65.6,Good,Yes
+STD1993,19,Female,Master's,Yes,High,3.7,95.8,5.9,67.7,66.8,23.6,70.6,Good,No
+STD1994,19,Female,Associate Degree,Yes,High,2.3,69.7,8.9,62.6,65.8,18.7,56.8,Pass,No
+STD1995,19,Male,Master's,Yes,Low,1.0,75.5,7.6,59.5,73.3,19.0,66.9,Good,No
+STD1996,18,Male,Doctorate,Yes,Moderate,4.1,90.3,7.8,67.8,65.1,18.5,75.2,Good,No
+STD1997,21,Male,Master's,Yes,No,4.7,63.2,8.1,50.2,64.8,18.0,59.7,Pass,Yes
+STD1998,18,Female,Master's,Yes,High,4.4,51.1,8.8,42.4,44.0,10.9,53.0,Pass,Yes
+STD1999,22,Female,High School,Yes,High,4.2,84.6,4.9,66.0,61.7,19.2,69.0,Good,No
+STD2000,19,Male,Bachelor's,Yes,No,4.6,83.6,5.4,61.4,66.4,20.9,67.0,Good,No
+STD2001,18,Female,High School,Yes,Low,6.3,45.0,5.9,63.9,58.4,18.8,60.6,Pass,Yes
+STD2002,19,Male,High School,Yes,No,4.2,77.6,6.3,68.6,71.2,20.3,77.8,Good,No
+STD2003,21,Male,Doctorate,No,Low,3.5,63.0,6.5,54.3,49.8,16.1,49.6,Fail,Yes
+STD2004,20,Male,Associate Degree,Yes,Moderate,4.0,79.2,6.3,53.5,62.8,17.0,63.0,Pass,No
+STD2005,21,Female,Bachelor's,Yes,Low,5.5,91.1,7.0,74.7,68.1,21.7,75.9,Good,No
+STD2006,20,Female,Master's,Yes,No,7.0,82.2,6.8,63.1,56.0,19.6,72.5,Good,No
+STD2007,20,Male,Master's,Yes,Low,3.4,89.4,6.0,58.7,59.7,18.5,71.2,Good,No
+STD2008,21,Female,Doctorate,Yes,High,4.7,73.2,4.4,54.5,54.3,16.9,61.3,Pass,No
+STD2009,18,Male,High School,No,Moderate,5.1,57.4,5.7,56.7,58.0,15.0,55.4,Pass,Yes
+STD2010,19,Female,High School,Yes,Low,2.7,72.5,6.2,66.5,70.3,22.3,75.8,Good,No
+STD2011,18,Female,Associate Degree,Yes,No,4.5,86.1,6.5,66.3,58.5,20.9,68.9,Good,No
+STD2012,23,Female,High School,Yes,High,1.9,71.8,5.6,51.3,59.2,18.4,59.8,Pass,No
+STD2013,22,Male,High School,Yes,Moderate,1.3,69.3,6.3,40.3,44.8,15.9,45.6,Fail,Yes
+STD2014,18,Female,Associate Degree,Yes,Low,5.2,45.0,5.6,58.2,55.6,15.3,55.4,Pass,Yes
+STD2015,20,Female,Bachelor's,Yes,No,3.8,63.8,6.7,50.6,50.6,15.3,54.6,Pass,Yes
+STD2016,22,Male,Bachelor's,Yes,No,4.9,54.8,5.6,57.4,48.1,13.3,57.3,Pass,Yes
+STD2017,18,Female,Associate Degree,Yes,No,4.5,95.2,5.9,66.7,75.0,27.0,83.1,Distinction,No
+STD2018,19,Male,Bachelor's,Yes,Moderate,2.7,93.7,5.4,71.3,68.1,22.0,74.0,Good,No
+STD2019,21,Female,High School,Yes,High,4.4,85.8,6.6,64.8,64.8,22.0,74.8,Good,No
+STD2020,18,Male,High School,Yes,Low,2.3,66.3,5.8,53.5,43.0,13.8,55.2,Pass,No
+STD2021,20,Female,Bachelor's,Yes,Moderate,7.0,88.7,7.8,77.4,78.2,25.4,87.0,Distinction,No
+STD2022,19,Female,Bachelor's,Yes,Low,2.1,90.2,7.2,78.7,78.5,27.0,80.3,Distinction,No
+STD2023,22,Male,Bachelor's,Yes,Moderate,4.1,72.5,6.7,67.7,63.9,20.1,66.6,Good,No
+STD2024,23,Male,High School,Yes,Moderate,2.6,74.7,5.9,56.9,51.0,15.9,53.0,Pass,No
+STD2025,22,Male,Master's,No,No,5.5,71.6,7.2,63.8,69.3,19.9,69.4,Good,No
+STD2026,19,Male,Bachelor's,Yes,Low,3.9,70.8,7.6,55.3,54.4,13.9,53.1,Pass,No
+STD2027,21,Male,Bachelor's,Yes,Moderate,3.6,61.0,7.0,47.8,49.7,15.1,55.8,Pass,Yes
+STD2028,21,Female,Bachelor's,Yes,No,6.0,76.6,8.6,62.4,76.8,22.1,70.0,Good,No
+STD2029,19,Male,Master's,Yes,Low,4.6,70.2,7.3,54.9,53.8,17.1,64.1,Pass,No
+STD2030,21,Male,Bachelor's,Yes,Low,5.4,82.6,7.8,72.6,73.3,21.9,76.4,Good,No
+STD2031,18,Female,Bachelor's,Yes,High,2.7,80.3,6.9,51.3,63.0,18.8,67.3,Good,No
+STD2032,19,Male,Doctorate,Yes,Low,2.0,71.4,7.5,65.7,65.0,20.8,73.1,Good,No
+STD2033,18,Female,Bachelor's,Yes,Moderate,4.7,71.8,5.9,67.9,65.4,17.8,72.6,Good,No
+STD2034,18,Female,Associate Degree,Yes,Low,3.9,82.9,6.3,63.9,67.7,20.6,73.9,Good,No
+STD2035,18,Female,Bachelor's,Yes,Moderate,5.6,63.2,7.2,61.1,60.0,22.0,67.8,Good,Yes
+STD2036,20,Female,Associate Degree,No,Moderate,4.4,91.5,7.2,63.6,67.6,18.9,60.4,Pass,No
+STD2037,19,Female,High School,Yes,High,4.9,84.1,7.4,68.8,76.8,22.1,69.8,Good,No
+STD2038,20,Male,Bachelor's,Yes,Low,1.6,86.0,8.0,67.8,60.0,23.4,63.4,Pass,No
+STD2039,18,Male,Master's,Yes,Moderate,7.9,95.9,5.2,72.7,79.0,25.3,81.7,Distinction,No
+STD2040,19,Male,Master's,Yes,Moderate,4.2,81.1,5.7,51.6,64.9,17.5,64.6,Pass,No
+STD2041,19,Female,Associate Degree,No,Low,5.8,75.6,7.1,71.6,70.5,21.9,66.8,Good,No
+STD2042,20,Male,Bachelor's,Yes,No,3.0,56.6,6.0,54.9,60.6,17.1,57.8,Pass,Yes
+STD2043,19,Female,High School,Yes,No,5.1,81.2,9.5,57.2,61.7,17.7,64.5,Pass,No
+STD2044,20,Other,Doctorate,Yes,No,2.2,87.9,7.4,55.4,52.3,17.8,62.3,Pass,No
+STD2045,21,Female,Doctorate,Yes,High,5.3,77.7,6.7,58.6,61.3,18.4,63.9,Pass,No
+STD2046,20,Female,Bachelor's,Yes,Low,3.9,75.6,6.2,55.4,53.9,17.6,60.9,Pass,No
+STD2047,18,Male,Master's,Yes,Low,4.6,67.6,6.3,57.6,53.9,16.3,57.9,Pass,No
+STD2048,18,Female,Bachelor's,Yes,Moderate,5.8,94.7,6.8,70.5,64.2,19.8,73.2,Good,No
+STD2049,21,Female,Bachelor's,Yes,Low,2.3,85.9,6.9,55.6,60.1,18.6,68.3,Good,No
+STD2050,18,Male,High School,Yes,Low,3.3,78.4,6.3,54.6,56.8,20.4,60.3,Pass,No
+STD2051,21,Male,Bachelor's,Yes,No,5.3,59.8,6.5,57.3,41.6,15.9,62.5,Pass,Yes
+STD2052,19,Female,Bachelor's,Yes,High,8.3,90.4,8.3,78.7,77.8,23.6,89.1,Distinction,No
+STD2053,22,Female,Bachelor's,Yes,High,4.3,71.2,8.3,58.1,72.9,20.7,66.3,Good,No
+STD2054,20,Female,Associate Degree,Yes,High,5.6,57.6,7.1,68.4,63.3,19.2,61.7,Pass,Yes
+STD2055,23,Female,Master's,Yes,Low,4.3,83.6,5.3,69.1,66.5,24.0,75.7,Good,No
+STD2056,19,Female,High School,Yes,Moderate,8.0,74.3,7.4,58.3,60.3,18.5,68.8,Good,No
+STD2057,20,Female,Bachelor's,Yes,No,1.4,82.4,8.5,61.5,61.8,20.6,64.5,Pass,No
+STD2058,19,Male,Bachelor's,Yes,No,4.7,45.0,8.3,57.3,52.0,14.9,58.2,Pass,Yes
+STD2059,19,Male,Bachelor's,Yes,No,1.6,51.6,7.6,43.6,47.7,14.6,52.5,Pass,Yes
+STD2060,20,Male,Bachelor's,Yes,Moderate,1.0,77.9,8.4,42.8,50.4,15.8,50.4,Pass,Yes
+STD2061,21,Female,Associate Degree,Yes,Low,5.0,57.3,6.9,57.6,65.3,18.0,58.9,Pass,Yes
+STD2062,23,Female,High School,Yes,Low,4.8,58.3,7.5,57.3,46.5,15.4,56.3,Pass,Yes
+STD2063,20,Female,Bachelor's,Yes,No,4.0,59.4,6.1,46.8,55.8,14.6,54.6,Pass,Yes
+STD2064,19,Male,Bachelor's,Yes,Low,4.3,77.3,7.1,51.2,58.1,17.8,59.1,Pass,No
+STD2065,19,Female,High School,Yes,Moderate,10.0,69.7,8.3,73.7,76.8,23.2,76.6,Good,No
+STD2066,20,Female,Bachelor's,Yes,Low,4.0,67.5,6.2,56.8,60.0,17.7,61.6,Pass,No
+STD2067,18,Female,Bachelor's,Yes,Moderate,5.4,70.1,5.9,59.7,57.8,18.7,59.1,Pass,No
+STD2068,18,Female,Bachelor's,Yes,Low,3.3,62.1,6.9,54.3,53.9,16.6,60.1,Pass,Yes
+STD2069,19,Male,Master's,Yes,Moderate,5.0,98.0,6.6,63.0,69.8,21.5,73.7,Good,No
+STD2070,19,Female,High School,Yes,Moderate,4.1,70.1,7.5,56.3,51.7,16.8,47.3,Fail,Yes
+STD2071,19,Male,High School,Yes,Low,3.8,82.8,6.3,67.7,62.3,20.6,67.6,Good,No
+STD2072,18,Male,Bachelor's,Yes,Low,7.8,73.2,8.7,67.3,53.2,23.1,69.3,Good,No
+STD2073,18,Male,Bachelor's,Yes,Moderate,6.6,89.0,5.4,59.3,59.9,19.8,75.5,Good,No
+STD2074,18,Female,Bachelor's,Yes,Moderate,4.7,93.9,8.2,65.8,70.1,22.5,73.2,Good,No
+STD2075,23,Female,Master's,Yes,Low,1.0,86.7,6.0,49.3,62.5,18.6,58.5,Pass,No
+STD2076,19,Female,Master's,Yes,Low,3.9,45.0,4.8,52.6,40.0,13.7,52.1,Pass,Yes
+STD2077,19,Female,Doctorate,Yes,High,9.4,92.6,7.1,83.5,75.4,26.6,88.4,Distinction,No
+STD2078,20,Female,Bachelor's,No,Moderate,4.1,75.4,6.5,48.4,60.4,16.6,52.5,Pass,No
+STD2079,18,Female,Bachelor's,Yes,Low,6.5,60.9,5.6,68.6,59.7,20.9,70.7,Good,Yes
+STD2080,22,Male,Associate Degree,Yes,Low,7.1,88.6,5.0,64.9,63.7,20.0,67.5,Good,No
+STD2081,20,Male,High School,Yes,Low,4.9,73.3,6.8,75.4,64.7,20.0,64.3,Pass,No
+STD2082,18,Male,Bachelor's,Yes,Moderate,3.0,84.5,7.9,61.7,61.8,20.2,73.6,Good,No
+STD2083,19,Male,Associate Degree,No,Low,1.0,65.8,7.4,40.6,47.2,12.4,43.1,Fail,Yes
+STD2084,21,Male,Master's,Yes,High,5.7,83.2,6.9,59.2,64.7,20.3,69.5,Good,No
+STD2085,22,Male,Bachelor's,Yes,Low,3.0,62.2,7.3,57.1,70.3,16.9,61.9,Pass,Yes
+STD2086,19,Male,Bachelor's,Yes,Low,4.8,77.3,6.8,60.9,58.1,18.3,67.0,Good,No
+STD2087,20,Female,Associate Degree,Yes,Moderate,2.3,60.4,5.2,51.1,51.7,13.7,54.4,Pass,Yes
+STD2088,18,Male,High School,Yes,High,4.0,90.3,5.2,79.5,73.6,28.0,78.5,Good,No
+STD2089,23,Male,High School,Yes,Moderate,4.6,95.2,6.6,64.2,65.1,18.4,69.2,Good,No
+STD2090,18,Male,Associate Degree,No,Low,5.0,82.0,6.6,66.7,72.9,21.4,65.9,Good,No
+STD2091,22,Female,High School,Yes,Moderate,2.5,56.0,7.7,62.2,42.5,18.1,53.8,Pass,Yes
+STD2092,20,Male,Bachelor's,Yes,Moderate,6.7,84.5,7.6,73.5,66.6,23.5,78.4,Good,No
+STD2093,20,Male,Master's,Yes,Low,3.4,77.6,7.5,47.8,62.3,18.6,62.4,Pass,No
+STD2094,19,Female,Master's,Yes,No,1.5,61.3,6.5,54.2,53.3,16.0,58.8,Pass,Yes
+STD2095,18,Male,Bachelor's,Yes,Low,4.3,66.9,5.3,49.9,50.1,17.9,59.6,Pass,No
+STD2096,18,Male,High School,Yes,Low,4.6,47.9,7.3,64.5,57.8,19.2,54.7,Pass,Yes
+STD2097,18,Male,Master's,Yes,High,4.8,91.5,7.4,62.4,72.8,21.5,70.0,Good,No
+STD2098,18,Male,Master's,Yes,Low,7.0,66.0,4.2,89.4,71.8,24.3,81.6,Distinction,No
+STD2099,20,Male,High School,Yes,High,4.1,87.2,5.9,77.5,67.4,22.3,80.4,Distinction,No
+STD2100,19,Male,Bachelor's,No,Low,4.3,95.6,6.0,62.8,71.5,20.0,65.0,Good,No
+STD2101,18,Female,Associate Degree,Yes,Moderate,2.5,91.4,6.9,63.4,65.4,22.5,69.1,Good,No
+STD2102,22,Female,Master's,Yes,Low,6.0,65.3,5.9,68.9,66.6,22.2,71.0,Good,No
+STD2103,21,Female,Doctorate,Yes,No,4.8,72.6,6.8,68.7,73.2,19.9,71.6,Good,No
+STD2104,22,Male,High School,Yes,Low,3.7,66.2,6.6,61.0,43.6,16.6,56.2,Pass,No
+STD2105,23,Female,Master's,Yes,No,1.1,88.5,6.6,68.7,69.7,21.5,77.4,Good,No
+STD2106,18,Male,Bachelor's,Yes,Moderate,7.1,88.6,6.0,72.8,60.3,21.3,76.9,Good,No
+STD2107,19,Male,Doctorate,Yes,Low,2.3,62.7,6.1,49.8,68.4,17.5,58.5,Pass,Yes
+STD2108,20,Female,Bachelor's,Yes,Moderate,3.4,92.5,5.6,63.1,65.2,22.0,81.3,Distinction,No
+STD2109,20,Male,Master's,Yes,Low,5.1,62.3,7.2,66.4,64.7,18.4,67.7,Good,Yes
+STD2110,18,Male,High School,Yes,No,2.3,84.9,7.4,63.4,65.6,19.0,62.8,Pass,No
+STD2111,21,Female,Associate Degree,Yes,Low,1.8,46.1,6.0,48.0,43.2,15.7,52.3,Pass,Yes
+STD2112,18,Female,High School,Yes,High,1.0,79.9,8.5,61.8,58.2,18.4,58.8,Pass,No
+STD2113,18,Female,Doctorate,Yes,Moderate,5.8,57.7,6.5,43.3,59.1,13.4,61.8,Pass,Yes
+STD2114,19,Female,Master's,Yes,Low,3.5,59.6,8.5,57.1,61.5,17.0,58.0,Pass,Yes
+STD2115,19,Other,Master's,Yes,Low,9.8,84.9,6.1,81.0,84.5,24.3,93.2,Distinction,No
+STD2116,19,Male,Master's,Yes,No,2.7,49.8,4.6,62.5,55.3,19.7,62.2,Pass,Yes
+STD2117,18,Male,High School,Yes,High,2.8,83.6,7.2,49.0,61.4,19.1,64.4,Pass,No
+STD2118,21,Male,Associate Degree,No,Moderate,3.5,45.0,7.1,62.0,51.7,18.4,59.0,Pass,Yes
+STD2119,19,Male,High School,Yes,Low,4.9,62.2,6.8,59.6,55.8,18.9,56.2,Pass,Yes
+STD2120,18,Male,High School,No,Moderate,3.7,79.6,6.1,66.0,59.0,21.2,66.3,Good,No
+STD2121,21,Female,High School,Yes,No,5.6,87.9,6.8,83.2,75.2,23.4,74.7,Good,No
+STD2122,22,Female,Bachelor's,Yes,High,2.7,64.1,6.2,58.7,53.0,17.0,55.0,Pass,Yes
+STD2123,21,Female,Associate Degree,Yes,No,2.0,55.9,6.5,52.8,55.5,14.8,49.6,Fail,Yes
+STD2124,21,Male,High School,Yes,Moderate,1.3,72.8,7.7,55.7,60.1,17.7,59.4,Pass,No
+STD2125,20,Female,High School,Yes,Low,1.0,86.5,7.0,53.9,64.2,19.9,61.8,Pass,No
+STD2126,19,Female,High School,Yes,Moderate,3.6,73.0,7.5,59.3,70.7,19.8,64.1,Pass,No
+STD2127,18,Female,Doctorate,No,Moderate,4.0,74.4,6.5,55.3,59.2,19.9,62.1,Pass,No
+STD2128,19,Male,Bachelor's,Yes,Moderate,3.4,94.6,6.4,66.3,74.4,20.4,75.7,Good,No
+STD2129,19,Female,Doctorate,Yes,Moderate,6.7,69.5,5.5,47.4,67.1,18.0,67.6,Good,No
+STD2130,19,Male,Associate Degree,Yes,High,6.7,77.4,6.4,72.3,75.0,20.3,77.9,Good,No
+STD2131,20,Male,Associate Degree,Yes,No,3.9,73.0,4.0,59.3,67.5,19.4,71.2,Good,No
+STD2132,19,Male,Bachelor's,Yes,Low,1.3,86.5,6.2,55.8,61.4,19.9,64.3,Pass,No
+STD2133,18,Female,Associate Degree,Yes,Low,3.5,72.0,6.7,60.7,62.3,18.6,61.2,Pass,No
+STD2134,18,Female,Associate Degree,No,High,3.4,95.9,7.4,55.6,58.1,19.8,62.7,Pass,No
+STD2135,20,Male,High School,Yes,Low,3.3,92.3,6.5,81.0,78.1,23.1,74.2,Good,No
+STD2136,18,Male,High School,Yes,Moderate,3.2,74.1,7.2,58.1,62.1,16.1,56.8,Pass,No
+STD2137,21,Male,Associate Degree,Yes,Moderate,3.3,48.3,4.4,49.0,49.2,15.5,53.8,Pass,Yes
+STD2138,19,Male,Associate Degree,Yes,Low,3.8,89.2,6.7,58.0,71.1,22.9,70.1,Good,No
+STD2139,19,Male,Bachelor's,Yes,Low,3.4,85.4,5.0,63.6,58.8,18.2,62.0,Pass,No
+STD2140,19,Male,High School,Yes,Low,4.9,50.8,5.5,66.1,66.5,20.9,59.2,Pass,Yes
+STD2141,21,Female,High School,Yes,Low,5.1,87.7,6.6,76.7,77.4,23.7,78.2,Good,No
+STD2142,19,Male,Master's,Yes,Low,2.9,45.0,8.2,54.8,50.0,13.5,56.3,Pass,Yes
+STD2143,20,Male,High School,Yes,No,6.8,54.6,7.2,65.5,56.7,16.5,64.5,Pass,Yes
+STD2144,19,Male,Associate Degree,No,High,2.7,68.0,6.8,52.7,59.4,17.3,53.5,Pass,No
+STD2145,19,Female,Master's,Yes,High,1.6,99.2,6.8,52.1,74.7,19.6,76.1,Good,No
+STD2146,21,Female,High School,Yes,Low,5.2,70.5,6.0,61.1,61.2,16.8,61.2,Pass,No
+STD2147,20,Female,High School,Yes,Low,3.0,89.6,6.2,62.0,67.5,18.0,64.8,Pass,No
+STD2148,20,Male,Bachelor's,Yes,No,5.1,96.5,7.3,79.9,76.0,23.1,73.0,Good,No
+STD2149,21,Female,Associate Degree,Yes,Moderate,1.0,62.7,5.3,51.9,65.3,17.7,55.3,Pass,Yes
+STD2150,21,Male,Bachelor's,Yes,Moderate,7.0,85.5,7.5,85.3,72.6,24.3,86.7,Distinction,No
+STD2151,20,Female,Master's,Yes,No,5.7,89.5,6.4,80.2,73.8,23.1,87.5,Distinction,No
+STD2152,21,Female,High School,Yes,No,1.8,87.3,7.7,56.4,72.5,20.4,62.5,Pass,No
+STD2153,20,Female,Bachelor's,Yes,Moderate,1.8,55.3,7.9,35.0,46.5,14.2,47.4,Fail,Yes
+STD2154,20,Female,Bachelor's,Yes,Moderate,7.5,52.8,5.0,73.3,67.0,20.9,75.2,Good,Yes
+STD2155,20,Female,High School,Yes,No,3.2,45.0,6.2,59.6,46.9,15.7,51.6,Pass,Yes
+STD2156,20,Male,Bachelor's,Yes,Moderate,3.0,81.8,5.9,50.2,58.4,18.9,53.8,Pass,No
+STD2157,18,Female,Associate Degree,Yes,Low,1.0,90.1,4.8,71.1,79.4,21.7,74.1,Good,No
+STD2158,21,Male,Bachelor's,Yes,Low,3.9,61.7,5.7,59.4,53.2,17.0,62.2,Pass,Yes
+STD2159,21,Female,High School,Yes,Moderate,4.1,79.5,9.5,64.4,63.7,19.7,62.6,Pass,No
+STD2160,18,Male,Bachelor's,No,Moderate,5.8,87.9,7.5,83.2,76.2,22.6,76.5,Good,No
+STD2161,21,Male,Associate Degree,Yes,Low,2.0,87.9,8.9,71.5,64.0,20.9,65.7,Good,No
+STD2162,18,Male,Master's,No,High,1.8,63.0,7.7,56.8,54.1,14.0,42.5,Fail,Yes
+STD2163,19,Male,High School,Yes,Low,5.3,64.8,6.0,64.7,61.0,21.9,69.6,Good,Yes
+STD2164,20,Male,Associate Degree,Yes,Moderate,6.3,80.5,6.4,73.9,69.0,20.6,73.6,Good,No
+STD2165,18,Female,Bachelor's,Yes,Low,1.7,84.7,7.4,55.7,70.4,22.0,73.7,Good,No
+STD2166,21,Male,Bachelor's,No,High,6.4,77.8,7.3,67.8,74.7,21.6,73.6,Good,No
+STD2167,21,Male,Bachelor's,Yes,High,4.6,74.9,6.2,55.5,54.5,18.4,61.1,Pass,No
+STD2168,19,Female,Bachelor's,Yes,No,6.5,73.8,5.1,64.4,63.6,19.0,68.6,Good,No
+STD2169,18,Male,Bachelor's,Yes,High,4.4,74.5,9.5,59.1,65.0,19.4,68.4,Good,No
+STD2170,19,Female,Master's,Yes,Moderate,1.0,83.4,6.6,51.6,69.8,19.9,68.6,Good,No
+STD2171,20,Female,Associate Degree,Yes,Moderate,4.2,88.6,6.4,67.6,72.9,22.9,75.2,Good,No
+STD2172,23,Female,Bachelor's,Yes,Low,6.4,79.9,6.9,66.4,67.3,21.8,77.4,Good,No
+STD2173,20,Female,Master's,Yes,Moderate,2.9,77.7,6.5,63.5,67.7,19.6,67.7,Good,No
+STD2174,19,Male,Doctorate,Yes,High,3.8,80.4,6.9,49.7,63.0,17.1,60.1,Pass,No
+STD2175,20,Female,Master's,Yes,Low,4.2,78.8,8.2,62.2,58.0,16.7,64.8,Pass,No
+STD2176,19,Male,Associate Degree,Yes,High,1.0,84.3,6.7,58.1,64.7,20.2,64.7,Pass,No
+STD2177,20,Male,High School,Yes,No,7.5,60.9,5.5,62.6,67.1,20.8,62.8,Pass,Yes
+STD2178,18,Female,Bachelor's,Yes,No,2.9,63.5,6.6,53.1,54.0,19.0,54.3,Pass,Yes
+STD2179,20,Male,Bachelor's,Yes,Low,5.4,45.0,6.3,41.6,45.9,13.5,50.0,Pass,Yes
+STD2180,19,Female,Bachelor's,Yes,Moderate,4.3,57.1,8.4,58.6,54.1,15.9,56.8,Pass,Yes
+STD2181,22,Female,Bachelor's,Yes,Moderate,6.8,88.4,8.1,78.1,58.9,19.5,74.3,Good,No
+STD2182,19,Female,Master's,Yes,No,5.2,83.8,6.9,71.3,68.8,23.3,75.9,Good,No
+STD2183,20,Female,Associate Degree,Yes,High,4.1,48.3,5.4,60.5,55.5,14.3,60.1,Pass,Yes
+STD2184,22,Male,Master's,Yes,No,2.9,84.5,5.5,63.4,62.6,19.5,73.0,Good,No
+STD2185,18,Male,Associate Degree,Yes,No,5.9,65.5,6.8,66.5,54.3,18.3,59.4,Pass,No
+STD2186,22,Female,Associate Degree,Yes,No,1.1,90.6,7.2,60.7,61.2,19.7,62.7,Pass,No
+STD2187,20,Male,Bachelor's,Yes,Moderate,5.7,82.3,6.4,73.6,73.7,22.6,80.5,Distinction,No
+STD2188,18,Female,Bachelor's,No,High,2.5,89.1,6.3,49.8,73.5,19.5,63.8,Pass,No
+STD2189,19,Female,High School,Yes,Moderate,6.8,84.7,6.1,64.5,74.5,17.7,69.5,Good,No
+STD2190,20,Female,High School,Yes,Moderate,4.8,74.3,6.8,75.7,59.5,21.0,65.3,Good,No
+STD2191,18,Male,Doctorate,Yes,No,5.7,83.0,4.2,48.6,64.5,14.5,61.0,Pass,No
+STD2192,19,Male,High School,No,Low,4.6,75.7,5.6,61.9,58.5,20.0,57.8,Pass,No
+STD2193,19,Male,Bachelor's,Yes,Low,1.3,68.8,6.1,61.7,56.8,17.5,61.4,Pass,No
+STD2194,20,Male,Bachelor's,Yes,Low,3.0,80.0,8.1,59.8,60.1,15.7,68.1,Good,No
+STD2195,18,Female,Bachelor's,Yes,No,5.7,61.6,5.9,57.6,60.8,16.6,59.4,Pass,Yes
+STD2196,21,Male,Bachelor's,Yes,Moderate,4.8,61.7,7.0,59.6,63.1,17.5,59.3,Pass,Yes
+STD2197,23,Male,High School,Yes,Low,6.6,81.1,7.0,67.1,65.6,22.5,71.4,Good,No
+STD2198,22,Male,Bachelor's,Yes,Moderate,5.2,76.4,8.2,65.0,63.4,20.2,73.0,Good,No
+STD2199,20,Female,Associate Degree,Yes,Low,2.8,83.4,8.2,55.7,65.1,19.6,59.1,Pass,No
+STD2200,18,Female,Bachelor's,Yes,No,3.1,72.5,6.7,67.0,67.0,22.1,75.2,Good,No
